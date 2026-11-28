@@ -1,0 +1,96 @@
+{
+ "date": "2026-11-28",
+ "status": "review",
+ "generated": "2026-11-28T18:52:58.504Z",
+ "check": {
+  "ok": false,
+  "reason": "The item states specifics as fact that the real headline does not support: that HHS acted, that the number of peptides is six, that pharmacies were permitted to compound them, and that a 'policy memo' exists. The real story is a MedPage Today piece about patients possibly already using peptides and why counseling matters. That makes the 'six' an invented number and the HHS policy framing a misstatement of what the story is about. The tone is dry and aimed at the system, and it doesn't mock patients, but the invented facts break the rule. Rewrite it around the actual story, for example the gap between patients' online peptide use and the guidance clinicians get, and drop the unsupported number, agency action and memo."
+ },
+ "pick": {
+  "title": "Our Patients May Already Be Using Peptides. Counseling Matters.",
+  "source": "MedPage Today",
+  "url": "https://www.medpagetoday.com/opinion/second-opinions/124036",
+  "date": "2026-11-27",
+  "headline": "HHS Lets Pharmacies Compound Six Unapproved Peptides, Leaves Counseling to Physicians",
+  "take": "The agency has found a third category between approved and unapproved: permitted anyway. Evidence, safety data and a clear explanation for patients who read about it online are all outsourced to the clinic visit. Patients are asking sensible questions, and the policy memo did not come with answers."
+ },
+ "candidates": [
+  {
+   "id": 0,
+   "title": "FDA extends assessment of experimental Vertex kidney drug",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/11/27/fda-vertex-povetacicept-kidney-capricor-duchenne-readout-newsletter/",
+   "date": "2026-11-27"
+  },
+  {
+   "id": 1,
+   "title": "Here are some health AI conversation starters for the holidays",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/11/27/health-ai-conversation-starters-for-holidays-ai-prognosis/",
+   "date": "2026-11-27"
+  },
+  {
+   "id": 2,
+   "title": "Our Patients May Already Be Using Peptides. Counseling Matters.",
+   "source": "MedPage Today",
+   "url": "https://www.medpagetoday.com/opinion/second-opinions/124036",
+   "date": "2026-11-27"
+  },
+  {
+   "id": 3,
+   "title": "The stories we’re grateful for this year",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/11/27/favorite-stat-stories-health-news-morning-rounds/",
+   "date": "2026-11-27"
+  },
+  {
+   "id": 4,
+   "title": "Pregnancy is the ‘perfect storm’ for eating disorders, but doctors keep missing them",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/11/27/pregnancy-eating-disorders-expanded-doctor-screening-needed/",
+   "date": "2026-11-27"
+  },
+  {
+   "id": 5,
+   "title": "Opinion: Montana’s ‘right to try’ law makes patients responsible for bearing costs — and risks",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/11/27/montana-sb-535-right-to-try-questions-risks-costs-insurance/",
+   "date": "2026-11-27"
+  },
+  {
+   "id": 6,
+   "title": "Scientists Fighting for Halted Funds Also Need to Regain Trust of Black Communities",
+   "source": "MedPage Today",
+   "url": "https://www.medpagetoday.com/publichealthpolicy/healthpolicy/124016",
+   "date": "2026-11-28"
+  },
+  {
+   "id": 7,
+   "title": "Live Webinar Dec. 1: The Debate Over Universal Lipoprotein(a) Screening",
+   "source": "MedPage Today",
+   "url": "https://www.medpagetoday.com/cardiology/generalcardiology/124050",
+   "date": "2026-11-28"
+  },
+  {
+   "id": 8,
+   "title": "Tobacco for Cancer Therapy? Panel Backs HPV Test Over Pap; Too Few Cancer Surgeons",
+   "source": "MedPage Today",
+   "url": "https://www.medpagetoday.com/hematologyoncology/lungcancer/124066",
+   "date": "2026-11-27"
+  },
+  {
+   "id": 9,
+   "title": "Scientists Report Strong Evidence That Specially Bred Mosquitoes Can Fend Off Dengue",
+   "source": "MedPage Today",
+   "url": "https://www.medpagetoday.com/infectiousdisease/generalinfectiousdisease/124008",
+   "date": "2026-11-27"
+  },
+  {
+   "id": 10,
+   "title": "Most Lupus Patients in Remission Can Safely Stop Steroids, Study Finds",
+   "source": "MedPage Today",
+   "url": "https://www.medpagetoday.com/rheumatology/lupus/124063",
+   "date": "2026-11-27"
+  }
+ ]
+}
