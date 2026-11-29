@@ -1,0 +1,61 @@
+{
+ "date": "2026-11-29",
+ "status": "published",
+ "generated": "2026-11-29T19:11:02.470Z",
+ "check": {
+  "ok": true,
+  "reason": "The target is the system: Congress, the intermediaries in pricing, and the pace of reform. No patients, individuals or authors are mocked. The piece has no invented numbers, no quotes from the article, and no death, children or violence. It stays close to the real story's point that affordability goes beyond insurance. The tone is dry and deadpan, and the joke is real satire: the people responsible for health costs can't say where the costs come from."
+ },
+ "pick": {
+  "title": "Healthcare's Affordability Problem Runs Deeper Than Insurance",
+  "source": "MedPage Today",
+  "url": "https://www.medpagetoday.com/opinion/second-opinions/124059",
+  "date": "2026-11-29",
+  "headline": "Congress Vows to Fix Health Costs, Pending Discovery of Where They Come From",
+  "take": "Voters said life costs too much, and Washington has responded by discovering that the problem is complicated. Insurance is only one layer. Prescriptions, visits and premiums each come with intermediaries who have grown comfortable. Reform will be swift, once someone locates the person who sets the price."
+ },
+ "candidates": [
+  {
+   "id": 0,
+   "title": "Healthcare's Affordability Problem Runs Deeper Than Insurance",
+   "source": "MedPage Today",
+   "url": "https://www.medpagetoday.com/opinion/second-opinions/124059",
+   "date": "2026-11-29"
+  },
+  {
+   "id": 1,
+   "title": "DEA Allowed 1.4 Million Fentanyl Pills to Go Unseized in Major Probe",
+   "source": "MedPage Today",
+   "url": "https://www.medpagetoday.com/publichealthpolicy/opioids/124035",
+   "date": "2026-11-29"
+  },
+  {
+   "id": 2,
+   "title": "Multipronged HIV Program Rapidly Returned Dropouts to Treatment",
+   "source": "MedPage Today",
+   "url": "https://www.medpagetoday.com/spotlight/idweek-hiv/124012",
+   "date": "2026-11-29"
+  },
+  {
+   "id": 3,
+   "title": "Flu Vaccines After a Heart Attack; Pain Across Decades and the Globe",
+   "source": "MedPage Today",
+   "url": "https://www.medpagetoday.com/podcasts/healthwatch/124065",
+   "date": "2026-11-28"
+  },
+  {
+   "id": 4,
+   "title": "Scientists Fighting for Halted Funds Also Need to Regain Trust of Black Communities",
+   "source": "MedPage Today",
+   "url": "https://www.medpagetoday.com/publichealthpolicy/healthpolicy/124016",
+   "date": "2026-11-28"
+  },
+  {
+   "id": 5,
+   "title": "Live Webinar Dec. 1: The Debate Over Universal Lipoprotein(a) Screening",
+   "source": "MedPage Today",
+   "url": "https://www.medpagetoday.com/cardiology/generalcardiology/124050",
+   "date": "2026-11-28"
+  }
+ ]
+}
