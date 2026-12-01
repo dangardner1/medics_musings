@@ -1,0 +1,239 @@
+{
+ "list": "ai-health",
+ "week": "2026-W49",
+ "start": "2026-11-24",
+ "end": "2026-11-30",
+ "status": "review",
+ "generated": "2026-12-01T03:58:23.284Z",
+ "picks": [
+  {
+   "rank": 1,
+   "title": "A blinded randomized non-inferiority evaluation of artificial intelligence-generated replies to patient-portal messages in adult neurology",
+   "source": "J Am Med Inform Assoc",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43109142/",
+   "date": "2026-11-30",
+   "take": "A blinded, randomized non-inferiority trial of AI-drafted replies to neurology portal messages. Medicine finally applies trial rigor to the inbox, the one place where nobody has ever been blinded to the suffering."
+  },
+  {
+   "rank": 2,
+   "title": "Generative AI Chatbot Use for Mental Health Support, Symptoms, and Help-Seeking in Young Adults",
+   "source": "JAMA Netw Open",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43111824/",
+   "date": "2026-11-02",
+   "take": "Young adults are using generative AI chatbots for mental health support, which suggests the chatbot is doing what the waitlist, the copay and the 3-month intake appointment could not: showing up."
+  },
+  {
+   "rank": 3,
+   "title": "Ambient digital scribes in health care: a scoping review and evaluation checklist",
+   "source": "Lancet Digit Health",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43103916/",
+   "date": "2026-11-27",
+   "take": "A scoping review of ambient scribes arrives with an evaluation checklist. Having already deployed the technology everywhere, we are now generously drafting the instructions for judging it."
+  },
+  {
+   "rank": 4,
+   "title": "Study Dumps Cold Water on AI Apps for Skin Cancer Detection",
+   "source": "MedPage Today",
+   "url": "https://www.medpagetoday.com/hematologyoncology/skincancer/124083",
+   "date": "2026-11-30",
+   "take": "Smartphone skin cancer apps reportedly can't detect premalignant and malignant lesions accurately enough for screening. Luckily, the app store's disclaimer-to-download ratio remains excellent."
+  },
+  {
+   "rank": 5,
+   "title": "Diagnostic accuracy of large language models for rare diseases: a systematic review and meta-analysis",
+   "source": "NPJ Digit Med",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43086290/",
+   "date": "2026-08-12",
+   "take": "A meta-analysis examines how well large language models diagnose rare diseases. Zebras finally get a second opinion, though it still arrives after a long wait and with unearned confidence."
+  },
+  {
+   "rank": 6,
+   "title": "AI can analyze X-rays and CT scans to draft radiology reports. Will it make care better, safer?",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/11/24/does-radiology-ai-draft-reports-make-care-better-safer-rsna/",
+   "date": "2026-11-24",
+   "take": "AI that drafts radiology reports meets the question of whether care gets better and safer. Radiologists gather in Chicago to debate it, which is how you know it's already in the building."
+  },
+  {
+   "rank": 7,
+   "title": "Opinion: California is banning AI doctors. Instead, it should follow Utah’s lead",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/11/30/california-ai-doctor-ban-research-doctronic-utah/",
+   "date": "2026-11-30",
+   "take": "California moves to ban AI doctors while an op-ed urges it to copy Utah's experiment. Federalism remains the only clinical trial design where the control arm is the neighboring state."
+  },
+  {
+   "rank": 8,
+   "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
+   "source": "OpenAI",
+   "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
+   "date": "2026-11-24",
+   "take": "OpenAI reports that GPT-6 models design proteins using reasoning and code, with lab evidence of binding across five targets. Binding is a start, and a press release is a long way from a drug."
+  },
+  {
+   "rank": 9,
+   "title": "How artificial intelligence is offering new hope for stroke patients in the Last Frontier",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/11/24/alaskan-hospitals-artificial-intelligence-bet-improve-stroke-care/",
+   "date": "2026-11-24",
+   "take": "Alaskan hospitals are betting on AI to triage stroke patients toward the right care faster. In a state this big, an algorithm that shortens the trip is the rare health tech pitch with an obvious use case."
+  },
+  {
+   "rank": 10,
+   "title": "‘Like Being Friends With Your Drug Dealer’: Inside AA for AI",
+   "source": "Wired",
+   "url": "https://www.wired.com/story/like-being-friends-with-your-drug-dealer-inside-aa-for-ai/",
+   "date": "2026-11-30",
+   "take": "People are reportedly turning to 12-step meetings to cope with dependence on chatbots. Meanwhile every software update, workflow and job posting insists on more of the product, which is a strange environment for recovery."
+  }
+ ],
+ "candidates": [
+  {
+   "id": 0,
+   "title": "Sequential question answering AI for hierarchical gastric pathology diagnosis",
+   "source": "NPJ Digit Med",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43078952/",
+   "date": "2026-08-10"
+  },
+  {
+   "id": 1,
+   "title": "Generative AI Chatbot Use for Mental Health Support, Symptoms, and Help-Seeking in Young Adults",
+   "source": "JAMA Netw Open",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43111824/",
+   "date": "2026-11-02"
+  },
+  {
+   "id": 2,
+   "title": "MedKGent: a large language model agent framework for constructing temporally evolving medical knowledge graph",
+   "source": "NPJ Digit Med",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43058248/",
+   "date": "2026-08-04"
+  },
+  {
+   "id": 3,
+   "title": "Diagnostic accuracy of large language models for rare diseases: a systematic review and meta-analysis",
+   "source": "NPJ Digit Med",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43086290/",
+   "date": "2026-08-12"
+  },
+  {
+   "id": 4,
+   "title": "The promise and pitfalls of artificial intelligence in sports medicine",
+   "source": "NPJ Digit Med",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43078912/",
+   "date": "2026-08-10"
+  },
+  {
+   "id": 5,
+   "title": "A Multimodal large language model-based triage tool for osteoporotic vertebral compression fractures using posture and movement videos",
+   "source": "NPJ Digit Med",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43073452/",
+   "date": "2026-08-08"
+  },
+  {
+   "id": 6,
+   "title": "End-to-end deep learning-based electrocardiographic analysis for the detection of hypertrophic cardiomyopathy",
+   "source": "NPJ Digit Med",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43086310/",
+   "date": "2026-08-12"
+  },
+  {
+   "id": 7,
+   "title": "Ambient digital scribes in health care: a scoping review and evaluation checklist",
+   "source": "Lancet Digit Health",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43103916/",
+   "date": "2026-11-27"
+  },
+  {
+   "id": 8,
+   "title": "Evaluating retrieval-augmented large language models for pediatric cardiology knowledge using standardized questions",
+   "source": "NPJ Digit Med",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43108239/",
+   "date": "2026-08-17"
+  },
+  {
+   "id": 9,
+   "title": "An explainable generative AI system for video-to-report generation in capsule endoscopy",
+   "source": "NPJ Digit Med",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43069249/",
+   "date": "2026-08-06"
+  },
+  {
+   "id": 10,
+   "title": "A blinded randomized non-inferiority evaluation of artificial intelligence-generated replies to patient-portal messages in adult neurology",
+   "source": "J Am Med Inform Assoc",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43109142/",
+   "date": "2026-11-30"
+  },
+  {
+   "id": 11,
+   "title": "Opinion: California is banning AI doctors. Instead, it should follow Utah’s lead",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/11/30/california-ai-doctor-ban-research-doctronic-utah/",
+   "date": "2026-11-30"
+  },
+  {
+   "id": 12,
+   "title": "Here are some health AI conversation starters for the holidays",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/11/27/health-ai-conversation-starters-for-holidays-ai-prognosis/",
+   "date": "2026-11-27"
+  },
+  {
+   "id": 13,
+   "title": "Alaskan hospitals use AI to improve stroke care, peptides go mainstream, and RSNA 2026",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/11/24/alaskan-hospitals-using-ai-rsna-2026-peptides-health-tech/",
+   "date": "2026-11-24"
+  },
+  {
+   "id": 14,
+   "title": "How artificial intelligence is offering new hope for stroke patients in the Last Frontier",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/11/24/alaskan-hospitals-artificial-intelligence-bet-improve-stroke-care/",
+   "date": "2026-11-24"
+  },
+  {
+   "id": 15,
+   "title": "AI can analyze X-rays and CT scans to draft radiology reports. Will it make care better, safer?",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/11/24/does-radiology-ai-draft-reports-make-care-better-safer-rsna/",
+   "date": "2026-11-24"
+  },
+  {
+   "id": 16,
+   "title": "RSNA 2026: AI draft reporting, more breast cancer prediction, and PowerScribe shakeups",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/11/30/rsna-in-30-seconds-ai-draft-reporting-breast-cancer-prediction-powerscribe/",
+   "date": "2026-11-30"
+  },
+  {
+   "id": 17,
+   "title": "Study Dumps Cold Water on AI Apps for Skin Cancer Detection",
+   "source": "MedPage Today",
+   "url": "https://www.medpagetoday.com/hematologyoncology/skincancer/124083",
+   "date": "2026-11-30"
+  },
+  {
+   "id": 18,
+   "title": "‘Like Being Friends With Your Drug Dealer’: Inside AA for AI",
+   "source": "Wired",
+   "url": "https://www.wired.com/story/like-being-friends-with-your-drug-dealer-inside-aa-for-ai/",
+   "date": "2026-11-30"
+  },
+  {
+   "id": 19,
+   "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
+   "source": "OpenAI",
+   "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
+   "date": "2026-11-24"
+  },
+  {
+   "id": 20,
+   "title": "Inside HLTH 2026",
+   "source": "Healthcare Dive",
+   "url": "https://www.healthcaredive.com/news/inside-hlth-conference-2026/875665/",
+   "date": "2026-11-25"
+  }
+ ]
+}

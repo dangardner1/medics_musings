@@ -1,0 +1,302 @@
+{
+ "list": "ai-updates",
+ "week": "2026-W49",
+ "start": "2026-11-24",
+ "end": "2026-11-30",
+ "status": "review",
+ "generated": "2026-12-01T03:58:23.284Z",
+ "picks": [
+  {
+   "rank": 1,
+   "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
+   "source": "OpenAI",
+   "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
+   "date": "2026-11-24",
+   "take": "GPT-6 designs proteins that showed binding across five targets in lab tests. Binding is the first step; drugs also need to work, be safe, and survive a decade of trials. Press releases traditionally stop at step one."
+  },
+  {
+   "rank": 2,
+   "title": "New AI-driven chemistry discovery points the way to ‘alien science’",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+   "date": "2026-11-30",
+   "take": "AI helps find a commercially relevant chemical reaction, and 'alien science' is the pitch. Drug discovery has long accepted that the molecule is easy and the next twelve years are the hard part. Automated labs will at least fail faster."
+  },
+  {
+   "rank": 3,
+   "title": "AI has helped crack the No. 1 problem in math. What now?",
+   "source": "MIT Technology Review",
+   "url": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
+   "date": "2026-11-30",
+   "take": "AI has reportedly helped crack math's number one problem, and mathematicians are now asking what comes next. Medicine knows the feeling: the breakthrough arrives, and then comes the long wait for anyone to agree what it means."
+  },
+  {
+   "rank": 4,
+   "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+   "date": "2026-11-30",
+   "take": "Anthropic delays its next model's pretraining six weeks while calling for laws to slow the frontier, and critics note the lobbying tells a different story. A familiar pattern: urging everyone to slow down, right after finishing your own sprint."
+  },
+  {
+   "rank": 5,
+   "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
+   "date": "2026-11-30",
+   "take": "OpenAI joins the call to pace AI, with limits on superintelligence but no government role and no enforcement. Medicine knows this regulatory model well: voluntary guidelines, enthusiastically endorsed, and then everyone carries on."
+  },
+  {
+   "rank": 6,
+   "title": "Relax, Anthropic Probably Didn’t Break Encryption. But It Could Pose a Post-Quantum Threat",
+   "source": "Wired",
+   "url": "https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research/",
+   "date": "2026-11-30",
+   "take": "Anthropic probably didn't break encryption, but its research may matter for post-quantum cryptography. Hospitals, still running software from the Clinton administration, will treat this as a problem for the next budget cycle, or the one after."
+  },
+  {
+   "rank": 7,
+   "title": "The College Board says SAT test taker data was breached with help from AI",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach",
+   "date": "2026-11-30",
+   "take": "The College Board says SAT test-taker data was breached with help from AI. Healthcare has long known that the breach is the one workflow that always runs efficiently, and AI now adds a productivity boost to the wrong side."
+  },
+  {
+   "rank": 8,
+   "title": "Google backtracks on controversial AI training policy",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
+   "date": "2026-11-30",
+   "take": "Google reverses a controversial AI training policy after criticism and a law firm's investigation. Informed consent works the same way: after the backlash, the opt-out suddenly appears and everyone is delighted by the transparency."
+  },
+  {
+   "rank": 9,
+   "title": "OpenAI’s latest model cracked a historical mystery. That’s a warning for the future.",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
+   "date": "2026-11-30",
+   "take": "OpenAI's latest model identified the obscure French nobleman behind an anonymous 1808 sketchbook. Impressive archival detective work, and a reminder that anything you wrote anonymously, including that patient forum post, may eventually be attributed."
+  },
+  {
+   "rank": 10,
+   "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+   "date": "2026-11-28",
+   "take": "Anthropic denies that Claude is trained to sabotage work, after accusations to that effect. Clinicians will recognize the genre: a tool underperforms, the vendor says it's working as designed, and the user is told to try rephrasing the prompt."
+  }
+ ],
+ "candidates": [
+  {
+   "id": 0,
+   "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
+   "source": "OpenAI",
+   "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
+   "date": "2026-11-24"
+  },
+  {
+   "id": 1,
+   "title": "How Gemini is changing the game for Golden State's organization and fans.",
+   "source": "Google",
+   "url": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/",
+   "date": "2026-11-24"
+  },
+  {
+   "id": 2,
+   "title": "We're rolling out a new model training control for Search Services History.",
+   "source": "Google",
+   "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+   "date": "2026-11-30"
+  },
+  {
+   "id": 3,
+   "title": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
+   "date": "2026-11-30"
+  },
+  {
+   "id": 4,
+   "title": "Amazon launches AI office apps to challenge Microsoft and Google",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides",
+   "date": "2026-11-30"
+  },
+  {
+   "id": 5,
+   "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+   "date": "2026-11-28"
+  },
+  {
+   "id": 6,
+   "title": "Tidal announces ban on AI-generated music; 27 million tracks will be deleted",
+   "source": "Ars Technica",
+   "url": "https://arstechnica.com/ai/2026/11/tidal-will-ban-fully-ai-generated-music-on-december-9/",
+   "date": "2026-11-24"
+  },
+  {
+   "id": 7,
+   "title": "Netomi unlocks the agentic web for the enterprise",
+   "source": "OpenAI",
+   "url": "https://openai.com/business/customer-stories/netomi-2026",
+   "date": "2026-11-30"
+  },
+  {
+   "id": 8,
+   "title": "State of Open Source on Hugging Face: Fall 2026",
+   "source": "Hugging Face",
+   "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+   "date": "2026-11-30"
+  },
+  {
+   "id": 9,
+   "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+   "source": "Hugging Face",
+   "url": "https://huggingface.co/blog/allenai/olmicro",
+   "date": "2026-11-30"
+  },
+  {
+   "id": 10,
+   "title": "People must remain in control of the future",
+   "source": "OpenAI",
+   "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+   "date": "2026-11-30"
+  },
+  {
+   "id": 11,
+   "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
+   "source": "OpenAI",
+   "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+   "date": "2026-11-30"
+  },
+  {
+   "id": 12,
+   "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
+   "source": "Hugging Face",
+   "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
+   "date": "2026-11-26"
+  },
+  {
+   "id": 13,
+   "title": "Searching for distant planets with Astra",
+   "source": "OpenAI",
+   "url": "https://openai.com/index/searching-for-distant-planets-with-astra",
+   "date": "2026-11-24"
+  },
+  {
+   "id": 14,
+   "title": "Anthropic says its AI hasn’t broken current encryption standards",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
+   "date": "2026-11-30"
+  },
+  {
+   "id": 15,
+   "title": "February's Steam Next Fest is canceled as Valve is swamped by AI slop",
+   "source": "Ars Technica",
+   "url": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/",
+   "date": "2026-11-30"
+  },
+  {
+   "id": 16,
+   "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
+   "date": "2026-11-30"
+  },
+  {
+   "id": 17,
+   "title": "The College Board says SAT test taker data was breached with help from AI",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach",
+   "date": "2026-11-30"
+  },
+  {
+   "id": 18,
+   "title": "Amazon takes another shot at productivity software, this time with AI agents",
+   "source": "Ars Technica",
+   "url": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
+   "date": "2026-11-30"
+  },
+  {
+   "id": 19,
+   "title": "OpenAI’s latest model cracked a historical mystery. That’s a warning for the future.",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
+   "date": "2026-11-30"
+  },
+  {
+   "id": 20,
+   "title": "OpenAI countersues Apple for allegedly stealing trade secrets",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
+   "date": "2026-11-30"
+  },
+  {
+   "id": 21,
+   "title": "AI has helped crack the No. 1 problem in math. What now?",
+   "source": "MIT Technology Review",
+   "url": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
+   "date": "2026-11-30"
+  },
+  {
+   "id": 22,
+   "title": "Relax, Anthropic Probably Didn’t Break Encryption. But It Could Pose a Post-Quantum Threat",
+   "source": "Wired",
+   "url": "https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research/",
+   "date": "2026-11-30"
+  },
+  {
+   "id": 23,
+   "title": "Anthropic delays AI model training to address safety, \"self improvement\" concerns",
+   "source": "Ars Technica",
+   "url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
+   "date": "2026-11-30"
+  },
+  {
+   "id": 24,
+   "title": "How agents are reshaping software engineering",
+   "source": "Google",
+   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+   "date": "2026-11-30"
+  },
+  {
+   "id": 25,
+   "title": "New AI-driven chemistry discovery points the way to ‘alien science’",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+   "date": "2026-11-30"
+  },
+  {
+   "id": 26,
+   "title": "Google backtracks on controversial AI training policy",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
+   "date": "2026-11-30"
+  },
+  {
+   "id": 27,
+   "title": "Here’s what you need to know about AI’s potential threat to encryption",
+   "source": "MIT Technology Review",
+   "url": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/",
+   "date": "2026-11-30"
+  },
+  {
+   "id": 28,
+   "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+   "date": "2026-11-30"
+  },
+  {
+   "id": 29,
+   "title": "Apple’s improving Siri AI responses through licensing deals with several news publishers",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc",
+   "date": "2026-11-30"
+  }
+ ]
+}
