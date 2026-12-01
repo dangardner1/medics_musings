@@ -1,0 +1,124 @@
+{
+ "date": "2026-12-01",
+ "status": "published",
+ "generated": "2026-12-01T00:01:49.550Z",
+ "check": {
+  "ok": true,
+  "reason": "The satire targets the system: opaque pricing and a company's billing practices. It does not mock the patient, the reporter, or any private individual. It invents no numbers or quotes, and the $49 figure comes from the real headline. It avoids death, children and violence, and it is dry and deadpan with no emojis or hashtags. The jokes (a decorative price, airline-fare transparency, an invoice that 'covered' reassurance) are actually satirical. One caution: the real headline does not name Amazon One Medical, so confirm the linked story is about that company before publishing."
+ },
+ "pick": {
+  "title": "He Thought It Was a $49 Video Health Consult. Why Did It Cost So Much More?",
+  "source": "KFF Health News",
+  "url": "https://kffhealthnews.org/health-care-costs/telehealth-amazon-one-medical-texas-bill-of-the-month-november-2026/",
+  "date": "2026-11-30",
+  "headline": "Amazon One Medical Discovers Revolutionary Pricing Model: The Number You See Is Decorative",
+  "take": "A man booked a $49 video visit and received a bill for considerably more, which is a very efficient way to give him something new to worry about. Health care has finally achieved the transparency of an airline fare, minus the peanuts. The consult was for reassurance. The invoice covered that."
+ },
+ "candidates": [
+  {
+   "id": 0,
+   "title": "RSNA 2026: AI draft reporting, more breast cancer prediction, and PowerScribe shakeups",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/11/30/rsna-in-30-seconds-ai-draft-reporting-breast-cancer-prediction-powerscribe/",
+   "date": "2026-11-30"
+  },
+  {
+   "id": 1,
+   "title": "Medicare Advantage threats, and ‘shocking’ employer costs",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/11/30/medicare-advantage-2027-outlook-unitedhealth-optum-new-york-clinics/",
+   "date": "2026-11-30"
+  },
+  {
+   "id": 2,
+   "title": "He Thought It Was a $49 Video Health Consult. Why Did It Cost So Much More?",
+   "source": "KFF Health News",
+   "url": "https://kffhealthnews.org/health-care-costs/telehealth-amazon-one-medical-texas-bill-of-the-month-november-2026/",
+   "date": "2026-11-30"
+  },
+  {
+   "id": 3,
+   "title": "Opinion: In blocking deramiocel, the FDA betrayed the rare disease community",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/11/30/deramiocel-capricor-duchenne-muscular-dystrophy-fda-betrayal/",
+   "date": "2026-11-30"
+  },
+  {
+   "id": 4,
+   "title": "Opinion: California is banning AI doctors. Instead, it should follow Utah’s lead",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/11/30/california-ai-doctor-ban-research-doctronic-utah/",
+   "date": "2026-11-30"
+  },
+  {
+   "id": 5,
+   "title": "From slashed quality scores to ‘Medicare for All,’ Medicare Advantage faces regulatory tidal wave",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/11/30/medicare-advantage-2027-forecast-audits-cuts-political-pressure/",
+   "date": "2026-11-30"
+  },
+  {
+   "id": 6,
+   "title": "Study Dumps Cold Water on AI Apps for Skin Cancer Detection",
+   "source": "MedPage Today",
+   "url": "https://www.medpagetoday.com/hematologyoncology/skincancer/124083",
+   "date": "2026-11-30"
+  },
+  {
+   "id": 7,
+   "title": "Over 1,000 Serious Injuries Tied to Recalled Insulin Pumps, FDA Says",
+   "source": "MedPage Today",
+   "url": "https://www.medpagetoday.com/publichealthpolicy/productalert/124082",
+   "date": "2026-11-30"
+  },
+  {
+   "id": 8,
+   "title": "Possibility of Delay Adds Confusion to New Medicaid Work Requirements",
+   "source": "MedPage Today",
+   "url": "https://www.medpagetoday.com/publichealthpolicy/medicaid/124073",
+   "date": "2026-11-30"
+  },
+  {
+   "id": 9,
+   "title": "UHS to sell South Carolina hospital to Piedmont for $500M",
+   "source": "Healthcare Dive",
+   "url": "https://www.healthcaredive.com/news/uhs-to-sell-south-carolina-hospital-to-piedmont-for-500m/875867/",
+   "date": "2026-11-30"
+  },
+  {
+   "id": 10,
+   "title": "Healthcare's Affordability Problem Runs Deeper Than Insurance",
+   "source": "MedPage Today",
+   "url": "https://www.medpagetoday.com/opinion/second-opinions/124059",
+   "date": "2026-11-29"
+  },
+  {
+   "id": 11,
+   "title": "Princess Kate Takes to the Mountains to Face Mortality in Film About Cancer Recovery",
+   "source": "MedPage Today",
+   "url": "https://www.medpagetoday.com/hematologyoncology/othercancers/124072",
+   "date": "2026-11-30"
+  },
+  {
+   "id": 12,
+   "title": "BioNTech hires GSK’s top oncology researcher as it tightens focus on cancer drugs",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/11/30/biontech-hires-gsk-top-oncology-researcher-focus-on-cancer/",
+   "date": "2026-11-30"
+  },
+  {
+   "id": 13,
+   "title": "Particle accelerator sales on the rise",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/11/30/biotech-news-particle-accelerator-sales-on-the-rise/",
+   "date": "2026-11-30"
+  },
+  {
+   "id": 14,
+   "title": "Pharmalittle: We’re reading about trust in clinical trials, Democrats and Trump’s MFN plan, and more",
+   "source": "STAT",
+   "url": "https://www.statnews.com/pharmalot/2026/11/30/clinical-trials-trump-democrats-drug-pricing-mfn/",
+   "date": "2026-11-30"
+  }
+ ]
+}
