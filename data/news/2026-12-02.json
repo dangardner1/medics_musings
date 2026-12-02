@@ -1,0 +1,124 @@
+{
+ "date": "2026-12-02",
+ "status": "published",
+ "generated": "2026-12-02T08:54:14.162Z",
+ "check": {
+  "ok": true,
+  "reason": "The target is the regulator (FDA leadership structure), not patients, authors, or a private individual. The joke contrasts the agency's demand for durable evidence with its interim leadership, which fits the headline. It does not quote the article and has no invented numbers or results. There is no death, children, or violence. The 'under review' and 'whenever the paperwork clears' lines read as deadpan satire rather than factual claims. The piece is clearly satirical and keeps the dry, clinically literate tone."
+ },
+ "pick": {
+  "title": "Sara Brenner again tapped to lead FDA as ‘acting’ commissioner",
+  "source": "Healthcare Dive",
+  "url": "https://www.healthcaredive.com/news/sara-brenner-fda-acting-commissioner-heidi-overton/876014/",
+  "date": "2026-12-01",
+  "headline": "FDA Again Turns to Acting Commissioner, Perfecting the Permanent Temporary Position",
+  "take": "The agency that asks drugmakers for durable, long-term evidence will once more be led on an interim basis. Sponsors who get a complete response letter over insufficient data may find this familiar. The role remains under review, with a final decision expected whenever the paperwork clears."
+ },
+ "candidates": [
+  {
+   "id": 0,
+   "title": "What to know about RFK Jr.’s new picks to lead the FDA",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/12/01/fda-new-leadership-sara-brenner-jeff-vacirca-what-to-know/",
+   "date": "2026-12-01"
+  },
+  {
+   "id": 1,
+   "title": "The FDA’s approach to regulating generative AI in radiology remains an ‘open question’",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/12/01/fda-radiology-generative-ai-regulation-open-question-rsna/",
+   "date": "2026-12-01"
+  },
+  {
+   "id": 2,
+   "title": "A profile of Judy Faulkner, and a new FDA leader",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/12/01/judy-faulkner-epic-systems-profile-sara-brenner-fda-acting-commissioner-dc-diagnosis/",
+   "date": "2026-12-01"
+  },
+  {
+   "id": 3,
+   "title": "At Epic, Judy Faulkner is firmly in control",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/12/01/epic-judy-faulkner-is-firmly-in-control-health-tech/",
+   "date": "2026-12-01"
+  },
+  {
+   "id": 4,
+   "title": "Pharmalittle: We’re reading about an acting FDA commish, a potential Keytruda rival, and more",
+   "source": "STAT",
+   "url": "https://www.statnews.com/pharmalot/2026/12/01/acting-fda-commissioner-sara-brenner-potential-keytruda-rival/",
+   "date": "2026-12-01"
+  },
+  {
+   "id": 5,
+   "title": "FDA sees Candel’s prostate cancer data as insufficient",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/12/01/biotech-news-fda-sees-candel-prostate-cancer-data-as-insufficient/",
+   "date": "2026-12-01"
+  },
+  {
+   "id": 6,
+   "title": "The Calculated Risk of Going Without Health Insurance",
+   "source": "KFF Health News",
+   "url": "https://kffhealthnews.org/insurance/healthq-cost-vs-risk-of-going-without-health-insurance/",
+   "date": "2026-12-01"
+  },
+  {
+   "id": 7,
+   "title": "Epic Systems is the house that Judy Faulkner built. She intends to defend it",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/12/01/judy-faulkner-epic-systems-power-control-conflict/",
+   "date": "2026-12-01"
+  },
+  {
+   "id": 8,
+   "title": "MAHA ally Sara Brenner named acting commissioner of the FDA",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/11/30/sara-brenner-new-acting-commissioner-fda-kyle-diamantas-resigns/",
+   "date": "2026-12-01"
+  },
+  {
+   "id": 9,
+   "title": "RSNA 2026: AI draft reporting, more breast cancer prediction, and PowerScribe shakeups",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/11/30/rsna-in-30-seconds-ai-draft-reporting-breast-cancer-prediction-powerscribe/",
+   "date": "2026-11-30"
+  },
+  {
+   "id": 10,
+   "title": "DEA Finalizes Telehealth Prescribing Rule for Controlled Substances",
+   "source": "MedPage Today",
+   "url": "https://www.medpagetoday.com/practicemanagement/telehealth/124098",
+   "date": "2026-12-01"
+  },
+  {
+   "id": 11,
+   "title": "Sogroya Label Expands; New Diabetic Ketoacidosis Algorithm; Brain Stim for Obesity?",
+   "source": "MedPage Today",
+   "url": "https://www.medpagetoday.com/endocrinology/generalendocrinology/124093",
+   "date": "2026-12-01"
+  },
+  {
+   "id": 12,
+   "title": "Sara Brenner again tapped to lead FDA as ‘acting’ commissioner",
+   "source": "Healthcare Dive",
+   "url": "https://www.healthcaredive.com/news/sara-brenner-fda-acting-commissioner-heidi-overton/876014/",
+   "date": "2026-12-01"
+  },
+  {
+   "id": 13,
+   "title": "Trump Administration Names 'MAHA Mom' to Lead FDA on Temporary Basis",
+   "source": "MedPage Today",
+   "url": "https://www.medpagetoday.com/publichealthpolicy/fdageneral/124085",
+   "date": "2026-12-01"
+  },
+  {
+   "id": 14,
+   "title": "Tenor Health’s Pennsylvania hospital turnaround ends in bankruptcy",
+   "source": "Healthcare Dive",
+   "url": "https://www.healthcaredive.com/news/tenors-pa-hospital-turnaround-ends-in-bankruptcy/875959/",
+   "date": "2026-12-01"
+  }
+ ]
+}
