@@ -1,0 +1,124 @@
+{
+ "date": "2026-12-03",
+ "status": "published",
+ "generated": "2026-12-03T13:18:22.529Z",
+ "check": {
+  "ok": true,
+  "reason": "The target is the system: billing incentives, AI coding tools, and a regulatory fix aimed at the wrong party. Patients, reporters and private individuals are not mocked. There are no invented numbers or quotes, nothing is quoted from the article, and the story involves no death, children or violence. The headline and take match the real story's premise (AI-driven upcoding and the question of penalizing doctors). 'Every visit' is plain satirical hyperbole, and the deadpan tone with the 'unreimbursed root-cause analysis' closer is clearly satire. The line about physicians being 'not yet paid per diagnosis code' is a loose rhetorical flourish, not a stated fact or statistic, so it passes."
+ },
+ "pick": {
+  "title": "Health care has an AI codemaxxing problem. Will penalizing doctors fix it?",
+  "source": "STAT",
+  "url": "https://www.statnews.com/2026/12/02/will-penalizing-doctors-fix-healthcare-codemaxxing-problem-ai-prognosis/",
+  "date": "2026-12-02",
+  "headline": "AI Codes Every Visit Higher; Health Care Considers Penalizing the Doctors",
+  "take": "A billing system built to reward complexity has now been handed software that finds complexity everywhere. The proposed fix is to penalize the physicians, who are the only participants in this arrangement not yet paid per diagnosis code. Root-cause analysis remains an unreimbursed service."
+ },
+ "candidates": [
+  {
+   "id": 0,
+   "title": "As Medicaid work requirements loom, states face uncertainty about how to proceed",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/12/03/medicaid-work-requirements-states-uncertain-hold-harmless-option/",
+   "date": "2026-12-03"
+  },
+  {
+   "id": 1,
+   "title": "RSNA 2026: FDA on generative AI in radiology, legal risks, and whole-body MRI anxiety",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/12/02/rsna-fda-generative-ai-radiology-liability-whole-body-mri-anxiety/",
+   "date": "2026-12-02"
+  },
+  {
+   "id": 2,
+   "title": "How STAT got inside Epic Systems",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/12/02/stat-epic-systems-investigation-inside-look/",
+   "date": "2026-12-02"
+  },
+  {
+   "id": 3,
+   "title": "Health care has an AI codemaxxing problem. Will penalizing doctors fix it?",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/12/02/will-penalizing-doctors-fix-healthcare-codemaxxing-problem-ai-prognosis/",
+   "date": "2026-12-02"
+  },
+  {
+   "id": 4,
+   "title": "Pharmalittle: We’re reading about mixed results for an AbbVie drug, Capricor challenging the FDA, and more",
+   "source": "STAT",
+   "url": "https://www.statnews.com/pharmalot/2026/12/02/abbvie-psychedelic-mixed-results-capricor-challenges-fda/",
+   "date": "2026-12-02"
+  },
+  {
+   "id": 5,
+   "title": "Bipartisan group of lawmakers oppose Medicare pay cut for doctors",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/12/02/health-news-bipartisan-lawmakers-oppose-medicare-pay-cut-for-doctors/",
+   "date": "2026-12-02"
+  },
+  {
+   "id": 6,
+   "title": "How Shaq’s company piggybacked onto a $16 million Medicaid contract",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/12/02/how-states-use-piggyback-contracts-medicaid-work-rules/",
+   "date": "2026-12-02"
+  },
+  {
+   "id": 7,
+   "title": "Opinion: Medical AI benchmarks are a mess. Here’s what should change",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/12/02/medical-ai-benchmarks-taxonomy-stanford-medhelm-consortium/",
+   "date": "2026-12-02"
+  },
+  {
+   "id": 8,
+   "title": "Vance's Midterm Regret; 300K Immigrants to Lose Medicare; MAHA Group's Spending",
+   "source": "MedPage Today",
+   "url": "https://www.medpagetoday.com/publichealthpolicy/healthpolicy/124106",
+   "date": "2026-12-02"
+  },
+  {
+   "id": 9,
+   "title": "Blaming HHS for Measles' Return Misses the Real Issue",
+   "source": "MedPage Today",
+   "url": "https://www.medpagetoday.com/opinion/second-opinions/124104",
+   "date": "2026-12-02"
+  },
+  {
+   "id": 10,
+   "title": "Care New England names new CEO",
+   "source": "Healthcare Dive",
+   "url": "https://www.healthcaredive.com/news/care-new-england-new-ceo-lisa-colombo/876136/",
+   "date": "2026-12-02"
+  },
+  {
+   "id": 11,
+   "title": "Hundreds of thousands of immigrants face Medicare loss from Big Beautiful Bill",
+   "source": "Healthcare Dive",
+   "url": "https://www.healthcaredive.com/news/thousands-of-immigrants-face-medicare-loss-from-big-beautiful-bill/876126/",
+   "date": "2026-12-02"
+  },
+  {
+   "id": 12,
+   "title": "CHAI’s CEO on how state AI sandboxes could fill the evidence gap",
+   "source": "Healthcare Dive",
+   "url": "https://www.healthcaredive.com/news/chais-ceo-on-how-state-ai-sandboxes-could-fill-the-evidence-gap/876124/",
+   "date": "2026-12-02"
+  },
+  {
+   "id": 13,
+   "title": "GSK tests Shingrix in heart attack, stroke trial",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/12/03/biotech-news-gsk-tests-shingrix-in-heart-attack-stroke-trial/",
+   "date": "2026-12-03"
+  },
+  {
+   "id": 14,
+   "title": "Rising health care costs are not affecting states equally",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/12/03/health-news-rising-health-care-costs-are-not-affecting-states-equally/",
+   "date": "2026-12-03"
+  }
+ ]
+}
