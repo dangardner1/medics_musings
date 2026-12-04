@@ -1,0 +1,124 @@
+{
+ "date": "2026-12-04",
+ "status": "published",
+ "generated": "2026-12-04T19:41:11.232Z",
+ "check": {
+  "ok": true,
+  "reason": "The target is the pharmaceutical industry and its pricing justifications, and patients are not mocked. The headline and take match the real story, in which shareholders want evidence for the R&D-cost claim. No numbers or quotes are invented, and 'Trust us' is a rhetorical stand-in for the industry's stance, not a quote from the article. The tone is dry and clinically literate, and the 'confirmatory trial' line is a real satirical joke. It involves no reporters, private individuals, death, children or violence."
+ },
+ "pick": {
+  "title": "Pharma companies say R&D spending justifies high drug prices. Shareholders are pressing to see the evidence",
+  "source": "STAT",
+  "url": "https://www.statnews.com/pharmalot/2026/12/03/pharma-companies-face-shareholder-proposals-to-disclose-rnd-spending-for-justifying-prices/",
+  "date": "2026-12-03",
+  "headline": "Drugmakers Asked to Show Their Work on Price-Justifying R&D Math",
+  "take": "For years the industry has said high prices are simply the cost of innovation. Now institutional investors want to know how R&D spending is determined for new launches. It's a modest request. 'Trust us' has had a remarkable run without ever needing a confirmatory trial."
+ },
+ "candidates": [
+  {
+   "id": 0,
+   "title": "FDA approves first drug for CNS lymphoma",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/12/04/biotech-news-fda-approves-first-drug-for-cns-lymphoma/",
+   "date": "2026-12-04"
+  },
+  {
+   "id": 1,
+   "title": "Roche wins FDA approval for Gazyva to treat the most common form of lupus",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/12/04/fda-approval-roche-gazyva-new-treatment-lupus-sle/",
+   "date": "2026-12-04"
+  },
+  {
+   "id": 2,
+   "title": "Pharmalittle: We’re reading about a cyberattack at Roche, FDA scrutiny of mRNA vaccines, and more",
+   "source": "STAT",
+   "url": "https://www.statnews.com/pharmalot/2026/12/04/roche-cyberattack-fda-scrutiny-of-mrna-vaccines/",
+   "date": "2026-12-04"
+  },
+  {
+   "id": 3,
+   "title": "Gearing up for the first FDA-approved psychedelics",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/12/04/readout-loud-podcast-psychedelics-infrastructure-fda-sanofi-biogen/",
+   "date": "2026-12-04"
+  },
+  {
+   "id": 4,
+   "title": "How Shaq’s Company Piggybacked Onto a $16M Medicaid Contract",
+   "source": "KFF Health News",
+   "url": "https://kffhealthnews.org/medicaid/shaquille-oneal-medicaid-eligibility-work-requirements-contract-piggybacking-missouri/",
+   "date": "2026-12-04"
+  },
+  {
+   "id": 5,
+   "title": "Pharma companies say R&D spending justifies high drug prices. Shareholders are pressing to see the evidence",
+   "source": "STAT",
+   "url": "https://www.statnews.com/pharmalot/2026/12/03/pharma-companies-face-shareholder-proposals-to-disclose-rnd-spending-for-justifying-prices/",
+   "date": "2026-12-03"
+  },
+  {
+   "id": 6,
+   "title": "Hospital use of generative AI explodes, data show",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/12/03/hospital-use-of-generative-ai-explosive-growth-health-tech/",
+   "date": "2026-12-03"
+  },
+  {
+   "id": 7,
+   "title": "Anti-aging exosome treatments are booming, despite FDA warnings and a lack of scientific backing",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/12/03/exosome-treatments-boom-unapproved-therapy-market-growth/",
+   "date": "2026-12-03"
+  },
+  {
+   "id": 8,
+   "title": "Will states delay enforcement of Medicaid work requirements?",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/12/03/medicaid-work-requirements-loom-measles-outbreak-vaccines-dc-diagnosis/",
+   "date": "2026-12-03"
+  },
+  {
+   "id": 9,
+   "title": "OpenEvidence rolls out free EHR integration for US hospitals",
+   "source": "Healthcare Dive",
+   "url": "https://www.healthcaredive.com/news/openevidence-free-hospital-ehr-integrations/876440/",
+   "date": "2026-12-04"
+  },
+  {
+   "id": 10,
+   "title": "Repealing Big Beautiful Bill’s healthcare provisions would cost $2T, conservative think tank warns",
+   "source": "Healthcare Dive",
+   "url": "https://www.healthcaredive.com/news/repealing-big-beautiful-bills-healthcare-provisions-would-cost-2t-conser/876418/",
+   "date": "2026-12-04"
+  },
+  {
+   "id": 11,
+   "title": "Oral Drug for Rare Brain Tumor Gets Green Light From FDA",
+   "source": "MedPage Today",
+   "url": "https://www.medpagetoday.com/hematologyoncology/braincancer/124128",
+   "date": "2026-12-03"
+  },
+  {
+   "id": 12,
+   "title": "Nurses Want Health System to Drop AI Scheduling Software",
+   "source": "MedPage Today",
+   "url": "https://www.medpagetoday.com/nursing/nursing/124125",
+   "date": "2026-12-03"
+  },
+  {
+   "id": 13,
+   "title": "Google deepens clinical AI push with new open model for developers",
+   "source": "Healthcare Dive",
+   "url": "https://www.healthcaredive.com/news/google-deepens-clinical-ai-push-with-new-open-model-for-developers/876272/",
+   "date": "2026-12-03"
+  },
+  {
+   "id": 14,
+   "title": "Period, pregnancy tracker Flo Health pushes into telehealth with Elektra acquisition",
+   "source": "Healthcare Dive",
+   "url": "https://www.healthcaredive.com/news/period-pregnancy-tracker-flo-health-pushes-into-telehealth-with-elektra-ac/876295/",
+   "date": "2026-12-03"
+  }
+ ]
+}
