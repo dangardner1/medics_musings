@@ -1,0 +1,22 @@
+{
+  "issue": 8,
+  "date": "2026-12-04",
+  "title": "Entry Is Covered, Exit Is Extra",
+  "preview": "Billing codes, bundled care, and a hospital turnstile with opinions.",
+  "jokes": [
+    {
+      "setup": "The hospital proudly announced its new bundled payment program.",
+      "punchline": "Everything is now one flat price, plus separate charges for the items that were bundled."
+    },
+    {
+      "setup": "My insurer says my claim was denied because it was coded as 'medically necessary.'",
+      "punchline": "Apparently the approved code is 'medically optional, but we admire your enthusiasm.'"
+    }
+  ],
+  "cartoon": {
+    "file": "cartoon.jpg",
+    "caption": "“Relax, admission is fully covered. It’s the exit that gets billed separately.”",
+    "alt": "A calm patient on a gurney holding a suitcase is wheeled toward a hospital turnstile machine beside a clerk with a giant rubber stamp."
+  },
+  "status": "send"
+}
