@@ -1,0 +1,124 @@
+{
+ "date": "2026-12-06",
+ "status": "published",
+ "generated": "2026-12-06T19:14:47.089Z",
+ "check": {
+  "ok": true,
+  "reason": "The target is the system: Humana, Ochsner, prior authorization bureaucracy and AI hype. Patients are not mocked, and no private individual, reporter or author is targeted. It invents no numbers, quotes or results, and quotes nothing from the article. It stays true to the story, an AI prior authorization pilot, and the jokes about the pilot not questioning whether prior auth should exist and about paperwork being mishandled at machine speed are clearly satirical commentary, not factual claims. The tone is dry and deadpan with no emojis or hashtags, and the story involves no death, children or violence."
+ },
+ "pick": {
+  "title": "Humana, Ochsner partner on AI prior authorization pilot",
+  "source": "Healthcare Dive",
+  "url": "https://www.healthcaredive.com/news/humana-ochsner-ai-prior-authorization-pilot/876397/",
+  "date": "2026-12-04",
+  "headline": "Humana and Ochsner Pilot AI to Make Asking Permission Faster, Not Unnecessary",
+  "take": "Prior authorization, a process that has long needed a second opinion, is getting an algorithm. The question of whether it should exist apparently did not clear the pilot's own review. Clinicians remain hopeful that the paperwork will now be mishandled at machine speed."
+ },
+ "candidates": [
+  {
+   "id": 0,
+   "title": "Journalists Discuss Iowa Lead Detonation, ‘Medicare for All,’ and ACA Open Enrollment",
+   "source": "KFF Health News",
+   "url": "https://kffhealthnews.org/on-air/december-5-2026-caregiving-m4a-iowa-lead-upf-measles-aca-open-enrollment/",
+   "date": "2026-12-05"
+  },
+  {
+   "id": 1,
+   "title": "FDA approves first drug for CNS lymphoma",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/12/04/biotech-news-fda-approves-first-drug-for-cns-lymphoma/",
+   "date": "2026-12-04"
+  },
+  {
+   "id": 2,
+   "title": "Roche wins FDA approval for Gazyva to treat the most common form of lupus",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/12/04/fda-approval-roche-gazyva-new-treatment-lupus-sle/",
+   "date": "2026-12-04"
+  },
+  {
+   "id": 3,
+   "title": "Pharmalittle: We’re reading about a cyberattack at Roche, FDA scrutiny of mRNA vaccines, and more",
+   "source": "STAT",
+   "url": "https://www.statnews.com/pharmalot/2026/12/04/roche-cyberattack-fda-scrutiny-of-mrna-vaccines/",
+   "date": "2026-12-04"
+  },
+  {
+   "id": 4,
+   "title": "Gearing up for the first FDA-approved psychedelics",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/12/04/readout-loud-podcast-psychedelics-infrastructure-fda-sanofi-biogen/",
+   "date": "2026-12-04"
+  },
+  {
+   "id": 5,
+   "title": "How Shaq’s Company Piggybacked Onto a $16M Medicaid Contract",
+   "source": "KFF Health News",
+   "url": "https://kffhealthnews.org/medicaid/shaquille-oneal-medicaid-eligibility-work-requirements-contract-piggybacking-missouri/",
+   "date": "2026-12-04"
+  },
+  {
+   "id": 6,
+   "title": "Pharma companies say R&D spending justifies high drug prices. Shareholders are pressing to see the evidence",
+   "source": "STAT",
+   "url": "https://www.statnews.com/pharmalot/2026/12/03/pharma-companies-face-shareholder-proposals-to-disclose-rnd-spending-for-justifying-prices/",
+   "date": "2026-12-03"
+  },
+  {
+   "id": 7,
+   "title": "Hospital use of generative AI explodes, data show",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/12/03/hospital-use-of-generative-ai-explosive-growth-health-tech/",
+   "date": "2026-12-03"
+  },
+  {
+   "id": 8,
+   "title": "Anti-aging exosome treatments are booming, despite FDA warnings and a lack of scientific backing",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/12/03/exosome-treatments-boom-unapproved-therapy-market-growth/",
+   "date": "2026-12-03"
+  },
+  {
+   "id": 9,
+   "title": "CT Scans Up Lung Cancer Survival; Added AI Best for Mammograms; Sibling Cancer Risk",
+   "source": "MedPage Today",
+   "url": "https://www.medpagetoday.com/hematologyoncology/lungcancer/124153",
+   "date": "2026-12-04"
+  },
+  {
+   "id": 10,
+   "title": "Most seniors still don’t know about Medicare’s GLP-1 pilot, survey finds",
+   "source": "Healthcare Dive",
+   "url": "https://www.healthcaredive.com/news/most-seniors-dont-know-about-medicares-glp-1-pilot/876469/",
+   "date": "2026-12-04"
+  },
+  {
+   "id": 11,
+   "title": "OpenEvidence rolls out free EHR integration for US hospitals",
+   "source": "Healthcare Dive",
+   "url": "https://www.healthcaredive.com/news/openevidence-free-hospital-ehr-integrations/876440/",
+   "date": "2026-12-04"
+  },
+  {
+   "id": 12,
+   "title": "Sutter Health eyes deal to add two-hospital Southern California system",
+   "source": "Healthcare Dive",
+   "url": "https://www.healthcaredive.com/news/sutter-health-community-memorial-deal-california-hospitals/876434/",
+   "date": "2026-12-04"
+  },
+  {
+   "id": 13,
+   "title": "Repealing Big Beautiful Bill’s healthcare provisions would cost $2T, conservative think tank warns",
+   "source": "Healthcare Dive",
+   "url": "https://www.healthcaredive.com/news/repealing-big-beautiful-bills-healthcare-provisions-would-cost-2t-conser/876418/",
+   "date": "2026-12-04"
+  },
+  {
+   "id": 14,
+   "title": "Humana, Ochsner partner on AI prior authorization pilot",
+   "source": "Healthcare Dive",
+   "url": "https://www.healthcaredive.com/news/humana-ochsner-ai-prior-authorization-pilot/876397/",
+   "date": "2026-12-04"
+  }
+ ]
+}
