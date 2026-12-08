@@ -1,0 +1,124 @@
+{
+ "date": "2026-12-08",
+ "status": "published",
+ "generated": "2026-12-08T00:28:12.842Z",
+ "check": {
+  "ok": true,
+  "reason": "The target is pharma, specifically Lilly's portfolio and market position. Patients, authors and reporters are not mocked. The headline accurately reflects the story, a Lilly drug beating another Lilly drug (Zepbound) head-to-head. No numbers or quotes are invented or taken from the article, and the story involves no death, children or violence. The tone is dry and deadpan, and the joke about a sponsor competing against its own product is real satire. 'Last year's launch' and 'guaranteed winner' are loose hyperbole rather than factual claims, so they don't warrant a fail."
+ },
+ "pick": {
+  "title": "Lilly’s triple-G drug beats Zepbound head-to-head",
+  "source": "STAT",
+  "url": "https://www.statnews.com/2026/12/07/biotech-news-lilly-triple-g-drug-beats-zepbound-head-to-head/",
+  "date": "2026-12-07",
+  "headline": "Lilly Drug Defeats Lilly Drug in Trial Won by Lilly",
+  "take": "A rigorous head-to-head design: one challenger, one incumbent, one sponsor, and a guaranteed winner. Investors can rest easy knowing that whichever injection prevails, the patent portfolio does too. Nothing says competition like a market where the main rival is last year's launch."
+ },
+ "candidates": [
+  {
+   "id": 0,
+   "title": "Pharmalittle: We’re reading about Sanofi ‘lagging,’ GLP-1 telehealth firms cutting corners, and more",
+   "source": "STAT",
+   "url": "https://www.statnews.com/pharmalot/2026/12/07/sanofi-is-lagging-glp1-telehealth-firms-cutting-corners/",
+   "date": "2026-12-07"
+  },
+  {
+   "id": 1,
+   "title": "States Seek New Momentum for Businesses To Pay ‘Fair Share’ of Medicaid",
+   "source": "KFF Health News",
+   "url": "https://kffhealthnews.org/medicaid/medicaid-employers-pay-fair-share-low-wage-workers-becerra-california-new-jersey/",
+   "date": "2026-12-07"
+  },
+  {
+   "id": 2,
+   "title": "Opinion: I’m a former Harvard Medical School dean, and I’m cautiously optimistic about AI for training future doctors",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/12/07/medical-school-ai-future-doctors-training/",
+   "date": "2026-12-07"
+  },
+  {
+   "id": 3,
+   "title": "FDA Clears First TMS for Comorbid PTSD and Depression",
+   "source": "MedPage Today",
+   "url": "https://www.medpagetoday.com/psychiatry/anxietystress/124171",
+   "date": "2026-12-07"
+  },
+  {
+   "id": 4,
+   "title": "New Option for Lupus Gets FDA's Blessing",
+   "source": "MedPage Today",
+   "url": "https://www.medpagetoday.com/rheumatology/lupus/124162",
+   "date": "2026-12-07"
+  },
+  {
+   "id": 5,
+   "title": "States are writing their own playbook as federal health AI rules remain murky",
+   "source": "Healthcare Dive",
+   "url": "https://www.healthcaredive.com/news/state-AI-healthcare-rules-outpace-federal-government/876229/",
+   "date": "2026-12-07"
+  },
+  {
+   "id": 6,
+   "title": "Inside Ro and Weight Watchers, race for profits is putting patients at risk, clinicians say",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/12/07/inside-ro-weight-watchers-glp1-profits-vs-patient-care/",
+   "date": "2026-12-07"
+  },
+  {
+   "id": 7,
+   "title": "Eli Lilly to advance monthly obesity drug to late-stage trials",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/12/07/eli-lilly-brenipatide-monthly-obesity-drug-advancing-late-stage-trials/",
+   "date": "2026-12-07"
+  },
+  {
+   "id": 8,
+   "title": "After Youth Gender Care Bans, Hormone Prescription Fills Fell",
+   "source": "MedPage Today",
+   "url": "https://www.medpagetoday.com/pediatrics/transgendermedicine/124165",
+   "date": "2026-12-07"
+  },
+  {
+   "id": 9,
+   "title": "Parasitic Twin Removed From 10-Year-Old's Abdomen",
+   "source": "MedPage Today",
+   "url": "https://www.medpagetoday.com/casestudies/pediatrics/124161",
+   "date": "2026-12-07"
+  },
+  {
+   "id": 10,
+   "title": "Lilly’s triple-G drug beats Zepbound head-to-head",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/12/07/biotech-news-lilly-triple-g-drug-beats-zepbound-head-to-head/",
+   "date": "2026-12-07"
+  },
+  {
+   "id": 11,
+   "title": "DEA limits kratom derivatives nationally",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/12/07/health-news-dea-limits-kratom-derivatives-nationally/",
+   "date": "2026-12-07"
+  },
+  {
+   "id": 12,
+   "title": "Opinion: Six governors: ‘The federal government has abdicated its responsibility’ on measles",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/12/07/measles-outbreaks-response-governors-california-connecticut-new-jersey-north-carolina-delaware/",
+   "date": "2026-12-07"
+  },
+  {
+   "id": 13,
+   "title": "Sanofi races to reinvent itself — and win back investor confidence — as patent cliff looms",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/12/07/sanofi-research-development-chief-paulo-fontoura-interview/",
+   "date": "2026-12-07"
+  },
+  {
+   "id": 14,
+   "title": "Dementia Risk Tied to Subtle Thinking Changes, Even in Healthy Older Adults",
+   "source": "MedPage Today",
+   "url": "https://www.medpagetoday.com/neurology/dementia/124172",
+   "date": "2026-12-07"
+  }
+ ]
+}
