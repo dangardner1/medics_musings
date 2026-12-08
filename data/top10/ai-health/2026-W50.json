@@ -1,0 +1,288 @@
+{
+ "list": "ai-health",
+ "week": "2026-W50",
+ "start": "2026-12-01",
+ "end": "2026-12-07",
+ "status": "review",
+ "generated": "2026-12-08T03:03:06.200Z",
+ "picks": [
+  {
+   "rank": 1,
+   "title": "Supplemental MRI screening for breast cancer in women identified as high risk using artificial intelligence in Sweden (ScreenTrustMRI): a randomised controlled trial",
+   "source": "Lancet",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43112877/",
+   "date": "2026-11-30",
+   "take": "A Lancet randomized trial uses AI to pick which high-risk women get supplemental breast MRI. Finally, an algorithm tested against outcomes rather than a slide deck, which is a low bar the field is only now learning to clear."
+  },
+  {
+   "rank": 2,
+   "title": "A blinded randomized non-inferiority evaluation of artificial intelligence-generated replies to patient-portal messages in adult neurology",
+   "source": "J Am Med Inform Assoc",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43109142/",
+   "date": "2026-11-30",
+   "take": "A blinded randomized non-inferiority trial of AI-drafted neurology portal replies. Patients may not notice the difference, which is either reassuring or an accurate description of how much of the inbox we already answered on autopilot."
+  },
+  {
+   "rank": 3,
+   "title": "Health care has an AI codemaxxing problem. Will penalizing doctors fix it?",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/12/02/will-penalizing-doctors-fix-healthcare-codemaxxing-problem-ai-prognosis/",
+   "date": "2026-12-02",
+   "take": "AI scribes help document everything, and payers are alarmed that everything now gets billed. The proposed fix is to penalize doctors, because the incentive structure that rewarded the coding is, as always, fine."
+  },
+  {
+   "rank": 4,
+   "title": "Hospital use of generative AI explodes, data show",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/12/03/hospital-use-of-generative-ai-explosive-growth-health-tech/",
+   "date": "2026-12-03",
+   "take": "Hospital generative AI use is exploding, according to the data. Evidence of benefit is presumably in the same folder as the evidence of the explosion, filed under coming soon."
+  },
+  {
+   "rank": 5,
+   "title": "Generative AI Chatbot Use for Mental Health Support, Symptoms, and Help-Seeking in Young Adults",
+   "source": "JAMA Netw Open",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43111824/",
+   "date": "2026-11-02",
+   "take": "Young adults are using generative AI chatbots for mental health support and help-seeking. The chatbot is available at 3 a.m. with no waitlist, which says more about our access problem than about the chatbot."
+  },
+  {
+   "rank": 6,
+   "title": "Humana, Ochsner partner on AI prior authorization pilot",
+   "source": "Healthcare Dive",
+   "url": "https://www.healthcaredive.com/news/humana-ochsner-ai-prior-authorization-pilot/876397/",
+   "date": "2026-12-04",
+   "take": "Humana and Ochsner pilot AI for prior authorization. Insurer and health system will now use machines to automate a paperwork fight both sides created, and we await the algorithmic arms race with professional interest."
+  },
+  {
+   "rank": 7,
+   "title": "Opinion: Medical AI benchmarks are a mess. Here’s what should change",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/12/02/medical-ai-benchmarks-taxonomy-stanford-medhelm-consortium/",
+   "date": "2026-12-02",
+   "take": "Medical AI benchmarks are a sprawling, incoherent patchwork of scores, argue two Stanford authors. Every model is state of the art on the test it picked for itself, a tradition medicine knows from its own surrogate endpoints."
+  },
+  {
+   "rank": 8,
+   "title": "Delays between CE mark and FDA regulatory approval of AI-enabled software for radiology",
+   "source": "NPJ Digit Med",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43132833/",
+   "date": "2026-08-22",
+   "take": "A study measures the lag between European CE mark and FDA clearance for radiology AI. Regulators move slowly while vendors move fast, and the radiologist is left deciding which press release counts as evidence."
+  },
+  {
+   "rank": 9,
+   "title": "Ambient digital scribes in health care: a scoping review and evaluation checklist",
+   "source": "Lancet Digit Health",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43103916/",
+   "date": "2026-11-27",
+   "take": "A Lancet Digital Health review of ambient scribes offers an evaluation checklist. A checklist for products already in thousands of exam rooms is a bold move, like writing the protocol after the first thousand patients."
+  },
+  {
+   "rank": 10,
+   "title": "OpenEvidence rolls out free EHR integration for US hospitals",
+   "source": "Healthcare Dive",
+   "url": "https://www.healthcaredive.com/news/openevidence-free-hospital-ehr-integrations/876440/",
+   "date": "2026-12-04",
+   "take": "OpenEvidence offers free EHR integration to US hospitals. Free is a famously sustainable business model in medicine, and clinicians will no doubt read the fine print about who is paying for it, right after clinic."
+  }
+ ],
+ "candidates": [
+  {
+   "id": 0,
+   "title": "Knowledge infrastructure for the artificial intelligence-enabled learning health system",
+   "source": "J Am Med Inform Assoc",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43138221/",
+   "date": "2026-12-04"
+  },
+  {
+   "id": 1,
+   "title": "Generative AI Chatbot Use for Mental Health Support, Symptoms, and Help-Seeking in Young Adults",
+   "source": "JAMA Netw Open",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43111824/",
+   "date": "2026-11-02"
+  },
+  {
+   "id": 2,
+   "title": "Mapping patient-perceived physician traits from nationwide online reviews with LLMs",
+   "source": "NPJ Digit Med",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43113713/",
+   "date": "2026-08-19"
+  },
+  {
+   "id": 3,
+   "title": "Delays between CE mark and FDA regulatory approval of AI-enabled software for radiology",
+   "source": "NPJ Digit Med",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43132833/",
+   "date": "2026-08-22"
+  },
+  {
+   "id": 4,
+   "title": "Evaluating retrieval-augmented large language models for pediatric cardiology knowledge using standardized questions",
+   "source": "NPJ Digit Med",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43108239/",
+   "date": "2026-08-17"
+  },
+  {
+   "id": 5,
+   "title": "A blinded randomized non-inferiority evaluation of artificial intelligence-generated replies to patient-portal messages in adult neurology",
+   "source": "J Am Med Inform Assoc",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43109142/",
+   "date": "2026-11-30"
+  },
+  {
+   "id": 6,
+   "title": "Toward federated large language models in medicine: a parameter-efficient framework for privacy-preserving, multi-institutional adaptation",
+   "source": "NPJ Digit Med",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43108147/",
+   "date": "2026-08-15"
+  },
+  {
+   "id": 7,
+   "title": "Lightweight non-contrast CT-based multimodal artificial intelligence for subtype classification of hepatic cystic echinococcosis in resource-limited clinical settings",
+   "source": "NPJ Digit Med",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43108276/",
+   "date": "2026-08-17"
+  },
+  {
+   "id": 8,
+   "title": "Five-year cost-effectiveness of AI for adult diabetic eye exams-a health system perspective",
+   "source": "NPJ Digit Med",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43119995/",
+   "date": "2026-08-20"
+  },
+  {
+   "id": 9,
+   "title": "What remains when the AI is wrong or off? the PACED profile for preserving clinical expertise in AI-mediated medicine",
+   "source": "J Am Med Inform Assoc",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43109164/",
+   "date": "2026-11-30"
+  },
+  {
+   "id": 10,
+   "title": "Toward a national framework for AI literacy in healthcare: multi-stakeholder insights, maturity-model gaps, and a proposed readiness survey",
+   "source": "J Am Med Inform Assoc",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43138643/",
+   "date": "2026-12-04"
+  },
+  {
+   "id": 11,
+   "title": "From capability to context: representational debt in autonomous biomedical AI agents",
+   "source": "J Am Med Inform Assoc",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43123917/",
+   "date": "2026-12-02"
+  },
+  {
+   "id": 12,
+   "title": "Supplemental MRI screening for breast cancer in women identified as high risk using artificial intelligence in Sweden (ScreenTrustMRI): a randomised controlled trial",
+   "source": "Lancet",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43112877/",
+   "date": "2026-11-30"
+  },
+  {
+   "id": 13,
+   "title": "Exploring a dynamic digital biomarker of illness severity in older ICU patients via interpretable time-series deep learning modeling",
+   "source": "NPJ Digit Med",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43113703/",
+   "date": "2026-08-20"
+  },
+  {
+   "id": 14,
+   "title": "Enhancing academic peer review through AI-human hybrid workflows",
+   "source": "NPJ Digit Med",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43145097/",
+   "date": "2026-12-06"
+  },
+  {
+   "id": 15,
+   "title": "Ambient digital scribes in health care: a scoping review and evaluation checklist",
+   "source": "Lancet Digit Health",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43103916/",
+   "date": "2026-11-27"
+  },
+  {
+   "id": 16,
+   "title": "Hospital use of generative AI explodes, data show",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/12/03/hospital-use-of-generative-ai-explosive-growth-health-tech/",
+   "date": "2026-12-03"
+  },
+  {
+   "id": 17,
+   "title": "RSNA 2026: FDA on generative AI in radiology, legal risks, and whole-body MRI anxiety",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/12/02/rsna-fda-generative-ai-radiology-liability-whole-body-mri-anxiety/",
+   "date": "2026-12-02"
+  },
+  {
+   "id": 18,
+   "title": "Health care has an AI codemaxxing problem. Will penalizing doctors fix it?",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/12/02/will-penalizing-doctors-fix-healthcare-codemaxxing-problem-ai-prognosis/",
+   "date": "2026-12-02"
+  },
+  {
+   "id": 19,
+   "title": "Opinion: Medical AI benchmarks are a mess. Here’s what should change",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/12/02/medical-ai-benchmarks-taxonomy-stanford-medhelm-consortium/",
+   "date": "2026-12-02"
+  },
+  {
+   "id": 20,
+   "title": "The FDA’s approach to regulating generative AI in radiology remains an ‘open question’",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/12/01/fda-radiology-generative-ai-regulation-open-question-rsna/",
+   "date": "2026-12-01"
+  },
+  {
+   "id": 21,
+   "title": "States are writing their own playbook as federal health AI rules remain murky",
+   "source": "Healthcare Dive",
+   "url": "https://www.healthcaredive.com/news/state-AI-healthcare-rules-outpace-federal-government/876229/",
+   "date": "2026-12-07"
+  },
+  {
+   "id": 22,
+   "title": "Opinion: I’m a former Harvard Medical School dean, and I’m cautiously optimistic about AI for training future doctors",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/12/07/medical-school-ai-future-doctors-training/",
+   "date": "2026-12-07"
+  },
+  {
+   "id": 23,
+   "title": "Humana, Ochsner partner on AI prior authorization pilot",
+   "source": "Healthcare Dive",
+   "url": "https://www.healthcaredive.com/news/humana-ochsner-ai-prior-authorization-pilot/876397/",
+   "date": "2026-12-04"
+  },
+  {
+   "id": 24,
+   "title": "Google deepens clinical AI push with new open model for developers",
+   "source": "Healthcare Dive",
+   "url": "https://www.healthcaredive.com/news/google-deepens-clinical-ai-push-with-new-open-model-for-developers/876272/",
+   "date": "2026-12-03"
+  },
+  {
+   "id": 25,
+   "title": "Medical Educators Want Students to Memorize Less. Will Exams Let Them?",
+   "source": "MedPage Today",
+   "url": "https://www.medpagetoday.com/opinion/second-opinions/124141",
+   "date": "2026-12-05"
+  },
+  {
+   "id": 26,
+   "title": "OpenEvidence rolls out free EHR integration for US hospitals",
+   "source": "Healthcare Dive",
+   "url": "https://www.healthcaredive.com/news/openevidence-free-hospital-ehr-integrations/876440/",
+   "date": "2026-12-04"
+  },
+  {
+   "id": 27,
+   "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+   "source": "Google DeepMind",
+   "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+   "date": "2026-12-01"
+  }
+ ]
+}
