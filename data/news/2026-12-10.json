@@ -1,0 +1,124 @@
+{
+ "date": "2026-12-10",
+ "status": "published",
+ "generated": "2026-12-10T01:27:02.621Z",
+ "check": {
+  "ok": true,
+  "reason": "The target is regulators and the oversight bureaucracy, with a nod to prior authorization friction. It does not mock patients, reporters or private individuals, and it doesn't touch death, children or violence. The tone is dry and deadpan, and the joke is real satire: the agencies can't say who oversees the AI. It invents no numbers or quotes. 'Puzzle' echoes the headline's own wording, which is acceptable. 'Comparing org charts' is clearly figurative. One minor note: 'autonomous' is a characterization the headline doesn't support, so consider dropping it to keep the take tied to the story."
+ },
+ "pick": {
+  "title": "White House, FDA, and state officials wrestle with ‘puzzle’ of health AI oversight",
+  "source": "STAT",
+  "url": "https://www.statnews.com/2026/12/09/white-house-fda-state-officials-wrestle-over-health-ai-oversight/",
+  "date": "2026-12-09",
+  "headline": "Regulators Confirm Health AI Is Overseen by Someone, Possibly Them",
+  "take": "Federal and state officials called oversight of autonomous health AI a puzzle, which is generous for a situation where the software is deployed and the agencies are still comparing org charts. A missing checkbox on a prior authorization form always has a clearly responsible party. The algorithm's oversight remains pending."
+ },
+ "candidates": [
+  {
+   "id": 0,
+   "title": "Trump administration wants the Supreme Court to review Oregon drug pricing transparency law",
+   "source": "STAT",
+   "url": "https://www.statnews.com/pharmalot/2026/12/09/trump-administration-wants-supreme-court-to-review-oregon-drug-pricing-transparency-law/",
+   "date": "2026-12-09"
+  },
+  {
+   "id": 1,
+   "title": "White House, FDA, and state officials wrestle with ‘puzzle’ of health AI oversight",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/12/09/white-house-fda-state-officials-wrestle-over-health-ai-oversight/",
+   "date": "2026-12-09"
+  },
+  {
+   "id": 2,
+   "title": "Democrats plan to highlight health insurers’ flaws as they press for ‘Medicare for All’",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/12/09/sanders-wyden-medicare-for-all-hearings-insurance-ceo/",
+   "date": "2026-12-09"
+  },
+  {
+   "id": 3,
+   "title": "The case for slowing down health AI, and other takeaways from the Machine Learning for Health symposium",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/12/09/machine-learning-conferences-neurips-ml4h-ai-prognosis/",
+   "date": "2026-12-09"
+  },
+  {
+   "id": 4,
+   "title": "Pharmalittle: We’re reading about a Tennessee PBM law, Swedish pushback against Trump, and more",
+   "source": "STAT",
+   "url": "https://www.statnews.com/pharmalot/2026/12/09/pbm-law-in-tennessee-swedish-pushback-against-trump-policy/",
+   "date": "2026-12-09"
+  },
+  {
+   "id": 5,
+   "title": "Journal editors: Diabetes Association CEO must go",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/12/09/health-news-journal-editors-say-diabetes-association-ceo-must-go/",
+   "date": "2026-12-09"
+  },
+  {
+   "id": 6,
+   "title": "Telehealth Is a Boon for Older Patients, but Will It Get Taken Away?",
+   "source": "KFF Health News",
+   "url": "https://kffhealthnews.org/aging/telehealth-telemedicine-older-patients-virtual-care-congress-authorization-new-old-age/",
+   "date": "2026-12-09"
+  },
+  {
+   "id": 7,
+   "title": "The FDA’s new technology chief sees AI, other tools as ‘supporting our experts’",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/12/09/fda-technology-chief-jared-seehafer-interview/",
+   "date": "2026-12-09"
+  },
+  {
+   "id": 8,
+   "title": "Opinion: I tried to use AI to organize my way out of postpartum anxiety",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/12/09/postpartum-anxiety-ai-organization-mental-health/",
+   "date": "2026-12-09"
+  },
+  {
+   "id": 9,
+   "title": "Oura joins ARPA-H’s heart failure AI moonshot",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/12/09/oura-arpa-h-heart-failure-smart-ring-ai-moonshot/",
+   "date": "2026-12-09"
+  },
+  {
+   "id": 10,
+   "title": "House’s government funding bill would curb White House effort to control research grants",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/12/08/house-funding-bill-extends-block-on-omb-science-grant-control/",
+   "date": "2026-12-08"
+  },
+  {
+   "id": 11,
+   "title": "The U.K. struck a drug pricing deal with the U.S. One European country thinks it was a lousy one",
+   "source": "STAT",
+   "url": "https://www.statnews.com/pharmalot/2026/12/08/swedish-agency-different-approach-than-uk-trump-mfn-policy-assessing-drugs/",
+   "date": "2026-12-08"
+  },
+  {
+   "id": 12,
+   "title": "The Trouble With Hollywood's Wellness Drip Fixation",
+   "source": "MedPage Today",
+   "url": "https://www.medpagetoday.com/popmedicine/popmedicine/124201",
+   "date": "2026-12-09"
+  },
+  {
+   "id": 13,
+   "title": "FDA Leader's Secret Alias; Lawmakers Want Journals Probed; NIH Preprint Mandate",
+   "source": "MedPage Today",
+   "url": "https://www.medpagetoday.com/publichealthpolicy/healthpolicy/124199",
+   "date": "2026-12-09"
+  },
+  {
+   "id": 14,
+   "title": "Targeted C. Diff Screening Linked to Fewer Hospital-Acquired Infections",
+   "source": "MedPage Today",
+   "url": "https://www.medpagetoday.com/hospitalbasedmedicine/infectioncontrol/124195",
+   "date": "2026-12-09"
+  }
+ ]
+}
