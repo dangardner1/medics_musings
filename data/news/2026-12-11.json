@@ -1,0 +1,124 @@
+{
+ "date": "2026-12-11",
+ "status": "review",
+ "generated": "2026-12-11T04:20:50.312Z",
+ "check": {
+  "ok": false,
+  "reason": "The satire correctly targets regulators and never touches patients, but it asserts facts the headline doesn't support. 'Agree... disagree on whose' and 'offered no immediate solutions' present an agreement, a disagreement and an absence of proposals as real reporting, and the rules bar invented results. It also puts 'puzzle' in quotation marks as something officials said, which lifts wording from the article. Rewrite it to stay with what the headline establishes, that officials are struggling to work out who oversees health AI, and let the joke come from that rather than from added specifics."
+ },
+ "pick": {
+  "title": "White House, FDA, and state officials wrestle with ‘puzzle’ of health AI oversight",
+  "source": "STAT",
+  "url": "https://www.statnews.com/2026/12/09/white-house-fda-state-officials-wrestle-over-health-ai-oversight/",
+  "date": "2026-12-09",
+  "headline": "Officials Agree Autonomous Health AI Needs Oversight, Disagree on Whose",
+  "take": "Federal and state officials called the question of who regulates autonomous AI tools a 'puzzle' and offered no immediate solutions. Medicine has always been a field where the patient needs a clear attending of record. The software, apparently, gets a panel discussion."
+ },
+ "candidates": [
+  {
+   "id": 0,
+   "title": "Democrats to target insurance execs",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/12/10/democrats-health-insurer-hearings-medicare-for-all-government-shutdown/",
+   "date": "2026-12-10"
+  },
+  {
+   "id": 1,
+   "title": "Health AI regulatory confusion continues, and FDA warns telehealth GLP-1 marketers",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/12/10/ai-regulation-jared-seehafer-interview-glp1-marketing-health-tech/",
+   "date": "2026-12-10"
+  },
+  {
+   "id": 2,
+   "title": "How AI could reshape IVF treatments",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/12/10/health-news-how-ai-could-reshape-ivf-treatments/",
+   "date": "2026-12-10"
+  },
+  {
+   "id": 3,
+   "title": "Trump administration wants the Supreme Court to review Oregon drug pricing transparency law",
+   "source": "STAT",
+   "url": "https://www.statnews.com/pharmalot/2026/12/09/trump-administration-wants-supreme-court-to-review-oregon-drug-pricing-transparency-law/",
+   "date": "2026-12-09"
+  },
+  {
+   "id": 4,
+   "title": "White House, FDA, and state officials wrestle with ‘puzzle’ of health AI oversight",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/12/09/white-house-fda-state-officials-wrestle-over-health-ai-oversight/",
+   "date": "2026-12-09"
+  },
+  {
+   "id": 5,
+   "title": "Democrats plan to highlight health insurers’ flaws as they press for ‘Medicare for All’",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/12/09/sanders-wyden-medicare-for-all-hearings-insurance-ceo/",
+   "date": "2026-12-09"
+  },
+  {
+   "id": 6,
+   "title": "As Congress Vows to Probe Drugmakers, States Move Ahead With Drug Price Regulation",
+   "source": "MedPage Today",
+   "url": "https://www.medpagetoday.com/publichealthpolicy/healthpolicy/124228",
+   "date": "2026-12-10"
+  },
+  {
+   "id": 7,
+   "title": "Stem Cell Clinic Warned by FDA",
+   "source": "MedPage Today",
+   "url": "https://www.medpagetoday.com/publichealthpolicy/publichealth/124227",
+   "date": "2026-12-10"
+  },
+  {
+   "id": 8,
+   "title": "FTC to allow Cencora-EyeSouth merger, with carve-out",
+   "source": "Healthcare Dive",
+   "url": "https://www.healthcaredive.com/news/ftc-to-allow-cencora-eyesouth-merger-with-carve-out/876976/",
+   "date": "2026-12-10"
+  },
+  {
+   "id": 9,
+   "title": "'Natural' Food Dyes and Heart Risks; 'Medicare for All' Plan; Hospital Cyberattacks",
+   "source": "MedPage Today",
+   "url": "https://www.medpagetoday.com/publichealthpolicy/medicare/124211",
+   "date": "2026-12-10"
+  },
+  {
+   "id": 10,
+   "title": "Massachusetts watchdog demands UnitedHealth, other firms rein in health spending",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/12/10/massachusetts-health-care-cost-regulator-targets-bcbs-unitedhealthcare/",
+   "date": "2026-12-10"
+  },
+  {
+   "id": 11,
+   "title": "First Generic Progesterone Vaginal Gel Approved for Infertility",
+   "source": "MedPage Today",
+   "url": "https://www.medpagetoday.com/endocrinology/infertility/124229",
+   "date": "2026-12-10"
+  },
+  {
+   "id": 12,
+   "title": "Preventing heart disease means acting across a lifetime, guidelines say in a major shift",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/12/10/new-cardiovascular-disease-prevention-guidelines-infancy-to-old-age/",
+   "date": "2026-12-10"
+  },
+  {
+   "id": 13,
+   "title": "Warren Buffett called health care an economic ‘tapeworm.’ He couldn’t stop it",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/12/10/warren-buffett-healthcare-costs-joint-project-dimon-bezos-haven/",
+   "date": "2026-12-10"
+  },
+  {
+   "id": 14,
+   "title": "Cotiviti rebrands to Structure Health, targets waste in healthcare",
+   "source": "Healthcare Dive",
+   "url": "https://www.healthcaredive.com/news/cotiviti-rebrands-to-structure-health-targets-waste-in-healthcare/876925/",
+   "date": "2026-12-10"
+  }
+ ]
+}
