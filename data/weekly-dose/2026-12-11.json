@@ -1,0 +1,22 @@
+{
+  "issue": 9,
+  "date": "2026-12-11",
+  "title": "Festive Pizza, Pending Approval",
+  "preview": "Alert fatigue gets an alert, and the holiday bonus arrives in a box.",
+  "jokes": [
+    {
+      "setup": "Our EHR was generating so many pop-up alerts that clinicians stopped reading them, so the hospital installed a new alert.",
+      "punchline": "It warns you when you've dismissed too many alerts. Early results show it is the most dismissed alert in the system."
+    },
+    {
+      "setup": "Residency duty hours are capped at 80 a week, averaged over four weeks.",
+      "punchline": "It's a lovely rule. The average is calculated by a man who has never met a week."
+    }
+  ],
+  "cartoon": {
+    "file": "cartoon.jpg",
+    "caption": "“In recognition of a difficult year, leadership has approved one festive pizza. Please form a line.”",
+    "alt": "A cheerful administrator offers a single pizza box to three exhausted clinicians slumped at a break room table beside a holiday tree made of an IV pole."
+  },
+  "status": "send"
+}
