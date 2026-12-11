@@ -18,5 +18,7 @@
     "caption": "“In recognition of a difficult year, leadership has approved one festive pizza. Please form a line.”",
     "alt": "A cheerful administrator offers a single pizza box to three exhausted clinicians slumped at a break room table beside a holiday tree made of an IV pole."
   },
-  "status": "send"
+  "status": "sent",
+  "sent_at": "2026-12-11T14:01:54.120Z",
+  "campaign_id": "eaa69d832b"
 }
