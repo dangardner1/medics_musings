@@ -1,0 +1,124 @@
+{
+ "date": "2026-12-12",
+ "status": "review",
+ "generated": "2026-12-12T04:07:46.626Z",
+ "check": {
+  "ok": false,
+  "reason": "The 'six executives cleared $100 million' claim doesn't appear in the real headline, and nothing supplied supports it. Only the 19% and $4.3 billion figures are verifiable, so this reads as an invented or unverified number presented as fact. The target (executives and the system) and the deadpan tone are fine, there is no patient mockery, and the piece is satirical. Remove the six-executives figure or replace it with something confirmed by the headline or summary, and it should pass."
+ },
+ "pick": {
+  "title": "Average health care CEO pay jumps 19% as execs take home a collective $4.3 billion",
+  "source": "STAT",
+  "url": "https://www.statnews.com/2026/12/11/health-care-affordability-ceo-compensation-tops-4-billion-dollars/",
+  "date": "2026-12-11",
+  "headline": "Health Care Executives Collect $4.3 Billion After Another Difficult Year of Cost Containment",
+  "take": "Average CEO pay rose 19 percent, and six executives cleared $100 million. Nothing in the health system is scarce, evidently, except prior authorization approvals, nursing staff and patience. We're told the money is simply a reflection of value, though the invoice for that value keeps landing on patients."
+ },
+ "candidates": [
+  {
+   "id": 0,
+   "title": "Congress passes stopgap funding bill with ‘skinny’ health package. Here’s what’s in it",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/12/11/congress-stopgap-funding-bill-health-care/",
+   "date": "2026-12-12"
+  },
+  {
+   "id": 1,
+   "title": "BioNTech’s deal with founders’ new startup falls apart",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/12/11/biontech-arife-deal-falls-apart/",
+   "date": "2026-12-11"
+  },
+  {
+   "id": 2,
+   "title": "Pharmalittle: We’re reading about U.K. pharma rebates, Novo Nordisk leadership changes, and more",
+   "source": "STAT",
+   "url": "https://www.statnews.com/pharmalot/2026/12/11/uk-pharma-rebates-novo-nordisk-leadership-changes/",
+   "date": "2026-12-11"
+  },
+  {
+   "id": 3,
+   "title": "A conversation with Novartis CEO Vas Narasimhan on AI and the pharma giant’s future",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/12/11/novartis-ceo-vas-narasimhan-interview-readout-loud-podcast/",
+   "date": "2026-12-11"
+  },
+  {
+   "id": 4,
+   "title": "CMS delays consequential rule on trans youth care",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/12/11/health-news-cms-delays-consequential-medicaid-rule-on-trans-youth-care/",
+   "date": "2026-12-11"
+  },
+  {
+   "id": 5,
+   "title": "Average health care CEO pay jumps 19% as execs take home a collective $4.3 billion",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/12/11/health-care-affordability-ceo-compensation-tops-4-billion-dollars/",
+   "date": "2026-12-11"
+  },
+  {
+   "id": 6,
+   "title": "For Mildly Obstructed COPD, Report Offers Treatment Algorithm",
+   "source": "MedPage Today",
+   "url": "https://www.medpagetoday.com/pulmonology/smokingcopd/124239",
+   "date": "2026-12-11"
+  },
+  {
+   "id": 7,
+   "title": "Half of state Medicaid programs expect budget deficits in 2027: KFF",
+   "source": "Healthcare Dive",
+   "url": "https://www.healthcaredive.com/news/half-of-state-medicaid-programs-expect-budget-deficits-in-2027-kff/877094/",
+   "date": "2026-12-11"
+  },
+  {
+   "id": 8,
+   "title": "Oracle’s Ellison in the hot seat as lawmakers scrutinize VA EHR project",
+   "source": "Healthcare Dive",
+   "url": "https://www.healthcaredive.com/news/oracles-ellison-in-the-hot-seat-as-lawmakers-scrutinize-va-ehr-project/877093/",
+   "date": "2026-12-11"
+  },
+  {
+   "id": 9,
+   "title": "As Congress Vows to Probe Drugmakers, States Move Ahead With Drug Price Regulation",
+   "source": "MedPage Today",
+   "url": "https://www.medpagetoday.com/publichealthpolicy/healthpolicy/124228",
+   "date": "2026-12-10"
+  },
+  {
+   "id": 10,
+   "title": "Humana issues rosy earnings outlook despite Medicare Advantage risks",
+   "source": "Healthcare Dive",
+   "url": "https://www.healthcaredive.com/news/humana-issues-rosy-earnings-outlook-despite-medicare-advantage-risks/877009/",
+   "date": "2026-12-10"
+  },
+  {
+   "id": 11,
+   "title": "FTC to allow Cencora-EyeSouth merger, with carve-out",
+   "source": "Healthcare Dive",
+   "url": "https://www.healthcaredive.com/news/ftc-to-allow-cencora-eyesouth-merger-with-carve-out/876976/",
+   "date": "2026-12-10"
+  },
+  {
+   "id": 12,
+   "title": "In a Post-Election Haze, MAHA’s Path Snarled by Varying Priorities and Identities",
+   "source": "KFF Health News",
+   "url": "https://kffhealthnews.org/elections/maha-movement-midterms-priorities-identities-blur-future-agenda-calley-means-stephen-miller-rfk-jr/",
+   "date": "2026-12-11"
+  },
+  {
+   "id": 13,
+   "title": "Massachusetts watchdog demands UnitedHealth, other firms rein in health spending",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/12/10/massachusetts-health-care-cost-regulator-targets-bcbs-unitedhealthcare/",
+   "date": "2026-12-10"
+  },
+  {
+   "id": 14,
+   "title": "Orforglipron Picks Up Approval for Type 2 Diabetes",
+   "source": "MedPage Today",
+   "url": "https://www.medpagetoday.com/endocrinology/diabetes/124253",
+   "date": "2026-12-11"
+  }
+ ]
+}
