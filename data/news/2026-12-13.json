@@ -1,0 +1,124 @@
+{
+ "date": "2026-12-13",
+ "status": "published",
+ "generated": "2026-12-13T02:48:22.565Z",
+ "check": {
+  "ok": true,
+  "reason": "The target is Congress and its short-term extensions, with no patients, private individuals or reporters mocked. It is dry and deadpan, and it is satirical rather than a plain restatement. It fits the real story, a stopgap bill with a pared-down health package, and the three-month extension matches that bill. It quotes nothing from the article and does not touch death, children or violence."
+ },
+ "pick": {
+  "title": "Congress passes stopgap funding bill with ‘skinny’ health package. Here’s what’s in it",
+  "source": "STAT",
+  "url": "https://www.statnews.com/2026/12/11/congress-stopgap-funding-bill-health-care/",
+  "date": "2026-12-12",
+  "headline": "Congress Extends Medicare Programs Three Months, Calls It Long-Term Planning",
+  "take": "The bipartisan health package was set aside so lawmakers could extend expiring Medicare programs and doctor pay for one quarter. Practices can now budget the way Congress does: three months at a time, followed by a deadline and a press release about bipartisan resolve."
+ },
+ "candidates": [
+  {
+   "id": 0,
+   "title": "Congress passes stopgap funding bill with ‘skinny’ health package. Here’s what’s in it",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/12/11/congress-stopgap-funding-bill-health-care/",
+   "date": "2026-12-12"
+  },
+  {
+   "id": 1,
+   "title": "BioNTech’s deal with founders’ new startup falls apart",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/12/11/biontech-arife-deal-falls-apart/",
+   "date": "2026-12-11"
+  },
+  {
+   "id": 2,
+   "title": "Evidence for Magnesium Supplements' Sleep, Anxiety Claims Doesn't Match the Hype",
+   "source": "MedPage Today",
+   "url": "https://www.medpagetoday.com/primarycare/alternativemedicine/124220",
+   "date": "2026-12-12"
+  },
+  {
+   "id": 3,
+   "title": "For Mildly Obstructed COPD, Report Offers Treatment Algorithm",
+   "source": "MedPage Today",
+   "url": "https://www.medpagetoday.com/pulmonology/smokingcopd/124239",
+   "date": "2026-12-11"
+  },
+  {
+   "id": 4,
+   "title": "Half of state Medicaid programs expect budget deficits in 2027: KFF",
+   "source": "Healthcare Dive",
+   "url": "https://www.healthcaredive.com/news/half-of-state-medicaid-programs-expect-budget-deficits-in-2027-kff/877094/",
+   "date": "2026-12-11"
+  },
+  {
+   "id": 5,
+   "title": "Oracle’s Ellison in the hot seat as lawmakers scrutinize VA EHR project",
+   "source": "Healthcare Dive",
+   "url": "https://www.healthcaredive.com/news/oracles-ellison-in-the-hot-seat-as-lawmakers-scrutinize-va-ehr-project/877093/",
+   "date": "2026-12-11"
+  },
+  {
+   "id": 6,
+   "title": "FDA Approves First Treatment for Primary Pyruvate Dehydrogenase Complex Deficiency",
+   "source": "FDA",
+   "url": "http://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-primary-pyruvate-dehydrogenase-complex-deficiency",
+   "date": "2026-12-11"
+  },
+  {
+   "id": 7,
+   "title": "At ASH, excitement over Beam’s sickle cell candidate and advances in multiple myeloma",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/12/12/sickle-cell-beam-lymphoma-beone-myeloma-gilead-cure/",
+   "date": "2026-12-12"
+  },
+  {
+   "id": 8,
+   "title": "Beam Therapeutics’ CRISPR therapy for sickle cell disease post strong results",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/12/12/beam-therapeutics-crispr-therapy-sickle-cell-disease/",
+   "date": "2026-12-12"
+  },
+  {
+   "id": 9,
+   "title": "Journalists Assess Healthcare Costs, Your Measles Risk, and a Maternal Health Deficit",
+   "source": "KFF Health News",
+   "url": "https://kffhealthnews.org/on-air/december-12-2026-high-healthcare-costs-measles-maternal-health/",
+   "date": "2026-12-12"
+  },
+  {
+   "id": 10,
+   "title": "Myeloma researchers are grappling with a word that once felt unreachable: cure",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/12/12/multiple-myeloma-cure-defined-new-hope-blood-cancer-patients/",
+   "date": "2026-12-12"
+  },
+  {
+   "id": 11,
+   "title": "Orforglipron Picks Up Approval for Type 2 Diabetes",
+   "source": "MedPage Today",
+   "url": "https://www.medpagetoday.com/endocrinology/diabetes/124253",
+   "date": "2026-12-11"
+  },
+  {
+   "id": 12,
+   "title": "More Protein, Less Sugar: What to Make of the Proposed School Lunch Rules",
+   "source": "MedPage Today",
+   "url": "https://www.medpagetoday.com/opinion/second-opinions/124246",
+   "date": "2026-12-11"
+  },
+  {
+   "id": 13,
+   "title": "NIH to study Ozempic as long Covid treatment",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/12/11/biotech-news-nih-will-study-ozempic-as-long-covid-treatment/",
+   "date": "2026-12-11"
+  },
+  {
+   "id": 14,
+   "title": "Up and down the ladder: The latest comings and goings",
+   "source": "STAT",
+   "url": "https://www.statnews.com/pharmalot/2026/12/11/pharma-biotech-up-down-the-ladder-jobs/",
+   "date": "2026-12-11"
+  }
+ ]
+}
