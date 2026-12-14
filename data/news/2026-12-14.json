@@ -1,0 +1,124 @@
+{
+ "date": "2026-12-14",
+ "status": "review",
+ "generated": "2026-12-14T02:26:26.122Z",
+ "check": {
+  "ok": false,
+  "reason": "The satirical headline says \"Six-Month Delay,\" but the real headline only mentions an \"option for delay\" and gives no length. The six-month figure is an invented number presented as fact. The target (state governments, contractors, bureaucracy) and the tone are fine, and it doesn't mock patients. To pass, drop the specific duration, e.g. \"Twelve States Decline Option to Delay, Eager to Begin Paperwork Immediately,\" and change \"extra time\" in the take to match."
+ },
+ "pick": {
+  "title": "12 GOP-Led States Press Ahead With Medicaid Work Rules Despite Option for Delay",
+  "source": "MedPage Today",
+  "url": "https://www.medpagetoday.com/publichealthpolicy/medicaid/124256",
+  "date": "2026-12-13",
+  "headline": "Twelve States Decline Six-Month Delay, Eager to Begin Paperwork Immediately",
+  "take": "Offered extra time to prepare, a dozen states chose the faster route to administrative complexity. Nothing signals confidence like launching a new verification bureaucracy on schedule. Somewhere, a contractor is already drafting the press release about streamlined processes, and the forms are not yet in the building."
+ },
+ "candidates": [
+  {
+   "id": 0,
+   "title": "12 GOP-Led States Press Ahead With Medicaid Work Rules Despite Option for Delay",
+   "source": "MedPage Today",
+   "url": "https://www.medpagetoday.com/publichealthpolicy/medicaid/124256",
+   "date": "2026-12-13"
+  },
+  {
+   "id": 1,
+   "title": "Evidence for Magnesium Supplements' Sleep, Anxiety Claims Doesn't Match the Hype",
+   "source": "MedPage Today",
+   "url": "https://www.medpagetoday.com/primarycare/alternativemedicine/124220",
+   "date": "2026-12-12"
+  },
+  {
+   "id": 2,
+   "title": "ASH highlights: Incyte’s ‘989 shows promise, fecal transplants surprise, and Francis Collins speaks",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/12/13/ash-myelofibrosis-incyte-989-jakafi-francis-collins-research-funding/",
+   "date": "2026-12-13"
+  },
+  {
+   "id": 3,
+   "title": "Fecal microbiota capsules may cut risk of complications in blood cancer treatment",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/12/13/blood-cancer-fecal-microbiota-capsules-graft-v-host-ash-meeting/",
+   "date": "2026-12-13"
+  },
+  {
+   "id": 4,
+   "title": "At ASH, excitement over Beam’s sickle cell candidate and advances in multiple myeloma",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/12/12/sickle-cell-beam-lymphoma-beone-myeloma-gilead-cure/",
+   "date": "2026-12-12"
+  },
+  {
+   "id": 5,
+   "title": "Beam Therapeutics’ CRISPR therapy for sickle cell disease post strong results",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/12/12/beam-therapeutics-crispr-therapy-sickle-cell-disease/",
+   "date": "2026-12-12"
+  },
+  {
+   "id": 6,
+   "title": "DLBCL Combination Delays Progression in Second-Line",
+   "source": "MedPage Today",
+   "url": "https://www.medpagetoday.com/meetingcoverage/ashhematology/124260",
+   "date": "2026-12-13"
+  },
+  {
+   "id": 7,
+   "title": "'It's Much Higher Than 20% Right Now': What We Heard This Week",
+   "source": "MedPage Today",
+   "url": "https://www.medpagetoday.com/opinion/what-we-heard/124240",
+   "date": "2026-12-13"
+  },
+  {
+   "id": 8,
+   "title": "Progression Slowed by 50% in R/R Myeloma With Novel Combination Regimen",
+   "source": "MedPage Today",
+   "url": "https://www.medpagetoday.com/meetingcoverage/ashhematology/124259",
+   "date": "2026-12-13"
+  },
+  {
+   "id": 9,
+   "title": "The Unspoken Realities of Physician Health Programs",
+   "source": "MedPage Today",
+   "url": "https://www.medpagetoday.com/opinion/second-opinions/124234",
+   "date": "2026-12-13"
+  },
+  {
+   "id": 10,
+   "title": "Chemo-Free Regimen Touted as 'New Global Standard' in Mantle Cell Lymphoma",
+   "source": "MedPage Today",
+   "url": "https://www.medpagetoday.com/meetingcoverage/ashhematology/124258",
+   "date": "2026-12-13"
+  },
+  {
+   "id": 11,
+   "title": "Trio of Treatments Offers Hope in Sickle Cell Disease",
+   "source": "MedPage Today",
+   "url": "https://www.medpagetoday.com/meetingcoverage/ashhematology/124257",
+   "date": "2026-12-12"
+  },
+  {
+   "id": 12,
+   "title": "Treatments for Stroke; Cannabis Use and Falls; Earlier Use of HPV Vaccine",
+   "source": "MedPage Today",
+   "url": "https://www.medpagetoday.com/podcasts/healthwatch/124250",
+   "date": "2026-12-12"
+  },
+  {
+   "id": 13,
+   "title": "Fatal Events in Lymphoma Trial Cloud Drug's Future",
+   "source": "MedPage Today",
+   "url": "https://www.medpagetoday.com/meetingcoverage/ashhematology/124255",
+   "date": "2026-12-12"
+  },
+  {
+   "id": 14,
+   "title": "Who Else Was in the Exam Room?",
+   "source": "MedPage Today",
+   "url": "https://www.medpagetoday.com/opinion/second-opinions/124237",
+   "date": "2026-12-12"
+  }
+ ]
+}
