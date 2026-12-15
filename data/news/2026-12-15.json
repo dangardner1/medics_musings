@@ -1,0 +1,124 @@
+{
+ "date": "2026-12-15",
+ "status": "published",
+ "generated": "2026-12-15T08:33:55.816Z",
+ "check": {
+  "ok": true,
+  "reason": "The target is MedPAC and the payment bureaucracy, not patients, authors, or private individuals. The take matches the real headline: inflation-based physician pay and a 1% hospital boost for 2028. It invents no quotes or figures, quotes nothing from the article, and avoids death, children, and violence. The tone is dry and deadpan, and the joke is that indexing pay to inflation is basic arithmetic dressed up as a bold recommendation. One soft spot is 'Two Years Early', which infers the timing from the 2028 date and is not stated in the source. It reads as satirical framing rather than a factual claim, so it passes."
+ },
+ "pick": {
+  "title": "MedPAC to recommend inflation-based doctor pay, 1% hospital boost for 2028",
+  "source": "Healthcare Dive",
+  "url": "https://www.healthcaredive.com/news/medpac-advances-doctor-hospital-pay-recommendations/877210/",
+  "date": "2026-12-14",
+  "headline": "MedPAC Bravely Recommends Doctor Pay Keep Pace With Prices, Two Years Early",
+  "take": "Pegging physician pay to inflation is presented as a recommendation rather than basic arithmetic, and it is aimed at 2028, so everyone has time to forget it. Hospitals would get a 1% boost, which should cover whichever expense isn't rising."
+ },
+ "candidates": [
+  {
+   "id": 0,
+   "title": "Who’s making nine figures in health care, and the hospital scene in GTA 6",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/12/14/health-care-ceo-compensation-humana-medicare-advantage-strategy-health-care-inc/",
+   "date": "2026-12-14"
+  },
+  {
+   "id": 1,
+   "title": "Lilly’s GLP-1 pill wins another FDA approval",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/12/14/biotech-news-eli-lilly-glp-1-pill-wins-another-fda-approval/",
+   "date": "2026-12-14"
+  },
+  {
+   "id": 2,
+   "title": "Capricor Therapeutics replaces CEO following FDA rejection",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/12/14/capricor-therapeutics-replaces-ceo-following-fda-rejection/",
+   "date": "2026-12-14"
+  },
+  {
+   "id": 3,
+   "title": "Medicaid, a Key US Safety Net, Is Already Fraying Under Trump’s Work Rules",
+   "source": "KFF Health News",
+   "url": "https://kffhealthnews.org/medicaid/medicaid-work-requirements-federal-delay-states-uninsured-red-tape/",
+   "date": "2026-12-14"
+  },
+  {
+   "id": 4,
+   "title": "Opinion: Invivyd CEO: The measles discussion-to-innovation ratio is all wrong",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/12/14/measles-vaccine-alternatives-monoclonal-antibodies-invivyd-oped/",
+   "date": "2026-12-14"
+  },
+  {
+   "id": 5,
+   "title": "AI could make the biggest impact at safety-net hospitals. Can they implement it safely?",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/12/14/deploying-ai-tools-safety-net-hospitals-lessons-parkland-health/",
+   "date": "2026-12-14"
+  },
+  {
+   "id": 6,
+   "title": "Froedtert ThedaCare CEO departs",
+   "source": "Healthcare Dive",
+   "url": "https://www.healthcaredive.com/news/froedtert-thedacare-ceo-departs/877227/",
+   "date": "2026-12-14"
+  },
+  {
+   "id": 7,
+   "title": "MedPAC to recommend inflation-based doctor pay, 1% hospital boost for 2028",
+   "source": "Healthcare Dive",
+   "url": "https://www.healthcaredive.com/news/medpac-advances-doctor-hospital-pay-recommendations/877210/",
+   "date": "2026-12-14"
+  },
+  {
+   "id": 8,
+   "title": "Scaling AI in patient communications without rebuilding security each time",
+   "source": "Healthcare Dive",
+   "url": "https://www.healthcaredive.com/spons/scaling-ai-in-patient-communications-without-rebuilding-security-each-time/876501/",
+   "date": "2026-12-14"
+  },
+  {
+   "id": 9,
+   "title": "Dual flu outbreaks in the Pacific Northwest raise risk of a worrisome gene swap",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/12/14/flu-virus-reassortment-warning-bird-flu-seasonal-flu-human-transmission/",
+   "date": "2026-12-14"
+  },
+  {
+   "id": 10,
+   "title": "Rare Life-Threatening Disease Gets Its First Drug Approval",
+   "source": "MedPage Today",
+   "url": "https://www.medpagetoday.com/neurology/generalneurology/124283",
+   "date": "2026-12-14"
+  },
+  {
+   "id": 11,
+   "title": "ASH highlights: Data on a drug for a rare blood vessel disorder and a look at ‘financial toxicity’",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/12/14/ash-highlights-relay-therapeutics-financial-toxicity/",
+   "date": "2026-12-14"
+  },
+  {
+   "id": 12,
+   "title": "Relay Therapeutics drug shrinks lesions in patients with rare blood vessel disorder",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/12/14/vascular-anomalies-blood-vessels-relay-therapeutics-zovegalisib-ash/",
+   "date": "2026-12-14"
+  },
+  {
+   "id": 13,
+   "title": "Bristol Myers Squibb is facing a big year. For its new R&D chief, it’s personal",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/12/14/bristol-myers-squibb-facing-big-year-cristian-massacesi/",
+   "date": "2026-12-14"
+  },
+  {
+   "id": 14,
+   "title": "Elevance taps new chief accounting officer",
+   "source": "Healthcare Dive",
+   "url": "https://www.healthcaredive.com/news/elevance-taps-new-chief-accounting-officer/877224/",
+   "date": "2026-12-14"
+  }
+ ]
+}
