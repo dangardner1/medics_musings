@@ -1,0 +1,124 @@
+{
+ "date": "2026-12-16",
+ "status": "published",
+ "generated": "2026-12-16T04:59:56.156Z",
+ "check": {
+  "ok": true,
+  "reason": "The joke targets hospital executives, billing practices, AI hype and insurer software. Patients are not mocked, and the closing line about paperwork is on their side. It names no private individual, mocks no reporter, and doesn't quote the article. The topic is billing AI, not death, children or violence. The tone is dry and deadpan, and the headline matches the real story. The insurer line is framed as an assumption, not a claim of fact. One minor note: the take says 'most large hospitals' while the real headline says 'most hospitals,' so consider dropping 'large' to stay faithful to the source."
+ },
+ "pick": {
+  "title": "Most hospitals use AI for billing, sparking questions about healthcare costs: KFF",
+  "source": "Healthcare Dive",
+  "url": "https://www.healthcaredive.com/news/most-hospitals-use-ai-for-billing-sparking-questions-about-healthcare-cost/877371/",
+  "date": "2026-12-15",
+  "headline": "Hospitals Adopt AI for Billing, Puzzled That Anyone Is Asking About Costs",
+  "take": "Most large hospitals now use AI for billing, a technology sold as efficiency. Efficiency at generating charges is a bold choice for an industry whose price problem was never a shortage of charges. We assume the insurers' software is thrilled to meet it, and the patient gets the paperwork."
+ },
+ "candidates": [
+  {
+   "id": 0,
+   "title": "Bernie Sanders plans to use FDA funding bill to push for drug price cuts, agency reforms",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/12/15/bernie-sanders-fda-reform-drug-price-cuts-pdufa-process/",
+   "date": "2026-12-15"
+  },
+  {
+   "id": 1,
+   "title": "FDA grants broad approval to Grail’s cancer detection blood test",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/12/15/fda-grants-broad-approval-to-grail-cancer-detection-blood-test/",
+   "date": "2026-12-15"
+  },
+  {
+   "id": 2,
+   "title": "Medicare’s obesity drug pilot cost almost $900 million in five months, attracts 1.1 million seniors",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/12/15/medicare-50-dollar-weight-loss-drug-program-tops-1-million-enrollees/",
+   "date": "2026-12-15"
+  },
+  {
+   "id": 3,
+   "title": "Opinion: Medicare will end coverage of obesity drugs after 2027. It needs a new plan",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/12/15/medicare-obesity-drugs-coverage-glp-1-bridge-program/",
+   "date": "2026-12-15"
+  },
+  {
+   "id": 4,
+   "title": "UnitedHealth wins dismissal of Medicare Advantage fraud lawsuit",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/12/15/medicare-advantage-lawsuit-dismissal-unitedhealth-justice-department/",
+   "date": "2026-12-15"
+  },
+  {
+   "id": 5,
+   "title": "Sleuths sicced AI on a million papers. Now, a Nobel laureate’s work is in question",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/12/14/science-sleuths-using-ai-flag-nobel-winner-david-baker-paper/",
+   "date": "2026-12-15"
+  },
+  {
+   "id": 6,
+   "title": "Who’s making nine figures in health care, and the hospital scene in GTA 6",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/12/14/health-care-ceo-compensation-humana-medicare-advantage-strategy-health-care-inc/",
+   "date": "2026-12-14"
+  },
+  {
+   "id": 7,
+   "title": "House Overwhelmingly Passes 'Health Extenders' Bill",
+   "source": "MedPage Today",
+   "url": "https://www.medpagetoday.com/publichealthpolicy/medicare/124302",
+   "date": "2026-12-15"
+  },
+  {
+   "id": 8,
+   "title": "Health Gorilla dropped from Epic’s lawsuit alleging EHR misuse",
+   "source": "Healthcare Dive",
+   "url": "https://www.healthcaredive.com/news/health-gorilla-dropped-epic-lawsuit-aehr-misuse/885969/",
+   "date": "2026-12-15"
+  },
+  {
+   "id": 9,
+   "title": "FDA Approves First Blood Test for Over 50 Cancers",
+   "source": "MedPage Today",
+   "url": "https://www.medpagetoday.com/hematologyoncology/othercancers/124297",
+   "date": "2026-12-15"
+  },
+  {
+   "id": 10,
+   "title": "In a Surprise Move, FDA Approves Ianalumab for Sjogren's Disease",
+   "source": "MedPage Today",
+   "url": "https://www.medpagetoday.com/rheumatology/generalrheumatology/124295",
+   "date": "2026-12-15"
+  },
+  {
+   "id": 11,
+   "title": "I Lost My Job to an AI Scribe",
+   "source": "MedPage Today",
+   "url": "https://www.medpagetoday.com/opinion/second-opinions/124293",
+   "date": "2026-12-15"
+  },
+  {
+   "id": 12,
+   "title": "Most hospitals use AI for billing, sparking questions about healthcare costs: KFF",
+   "source": "Healthcare Dive",
+   "url": "https://www.healthcaredive.com/news/most-hospitals-use-ai-for-billing-sparking-questions-about-healthcare-cost/877371/",
+   "date": "2026-12-15"
+  },
+  {
+   "id": 13,
+   "title": "31 states opt to push back Medicaid work requirements: KFF",
+   "source": "Healthcare Dive",
+   "url": "https://www.healthcaredive.com/news/31-states-opt-to-push-back-medicaid-work-requirements-kff/877363/",
+   "date": "2026-12-15"
+  },
+  {
+   "id": 14,
+   "title": "CMS plans to strip federal approval of 10 organ donation agencies",
+   "source": "Healthcare Dive",
+   "url": "https://www.healthcaredive.com/news/cms-plans-to-strip-federal-approval-of-10-organ-donation-agencies/877345/",
+   "date": "2026-12-15"
+  }
+ ]
+}
