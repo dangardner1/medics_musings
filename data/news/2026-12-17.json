@@ -1,0 +1,124 @@
+{
+ "date": "2026-12-17",
+ "status": "review",
+ "generated": "2026-12-17T17:11:30.154Z",
+ "check": {
+  "ok": false,
+  "reason": "The joke targets the system and doesn't mock patients, reporters or individuals. But the take presents unverified specifics as fact: that the reform itemizes pregnancy into separate billable events on January 1, that each visit gets its own copay, and that it replaces an 'old bundle.' The real headline only says the rollout of a new maternity billing system is going badly. It doesn't say the change adds cost sharing or breaks a bundle apart, and the 'bundle of joy' wordplay may point to a bundled system. That risks misstating the story and inventing a date and mechanism. Rewrite it around what the headline supports, such as a botched billing rollout, or check the actual story first."
+ },
+ "pick": {
+  "title": "New Maternity Billing System Rollout Is No Bundle of Joy",
+  "source": "KFF Health News",
+  "url": "https://kffhealthnews.org/health-industry/maternity-pregnancy-care-billing-coding-change-january-2027/",
+  "date": "2026-12-16",
+  "headline": "Maternity Billing Reform Lets Each Prenatal Visit Pursue Its Own Copay",
+  "take": "Pregnancy, a single continuous process, will be itemized on January 1 into separate billable events. Each one is a new opportunity for cost sharing, which may be what the old bundle was missing. Continuity of care now arrives as a series of receipts, and the billing department gets to be the most involved party."
+ },
+ "candidates": [
+  {
+   "id": 0,
+   "title": "Epic’s lobbying over AI laws in its home state",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/12/17/epics-lobbying-over-ai-laws-health-tech/",
+   "date": "2026-12-17"
+  },
+  {
+   "id": 1,
+   "title": "Parents’ Fight for Coverage of Puzzling Pediatric Conditions Gets a MAHA Boost",
+   "source": "KFF Health News",
+   "url": "https://kffhealthnews.org/mental-health/pans-pandas-puzzling-pediatric-conditions-legislation-maha-movement-boost/",
+   "date": "2026-12-17"
+  },
+  {
+   "id": 2,
+   "title": "Truth-squadding or smearing? Experts see a ‘witch hunt’ in AI scientific sleuthing",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/12/17/ai-sleuths-academic-fraud-scientists-push-back-blacklight-metascience-observatory/",
+   "date": "2026-12-17"
+  },
+  {
+   "id": 3,
+   "title": "In cardiology, AI aims to cut unnecessary invasive procedures. Can it also cut costs?",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/12/17/ai-cardiology-ffrct-coronary-artery-disease-cost-benefit-analysis/",
+   "date": "2026-12-17"
+  },
+  {
+   "id": 4,
+   "title": "The Worst Biopharma CEO of 2026 lost her job, and for good reason",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/12/17/the-worst-biopharma-ceo-of-2026-plus-runners-up/",
+   "date": "2026-12-17"
+  },
+  {
+   "id": 5,
+   "title": "Were your 2026 health AI predictions right?",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/12/16/were-your-2026-health-ai-predictions-right-ai-prognosis/",
+   "date": "2026-12-16"
+  },
+  {
+   "id": 6,
+   "title": "Lawmakers introduce legislation to block prediction market bets on clinical trials, FDA drug approvals",
+   "source": "STAT",
+   "url": "https://www.statnews.com/pharmalot/2026/12/16/lawmakers-introduce-bill-aimed-at-blocking-betting-on-clinical-trials-fda-approvals/",
+   "date": "2026-12-16"
+  },
+  {
+   "id": 7,
+   "title": "Medicare’s obesity drug pilot is taking off, but unequally",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/12/16/biotech-news-medicare-obesity-drug-program-takes-off-but-unequally/",
+   "date": "2026-12-16"
+  },
+  {
+   "id": 8,
+   "title": "Pharmalittle: We’re reading about a GSK data licensing deal, the FDA user fee system, and more",
+   "source": "STAT",
+   "url": "https://www.statnews.com/pharmalot/2026/12/16/gsk-data-licensing-deal-fda-user-fee-system/",
+   "date": "2026-12-16"
+  },
+  {
+   "id": 9,
+   "title": "New Maternity Billing System Rollout Is No Bundle of Joy",
+   "source": "KFF Health News",
+   "url": "https://kffhealthnews.org/health-industry/maternity-pregnancy-care-billing-coding-change-january-2027/",
+   "date": "2026-12-16"
+  },
+  {
+   "id": 10,
+   "title": "How Indiana Businesses Got Republicans and Democrats To Tackle Hospital Prices",
+   "source": "KFF Health News",
+   "url": "https://kffhealthnews.org/health-care-costs/indiana-hospital-price-cap-tax-exempt-nonprofit-law-republicans-democrats/",
+   "date": "2026-12-16"
+  },
+  {
+   "id": 11,
+   "title": "Hospital margins weaken as costs keep climbing, Kaufman Hall finds",
+   "source": "Healthcare Dive",
+   "url": "https://www.healthcaredive.com/news/hospital-margins-weaken-as-costs-keep-climbing-kaufman-hall-finds/886181/",
+   "date": "2026-12-17"
+  },
+  {
+   "id": 12,
+   "title": "Anti-Abortion Centers' Claims of Abortion Pill Reversals Are False, Judge Rules",
+   "source": "MedPage Today",
+   "url": "https://www.medpagetoday.com/obgyn/abortion/124329",
+   "date": "2026-12-17"
+  },
+  {
+   "id": 13,
+   "title": "Nurses can’t be an afterthought in AI development, execs say",
+   "source": "Healthcare Dive",
+   "url": "https://www.healthcaredive.com/news/nurses-cant-be-an-afterthought-in-ai-development-execs-say/876712/",
+   "date": "2026-12-17"
+  },
+  {
+   "id": 14,
+   "title": "Medicare AI prior authorization model shows early success, CMS says",
+   "source": "Healthcare Dive",
+   "url": "https://www.healthcaredive.com/news/medicare-ai-prior-authorization-model-shows-early-success-cms-says/886038/",
+   "date": "2026-12-16"
+  }
+ ]
+}
