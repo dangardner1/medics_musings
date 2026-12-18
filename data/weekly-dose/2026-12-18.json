@@ -4,9 +4,21 @@
   "title": "Pajama Time, Billable Never",
   "preview": "A simplified appeals process, a mindfulness app, and dinner with the EHR.",
   "jokes": [
-    {"setup": "My insurer proudly announced it has simplified the appeals process.", "punchline": "There is now just one form. It is only available by fax, and you have to submit a form to request the fax."},
-    {"setup": "The hospital gave its residents a mindfulness app to fight burnout.", "punchline": "It sends a notification every hour reminding us to be present, which is the one page we're allowed to ignore."}
+    {
+      "setup": "My insurer proudly announced it has simplified the appeals process.",
+      "punchline": "There is now just one form. It is only available by fax, and you have to submit a form to request the fax."
+    },
+    {
+      "setup": "The hospital gave its residents a mindfulness app to fight burnout.",
+      "punchline": "It sends a notification every hour reminding us to be present, which is the one page we're allowed to ignore."
+    }
   ],
-  "cartoon": {"file": "cartoon.jpg", "caption": "“Yes, I'm home. Technically, so is my inbox.”", "alt": "A weary doctor in a white coat types on a laptop at the family dinner table while his family watches and a tall stack of charts looms behind him."},
-  "status": "send"
+  "cartoon": {
+    "file": "cartoon.jpg",
+    "caption": "“Yes, I'm home. Technically, so is my inbox.”",
+    "alt": "A weary doctor in a white coat types on a laptop at the family dinner table while his family watches and a tall stack of charts looms behind him."
+  },
+  "status": "sent",
+  "sent_at": "2026-12-18T14:03:00.352Z",
+  "campaign_id": "417c23c138"
 }
