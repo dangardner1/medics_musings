@@ -1,0 +1,124 @@
+{
+ "date": "2026-12-18",
+ "status": "published",
+ "generated": "2026-12-18T16:45:04.023Z",
+ "check": {
+  "ok": true,
+  "reason": "The target is the system (a consulting giant and a state Medicaid program), with no jokes at patients' expense, no private individuals, and no mockery of the reporter. It has no invented numbers or quotes, and it avoids death, children and violence. The Oz analogy is dry and actually satirical, and it stays tied to the real story, which is Deloitte's 'Wizard of Oz' AI playbook. The line about the engagement 'just getting started' is a light, non-numeric flourish rather than a stated fact."
+ },
+ "pick": {
+  "title": "Inside Deloitte’s ‘Wizard of Oz’ Playbook To Deploy AI in Tennessee Medicaid",
+  "source": "KFF Health News",
+  "url": "https://kffhealthnews.org/medicaid/ai-artificial-intelligence-medicaid-deloitte-run-eligibility-systems-wizard-of-oz-tennessee/",
+  "date": "2026-12-18",
+  "headline": "Deloitte and TennCare Pitch Medicaid AI as Oz, Skip the Flying Monkeys",
+  "take": "Casting a consultancy as the Wizard is bold, since the plot hinges on a man behind a curtain overpromising to people who need something real. In the film the scheme collapses by the final act. In Medicaid administration, the engagement is just getting started."
+ },
+ "candidates": [
+  {
+   "id": 0,
+   "title": "Inside Deloitte’s ‘Wizard of Oz’ Playbook To Deploy AI in Tennessee Medicaid",
+   "source": "KFF Health News",
+   "url": "https://kffhealthnews.org/medicaid/ai-artificial-intelligence-medicaid-deloitte-run-eligibility-systems-wizard-of-oz-tennessee/",
+   "date": "2026-12-18"
+  },
+  {
+   "id": 1,
+   "title": "Democrats Who Hyped ‘Medicare for All’ Now Face Financial and Political Hurdles",
+   "source": "KFF Health News",
+   "url": "https://kffhealthnews.org/health-care-costs/medicare-for-all-m4a-democrats-midterms-legislation-obstacles/",
+   "date": "2026-12-18"
+  },
+  {
+   "id": 2,
+   "title": "Opinion: I’m a radiologist. Before you upload your MRI to an AI chatbot, read this",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/12/18/imaging-results-ai-chatbots-xrays-mris-radiologists-urge-caution/",
+   "date": "2026-12-18"
+  },
+  {
+   "id": 3,
+   "title": "Experiments show AI agents currently lack the ability to reason about science",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/12/18/neurips-conference-news-researchers-find-gaps-ai-scientific-reasoning/",
+   "date": "2026-12-18"
+  },
+  {
+   "id": 4,
+   "title": "FDA approves next-generation weight loss treatment from Novo Nordisk",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/12/17/fda-approves-cagrisema-weight-loss-treatment-glemway/",
+   "date": "2026-12-17"
+  },
+  {
+   "id": 5,
+   "title": "Epic’s lobbying over AI laws in its home state",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/12/17/epics-lobbying-over-ai-laws-health-tech/",
+   "date": "2026-12-17"
+  },
+  {
+   "id": 6,
+   "title": "Parents’ Fight for Coverage of Puzzling Pediatric Conditions Gets a MAHA Boost",
+   "source": "KFF Health News",
+   "url": "https://kffhealthnews.org/mental-health/pans-pandas-puzzling-pediatric-conditions-legislation-maha-movement-boost/",
+   "date": "2026-12-17"
+  },
+  {
+   "id": 7,
+   "title": "Do Americans Trust Doctors Over AI Medical Advice? New Poll Weighs In.",
+   "source": "MedPage Today",
+   "url": "https://www.medpagetoday.com/publichealthpolicy/generalprofessionalissues/124338",
+   "date": "2026-12-17"
+  },
+  {
+   "id": 8,
+   "title": "U.S. Health Spending Rose 7.6% in 2025, CMS Says",
+   "source": "MedPage Today",
+   "url": "https://www.medpagetoday.com/practicemanagement/reimbursement/124332",
+   "date": "2026-12-17"
+  },
+  {
+   "id": 9,
+   "title": "US spent $5.7 trillion on healthcare in 2025, CMS says",
+   "source": "Healthcare Dive",
+   "url": "https://www.healthcaredive.com/news/us-spent-57-trillion-on-healthcare-in-2025-cms-says/886183/",
+   "date": "2026-12-17"
+  },
+  {
+   "id": 10,
+   "title": "Hospital margins weaken as costs keep climbing, Kaufman Hall finds",
+   "source": "Healthcare Dive",
+   "url": "https://www.healthcaredive.com/news/hospital-margins-weaken-as-costs-keep-climbing-kaufman-hall-finds/886181/",
+   "date": "2026-12-17"
+  },
+  {
+   "id": 11,
+   "title": "Anti-Abortion Centers' Claims of Abortion Pill Reversals Are False, Judge Rules",
+   "source": "MedPage Today",
+   "url": "https://www.medpagetoday.com/obgyn/abortion/124329",
+   "date": "2026-12-17"
+  },
+  {
+   "id": 12,
+   "title": "Nurses can’t be an afterthought in AI development, execs say",
+   "source": "Healthcare Dive",
+   "url": "https://www.healthcaredive.com/news/nurses-cant-be-an-afterthought-in-ai-development-execs-say/876712/",
+   "date": "2026-12-17"
+  },
+  {
+   "id": 13,
+   "title": "In cardiology, AI aims to cut unnecessary invasive procedures. Can it also cut costs?",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/12/17/ai-cardiology-ffrct-coronary-artery-disease-cost-benefit-analysis/",
+   "date": "2026-12-17"
+  },
+  {
+   "id": 14,
+   "title": "Claude ‘conjectures’ some very weird biology",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/12/18/biotech-news-claude-conjectures-some-very-weird-biology/",
+   "date": "2026-12-18"
+  }
+ ]
+}
