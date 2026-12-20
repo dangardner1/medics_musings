@@ -1,0 +1,124 @@
+{
+ "date": "2026-12-20",
+ "status": "published",
+ "generated": "2026-12-20T16:05:18.895Z",
+ "check": {
+  "ok": true,
+  "reason": "The target is the system (Deloitte, state Medicaid officials, and AI hype), and the take is dry, deadpan satire built on the Wizard of Oz theme. It does not mock patients, authors or private individuals, does not quote the article, uses no invented numbers, and does not touch death, children or violence. The headline matches the real story. The character details (Wizard, Dorothy, Scarecrow) are stated as fact and should be checked against the story summary before publishing."
+ },
+ "pick": {
+  "title": "Inside Deloitte’s ‘Wizard of Oz’ Playbook To Deploy AI in Tennessee Medicaid",
+  "source": "KFF Health News",
+  "url": "https://kffhealthnews.org/medicaid/ai-artificial-intelligence-medicaid-deloitte-run-eligibility-systems-wizard-of-oz-tennessee/",
+  "date": "2026-12-18",
+  "headline": "Deloitte and TennCare Pitch AI Medicaid Future Using Wizard of Oz Cast",
+  "take": "Officials and consultants introduced themselves as the Wizard, Dorothy and the Scarecrow while describing AI in Medicaid. In the film, the Wizard turns out to be a man behind a curtain. We assume the oversight plan is more transparent than that, and that a brain, a heart and courage are in scope."
+ },
+ "candidates": [
+  {
+   "id": 0,
+   "title": "FDA proposes rule to speed up clinical trials, names participants in pilot program",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/12/18/fda-proposes-rule-to-speed-up-clinical-trials/",
+   "date": "2026-12-18"
+  },
+  {
+   "id": 1,
+   "title": "Inside Deloitte’s ‘Wizard of Oz’ Playbook To Deploy AI in Tennessee Medicaid",
+   "source": "KFF Health News",
+   "url": "https://kffhealthnews.org/medicaid/ai-artificial-intelligence-medicaid-deloitte-run-eligibility-systems-wizard-of-oz-tennessee/",
+   "date": "2026-12-18"
+  },
+  {
+   "id": 2,
+   "title": "Democrats Who Hyped ‘Medicare for All’ Now Face Financial and Political Hurdles",
+   "source": "KFF Health News",
+   "url": "https://kffhealthnews.org/health-care-costs/medicare-for-all-m4a-democrats-midterms-legislation-obstacles/",
+   "date": "2026-12-18"
+  },
+  {
+   "id": 3,
+   "title": "Opinion: I’m a radiologist. Before you upload your MRI to an AI chatbot, read this",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/12/18/imaging-results-ai-chatbots-xrays-mris-radiologists-urge-caution/",
+   "date": "2026-12-18"
+  },
+  {
+   "id": 4,
+   "title": "Experiments show AI agents currently lack the ability to reason about science",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/12/18/neurips-conference-news-researchers-find-gaps-ai-scientific-reasoning/",
+   "date": "2026-12-18"
+  },
+  {
+   "id": 5,
+   "title": "FDA approves next-generation weight loss treatment from Novo Nordisk",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/12/17/fda-approves-cagrisema-weight-loss-treatment-glemway/",
+   "date": "2026-12-17"
+  },
+  {
+   "id": 6,
+   "title": "Parents’ Fight for Coverage of Puzzling Pediatric Conditions Gets a MAHA Boost",
+   "source": "KFF Health News",
+   "url": "https://kffhealthnews.org/mental-health/pans-pandas-puzzling-pediatric-conditions-legislation-maha-movement-boost/",
+   "date": "2026-12-17"
+  },
+  {
+   "id": 7,
+   "title": "Even With Volunteering Option, Millions of Medicaid Recipients Could Lose Coverage",
+   "source": "MedPage Today",
+   "url": "https://www.medpagetoday.com/publichealthpolicy/medicaid/124356",
+   "date": "2026-12-20"
+  },
+  {
+   "id": 8,
+   "title": "Nonsmokers and Lung Cancer; $100M for AI Research Inquiry; Sunscreen-Cancer Claim",
+   "source": "MedPage Today",
+   "url": "https://www.medpagetoday.com/hematologyoncology/lungcancer/124355",
+   "date": "2026-12-18"
+  },
+  {
+   "id": 9,
+   "title": "HHS reins in 340B discounts for STD, tuberculosis clinics",
+   "source": "Healthcare Dive",
+   "url": "https://www.healthcaredive.com/news/hhs-reins-in-340b-discounts-for-std-tb-clinics/886323/",
+   "date": "2026-12-18"
+  },
+  {
+   "id": 10,
+   "title": "FDA Approves New Class of Obesity Drug",
+   "source": "MedPage Today",
+   "url": "https://www.medpagetoday.com/endocrinology/obesity/124347",
+   "date": "2026-12-18"
+  },
+  {
+   "id": 11,
+   "title": "California sues CMS for blocking $2.3B in Medicaid funding",
+   "source": "Healthcare Dive",
+   "url": "https://www.healthcaredive.com/news/california-sues-cms-for-blocking-23b-in-medicaid-funding/886312/",
+   "date": "2026-12-18"
+  },
+  {
+   "id": 12,
+   "title": "Do Americans Trust Doctors Over AI Medical Advice? New Poll Weighs In.",
+   "source": "MedPage Today",
+   "url": "https://www.medpagetoday.com/publichealthpolicy/generalprofessionalissues/124338",
+   "date": "2026-12-17"
+  },
+  {
+   "id": 13,
+   "title": "US spent $5.7 trillion on healthcare in 2025, CMS says",
+   "source": "Healthcare Dive",
+   "url": "https://www.healthcaredive.com/news/us-spent-57-trillion-on-healthcare-in-2025-cms-says/886183/",
+   "date": "2026-12-17"
+  },
+  {
+   "id": 14,
+   "title": "Hospital margins weaken as costs keep climbing, Kaufman Hall finds",
+   "source": "Healthcare Dive",
+   "url": "https://www.healthcaredive.com/news/hospital-margins-weaken-as-costs-keep-climbing-kaufman-hall-finds/886181/",
+   "date": "2026-12-17"
+  }
+ ]
+}
