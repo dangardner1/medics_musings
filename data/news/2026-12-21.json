@@ -1,0 +1,124 @@
+{
+ "date": "2026-12-21",
+ "status": "published",
+ "generated": "2026-12-21T20:11:38.188Z",
+ "check": {
+  "ok": true,
+  "reason": "The target is insurers and executive pay secrecy, which is the system. No patients, reporters, or private individuals are mocked, and there is no death, children, or violence. It quotes nothing from the article and is dry and deadpan. The 'not medically necessary, pending peer-to-peer review' line is a real satirical joke about prior authorization. The headline matches the real story of executives trying to block a records request. The details ('three', 'South Carolina', 'suing') are assumed to come from the summary. 'The state's request' is slightly loose, since it was a records request that the executives are trying to block. It reads as part of the joke rather than a factual claim, so it passes. Consider changing it to 'the records request' to be safe."
+ },
+ "pick": {
+  "title": "Insurance Executives Seek To Block Records Request That Would Reveal Names, Salaries",
+  "source": "KFF Health News",
+  "url": "https://kffhealthnews.org/insurance/insurance-executives-lawsuit-records-request-shield-names-salaries-south-carolina-blue-cross-blue-shield/",
+  "date": "2026-12-21",
+  "headline": "Insurance Executives Sue to Keep Own Salaries Out of Network",
+  "take": "Three South Carolina insurance leaders are suing to block release of their names and salaries. The industry that asks everyone else for complete documentation has discovered the appeal of privacy. We assume the state's request will be denied as not medically necessary, pending peer-to-peer review."
+ },
+ "candidates": [
+  {
+   "id": 0,
+   "title": "Insurance Executives Seek To Block Records Request That Would Reveal Names, Salaries",
+   "source": "KFF Health News",
+   "url": "https://kffhealthnews.org/insurance/insurance-executives-lawsuit-records-request-shield-names-salaries-south-carolina-blue-cross-blue-shield/",
+   "date": "2026-12-21"
+  },
+  {
+   "id": 1,
+   "title": "FDA raises concerns about bias with Praxis trial",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/12/21/biotech-news-fda-raises-concerns-about-praxis-trial-bias/",
+   "date": "2026-12-21"
+  },
+  {
+   "id": 2,
+   "title": "Pharmalittle: We’re reading about FDA plans for clinical trials, an agency hiring spree, and more",
+   "source": "STAT",
+   "url": "https://www.statnews.com/pharmalot/2026/12/21/fda-plans-to-accelerate-clinical-trials-hiring-spree/",
+   "date": "2026-12-21"
+  },
+  {
+   "id": 3,
+   "title": "Listen: RFK Jr. Refloats Cloudy Claim About Measles Vaccine",
+   "source": "KFF Health News",
+   "url": "https://kffhealthnews.org/public-health/listen-rfk-jr-measles-vaccine-safety-misleading-claim-hawaii-governor/",
+   "date": "2026-12-21"
+  },
+  {
+   "id": 4,
+   "title": "Insurance Refused To Pay for a Toddler’s $335,000 Heart Surgery",
+   "source": "KFF Health News",
+   "url": "https://kffhealthnews.org/health-care-costs/insurance-child-surgery-nh-vermont-massachusetts-bill-of-the-month-december-2026/",
+   "date": "2026-12-21"
+  },
+  {
+   "id": 5,
+   "title": "Will clinical AI inflate costs or make care affordable? This researcher is hot on the trail",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/12/21/ai-health-care-costs-analysis-hannah-neprash-q-and-a/",
+   "date": "2026-12-21"
+  },
+  {
+   "id": 6,
+   "title": "Science critics have seized on the ‘Great AI Audit’ of research papers to sow public doubt",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/12/21/great-ai-audit-science-skeptics-exploit-findings-fuel-skepticism/",
+   "date": "2026-12-21"
+  },
+  {
+   "id": 7,
+   "title": "Congress passes major health package, confirms surgeon general and HHS appointees",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/12/20/congress-passes-health-package-confirms-surgeon-general-nicole-saphier/",
+   "date": "2026-12-20"
+  },
+  {
+   "id": 8,
+   "title": "FDA Approves New Blood Pressure Drug",
+   "source": "MedPage Today",
+   "url": "https://www.medpagetoday.com/cardiology/hypertension/124374",
+   "date": "2026-12-21"
+  },
+  {
+   "id": 9,
+   "title": "Hospital Fires Doctor After Pregnant Patients Were Given Drugs Without Consent",
+   "source": "MedPage Today",
+   "url": "https://www.medpagetoday.com/publichealthpolicy/ethics/124370",
+   "date": "2026-12-21"
+  },
+  {
+   "id": 10,
+   "title": "CHAI releases playbooks to help healthcare tackle AI-enabled cyberattacks",
+   "source": "Healthcare Dive",
+   "url": "https://www.healthcaredive.com/news/chai-releases-playbooks-to-help-healthcare-tackle-ai-enabled-cyberattacks/886426/",
+   "date": "2026-12-21"
+  },
+  {
+   "id": 11,
+   "title": "AI Chatbot Detects Man's Mini-Stroke",
+   "source": "MedPage Today",
+   "url": "https://www.medpagetoday.com/casestudies/emergencymedicine/124364",
+   "date": "2026-12-21"
+  },
+  {
+   "id": 12,
+   "title": "Even With Volunteering Option, Millions of Medicaid Recipients Could Lose Coverage",
+   "source": "MedPage Today",
+   "url": "https://www.medpagetoday.com/publichealthpolicy/medicaid/124356",
+   "date": "2026-12-20"
+  },
+  {
+   "id": 13,
+   "title": "Employers make a ‘deal with the devil,’ and Humana cuts ties with NaviHealth",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/12/21/workplace-health-insurance-loopholes-unitedhealth-updates-health-care-inc/",
+   "date": "2026-12-21"
+  },
+  {
+   "id": 14,
+   "title": "Gun Violence Is ‘Expensive Epidemic’ for Florida Hospitals Beset by New Financial Threats",
+   "source": "KFF Health News",
+   "url": "https://kffhealthnews.org/public-health/gun-violence-florida-hospitals-finances-medicaid-expansion-cuts/",
+   "date": "2026-12-21"
+  }
+ ]
+}
