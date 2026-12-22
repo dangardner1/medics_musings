@@ -1,0 +1,124 @@
+{
+ "date": "2026-12-22",
+ "status": "published",
+ "generated": "2026-12-22T17:56:59.074Z",
+ "check": {
+  "ok": true,
+  "reason": "The satire targets insurance executives and the industry's documentation and denial practices, not patients, reporters or private individuals. It stays consistent with the real headline (executives trying to block release of names and salaries). The closing line about an internal appeal is plainly a joke, not a factual claim. It has no quotes from the article, no death, children or violence, and the tone is dry and deadpan. The only detail I can't check against the headline alone is 'three South Carolina' leaders, which presumably comes from the summary; the editor should confirm it matches."
+ },
+ "pick": {
+  "title": "Insurance Executives Seek To Block Records Request That Would Reveal Names, Salaries",
+  "source": "KFF Health News",
+  "url": "https://kffhealthnews.org/insurance/insurance-executives-lawsuit-records-request-shield-names-salaries-south-carolina-blue-cross-blue-shield/",
+  "date": "2026-12-21",
+  "headline": "Insurance Executives Discover Transparency Has Medical Necessity Limits When Applied to Their Own Salaries",
+  "take": "Three South Carolina insurance leaders are suing to keep their names and salaries out of a records release. The industry that asks everyone else for complete documentation, peer review and a letter of justification has found the one claim it wants denied. We assume they'll appeal internally first."
+ },
+ "candidates": [
+  {
+   "id": 0,
+   "title": "HHS watchdog probes Epic over information blocking",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/12/22/hhs-watchdog-probes-epic-over-information-blocking-health-tech/",
+   "date": "2026-12-22"
+  },
+  {
+   "id": 1,
+   "title": "FDA approves Gilead’s multiple myeloma cell therapy Zenddmya",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/12/22/gilead-cart-anito-cel-multiple-myeloma-zenddmya/",
+   "date": "2026-12-22"
+  },
+  {
+   "id": 2,
+   "title": "Key Senate Democrat asks for input on how to spend billions to rebuild U.S. public health system",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/12/22/patty-murray-public-comment-public-health-infrastructure-saves-lives-act/",
+   "date": "2026-12-22"
+  },
+  {
+   "id": 3,
+   "title": "Listen: California Sues Trump Administration Over Billions of Withheld Medicaid Dollars",
+   "source": "KFF Health News",
+   "url": "https://kffhealthnews.org/medicaid/listen-california-sues-trump-administration-over-billions-of-withheld-medicaid-dollars/",
+   "date": "2026-12-22"
+  },
+  {
+   "id": 4,
+   "title": "Americans With Job-Based Health Insurance Aren’t Insulated From Rising Medical Costs",
+   "source": "KFF Health News",
+   "url": "https://kffhealthnews.org/insurance/employed-sponsored-job-based-health-insurance-costs-affordability-priced-out/",
+   "date": "2026-12-22"
+  },
+  {
+   "id": 5,
+   "title": "Federal investigators ramp up scrutiny of Epic’s alleged information blocking practices",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/12/22/epic-systems-information-blocking-hhs-ftc-texas-ag-investigation/",
+   "date": "2026-12-22"
+  },
+  {
+   "id": 6,
+   "title": "Insurance Executives Seek To Block Records Request That Would Reveal Names, Salaries",
+   "source": "KFF Health News",
+   "url": "https://kffhealthnews.org/insurance/insurance-executives-lawsuit-records-request-shield-names-salaries-south-carolina-blue-cross-blue-shield/",
+   "date": "2026-12-21"
+  },
+  {
+   "id": 7,
+   "title": "FDA raises concerns about bias with Praxis trial",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/12/21/biotech-news-fda-raises-concerns-about-praxis-trial-bias/",
+   "date": "2026-12-21"
+  },
+  {
+   "id": 8,
+   "title": "Listen: RFK Jr. Refloats Cloudy Claim About Measles Vaccine",
+   "source": "KFF Health News",
+   "url": "https://kffhealthnews.org/public-health/listen-rfk-jr-measles-vaccine-safety-misleading-claim-hawaii-governor/",
+   "date": "2026-12-21"
+  },
+  {
+   "id": 9,
+   "title": "Insurance Refused To Pay for a Toddler’s $335,000 Heart Surgery",
+   "source": "KFF Health News",
+   "url": "https://kffhealthnews.org/health-care-costs/insurance-child-surgery-nh-vermont-massachusetts-bill-of-the-month-december-2026/",
+   "date": "2026-12-21"
+  },
+  {
+   "id": 10,
+   "title": "Banned Doctor Licensed in Florida; GLP-1s Meet Cannabis Cravings; Nurses' AI Strike",
+   "source": "MedPage Today",
+   "url": "https://www.medpagetoday.com/practicemanagement/medicolegal/124386",
+   "date": "2026-12-22"
+  },
+  {
+   "id": 11,
+   "title": "Medicaid, Obamacare: House Democratic Leader Unveils Week-1 Agenda for New Congress",
+   "source": "MedPage Today",
+   "url": "https://www.medpagetoday.com/washington-watch/washington-watch/124382",
+   "date": "2026-12-21"
+  },
+  {
+   "id": 12,
+   "title": "Xylazine Urine Tests Authorized by FDA",
+   "source": "MedPage Today",
+   "url": "https://www.medpagetoday.com/publichealthpolicy/fdageneral/124381",
+   "date": "2026-12-21"
+  },
+  {
+   "id": 13,
+   "title": "FDA Approves New Blood Pressure Drug",
+   "source": "MedPage Today",
+   "url": "https://www.medpagetoday.com/cardiology/hypertension/124374",
+   "date": "2026-12-21"
+  },
+  {
+   "id": 14,
+   "title": "Hospital Fires Doctor After Pregnant Patients Were Given Drugs Without Consent",
+   "source": "MedPage Today",
+   "url": "https://www.medpagetoday.com/publichealthpolicy/ethics/124370",
+   "date": "2026-12-21"
+  }
+ ]
+}
