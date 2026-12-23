@@ -1,0 +1,124 @@
+{
+ "date": "2026-12-23",
+ "status": "review",
+ "generated": "2026-12-23T17:52:21.776Z",
+ "check": {
+  "ok": false,
+  "reason": "The piece asserts facts the provided material doesn't support. The headline and take say insurers have asked courts to dismiss the claims, and the take says the companies 'deny nothing,' which implies they aren't contesting the allegations. The real headline and summary establish only that four class actions allege portal spying and data sharing. A motion to dismiss and the companies' stance on the allegations would be invented. The 'deny nothing so much as the right to a trial' line is also muddled. The satire targets insurers and the prior-authorization closer is on point, so it could pass if rewritten to stick to the allegations (for example, by joking about the portal's privacy promises) rather than inventing the insurers' legal response."
+ },
+ "pick": {
+  "title": "That Health Insurance Portal May Not Be So Private",
+  "source": "KFF Health News",
+  "url": "https://kffhealthnews.org/health-industry/insurers-privacy-personal-sensitive-data-sharing-lawsuits-member-portals/",
+  "date": "2026-12-23",
+  "headline": "Insurers Ask Court to Dismiss Claims Their Portals Were Watching Members",
+  "take": "Four class actions allege that insurers spied on members through their portals and shared the data. The companies deny nothing so much as the right to a trial, and want the cases dismissed. It is the first request in the industry's history that it wants approved on first submission."
+ },
+ "candidates": [
+  {
+   "id": 0,
+   "title": "How health insurance decides who deserves care and coverage",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/12/23/health-enws-how-health-insurance-systematically-fails-us/",
+   "date": "2026-12-23"
+  },
+  {
+   "id": 1,
+   "title": "That Health Insurance Portal May Not Be So Private",
+   "source": "KFF Health News",
+   "url": "https://kffhealthnews.org/health-industry/insurers-privacy-personal-sensitive-data-sharing-lawsuits-member-portals/",
+   "date": "2026-12-23"
+  },
+  {
+   "id": 2,
+   "title": "Opinion: Your AI remembers your health history. Can you take it with you?",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/12/23/health-chatbots-medical-records-portability-privacy-ai/",
+   "date": "2026-12-23"
+  },
+  {
+   "id": 3,
+   "title": "Alan Behm had health insurance through his truck driving job. It failed him when he needed it most",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/12/23/medical-debt-despite-health-insurance-part-9-out-of-pocket-series/",
+   "date": "2026-12-23"
+  },
+  {
+   "id": 4,
+   "title": "HHS watchdog probes Epic over information blocking",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/12/22/hhs-watchdog-probes-epic-over-information-blocking-health-tech/",
+   "date": "2026-12-22"
+  },
+  {
+   "id": 5,
+   "title": "FDA approves Gilead’s multiple myeloma cell therapy Zenddmya",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/12/22/gilead-cart-anito-cel-multiple-myeloma-zenddmya/",
+   "date": "2026-12-22"
+  },
+  {
+   "id": 6,
+   "title": "Key Senate Democrat asks for input on how to spend billions to rebuild U.S. public health system",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/12/22/patty-murray-public-comment-public-health-infrastructure-saves-lives-act/",
+   "date": "2026-12-22"
+  },
+  {
+   "id": 7,
+   "title": "Americans With Job-Based Health Insurance Aren’t Insulated From Rising Medical Costs",
+   "source": "KFF Health News",
+   "url": "https://kffhealthnews.org/insurance/employed-sponsored-job-based-health-insurance-costs-affordability-priced-out/",
+   "date": "2026-12-22"
+  },
+  {
+   "id": 8,
+   "title": "Listen: California Sues Trump Administration Over Billions of Withheld Medicaid Dollars",
+   "source": "KFF Health News",
+   "url": "https://kffhealthnews.org/medicaid/listen-california-sues-trump-administration-over-billions-of-withheld-medicaid-dollars/",
+   "date": "2026-12-22"
+  },
+  {
+   "id": 9,
+   "title": "RFK Jr. Not Running for President; FDA Leader's 'Boot to the Neck'; 340B Crackdown",
+   "source": "MedPage Today",
+   "url": "https://www.medpagetoday.com/publichealthpolicy/healthpolicy/124411",
+   "date": "2026-12-23"
+  },
+  {
+   "id": 10,
+   "title": "Lowering Medicare eligibility age could cut workers’ costs, but raise federal spending",
+   "source": "Healthcare Dive",
+   "url": "https://www.healthcaredive.com/news/lowering-medicare-eligibility-age-could-cut-workers-costs-but-raise-feder/886714/",
+   "date": "2026-12-23"
+  },
+  {
+   "id": 11,
+   "title": "FDA Approves Next-Gen CAR-T Drug for Relapsed or Refractory Multiple Myeloma",
+   "source": "MedPage Today",
+   "url": "https://www.medpagetoday.com/hematologyoncology/myeloma/124391",
+   "date": "2026-12-22"
+  },
+  {
+   "id": 12,
+   "title": "Providers get upwards of 500% of Medicare rates from No Surprises arbitration",
+   "source": "Healthcare Dive",
+   "url": "https://www.healthcaredive.com/news/providers-get-upwards-of-500-of-medicare-rates-from-no-surprises-arbitrati/886562/",
+   "date": "2026-12-22"
+  },
+  {
+   "id": 13,
+   "title": "Banned Doctor Licensed in Florida; GLP-1s Meet Cannabis Cravings; Nurses' AI Strike",
+   "source": "MedPage Today",
+   "url": "https://www.medpagetoday.com/practicemanagement/medicolegal/124386",
+   "date": "2026-12-22"
+  },
+  {
+   "id": 14,
+   "title": "Federal investigators ramp up scrutiny of Epic’s alleged information blocking practices",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/12/22/epic-systems-information-blocking-hhs-ftc-texas-ag-investigation/",
+   "date": "2026-12-22"
+  }
+ ]
+}
