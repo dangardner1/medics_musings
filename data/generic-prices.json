@@ -5,8 +5,8 @@
   "url": "https://data.medicaid.gov/dataset/fbb83258-11c7-47f5-8b18-5f8e79f7e704",
   "about": "https://www.medicaid.gov/medicaid/prescription-drugs/pharmacy-pricing/index.html"
  },
- "asOf": "2026-12-16",
- "fetched": "2026-12-17",
+ "asOf": "2026-12-23",
+ "fetched": "2026-12-24",
  "drugs": [
   {
    "slug": "atorvastatin",
@@ -15,9 +15,9 @@
    "qty": 30,
    "supply": "a month’s supply",
    "note": "Lowers cholesterol for pennies. Raising the bill takes a team.",
-   "perUnit": 0.02841,
+   "perUnit": 0.02786,
    "unit": "EA",
-   "effective": "2026-11-18",
+   "effective": "2026-12-23",
    "ndcs": 65,
    "history": {
     "2026-01-07": 0.03072,
@@ -69,7 +69,8 @@
     "2026-11-25": 0.02841,
     "2026-12-02": 0.02841,
     "2026-12-09": 0.02841,
-    "2026-12-16": 0.02841
+    "2026-12-16": 0.02841,
+    "2026-12-23": 0.02786
    }
   },
   {
@@ -79,9 +80,9 @@
    "qty": 30,
    "supply": "a month’s supply",
    "note": "The blood pressure comes down. The deductible does not.",
-   "perUnit": 0.01806,
+   "perUnit": 0.01812,
    "unit": "EA",
-   "effective": "2026-11-18",
+   "effective": "2026-12-23",
    "ndcs": 34,
    "history": {
     "2026-01-07": 0.01877,
@@ -133,7 +134,8 @@
     "2026-11-25": 0.01806,
     "2026-12-02": 0.01806,
     "2026-12-09": 0.01806,
-    "2026-12-16": 0.01806
+    "2026-12-16": 0.01806,
+    "2026-12-23": 0.01812
    }
   },
   {
@@ -143,9 +145,9 @@
    "qty": 30,
    "supply": "a month’s supply",
    "note": "About a penny a pill. The bill, on the other hand, has several digits.",
-   "perUnit": 0.01012,
+   "perUnit": 0.00999,
    "unit": "EA",
-   "effective": "2026-12-02",
+   "effective": "2026-12-23",
    "ndcs": 37,
    "history": {
     "2026-01-07": 0.01111,
@@ -197,7 +199,8 @@
     "2026-11-25": 0.01012,
     "2026-12-02": 0.01012,
     "2026-12-09": 0.01012,
-    "2026-12-16": 0.01012
+    "2026-12-16": 0.01012,
+    "2026-12-23": 0.00999
    }
   },
   {
@@ -207,9 +210,9 @@
    "qty": 60,
    "supply": "a month’s supply, twice a day",
    "note": "A 1950s drug with a 2020s explanation of benefits.",
-   "perUnit": 0.01482,
+   "perUnit": 0.01466,
    "unit": "EA",
-   "effective": "2026-11-18",
+   "effective": "2026-12-23",
    "ndcs": 57,
    "history": {
     "2026-01-07": 0.01415,
@@ -261,7 +264,8 @@
     "2026-11-25": 0.01482,
     "2026-12-02": 0.01482,
     "2026-12-09": 0.01482,
-    "2026-12-16": 0.01482
+    "2026-12-16": 0.01482,
+    "2026-12-23": 0.01466
    }
   },
   {
@@ -271,9 +275,9 @@
    "qty": 30,
    "supply": "a month’s supply",
    "note": "Measured in micrograms. Billed in dollars.",
-   "perUnit": 0.04245,
+   "perUnit": 0.04192,
    "unit": "EA",
-   "effective": "2026-11-18",
+   "effective": "2026-12-23",
    "ndcs": 25,
    "history": {
     "2026-01-07": 0.05022,
@@ -325,7 +329,8 @@
     "2026-11-25": 0.04245,
     "2026-12-02": 0.04245,
     "2026-12-09": 0.04245,
-    "2026-12-16": 0.04245
+    "2026-12-16": 0.04245,
+    "2026-12-23": 0.04192
    }
   },
   {
@@ -335,9 +340,9 @@
    "qty": 30,
    "supply": "a month’s supply",
    "note": "Treats heartburn. The bill causes it.",
-   "perUnit": 0.03116,
+   "perUnit": 0.03022,
    "unit": "EA",
-   "effective": "2026-11-18",
+   "effective": "2026-12-23",
    "ndcs": 33,
    "history": {
     "2026-01-07": 0.03007,
@@ -389,7 +394,8 @@
     "2026-11-25": 0.03116,
     "2026-12-02": 0.03116,
     "2026-12-09": 0.03116,
-    "2026-12-16": 0.03116
+    "2026-12-16": 0.03116,
+    "2026-12-23": 0.03022
    }
   },
   {
@@ -399,9 +405,9 @@
    "qty": 30,
    "supply": "a month’s supply",
    "note": "Cheaper than the phone call about whether it’s covered.",
-   "perUnit": 0.03551,
+   "perUnit": 0.03489,
    "unit": "EA",
-   "effective": "2026-11-18",
+   "effective": "2026-12-23",
    "ndcs": 39,
    "history": {
     "2026-01-07": 0.03876,
@@ -453,7 +459,8 @@
     "2026-11-25": 0.03551,
     "2026-12-02": 0.03551,
     "2026-12-09": 0.03551,
-    "2026-12-16": 0.03551
+    "2026-12-16": 0.03551,
+    "2026-12-23": 0.03489
    }
   },
   {
@@ -463,9 +470,9 @@
    "qty": 30,
    "supply": "a month’s supply",
    "note": "An ARB, not to be confused with arbitrage, which is what happens after it leaves the wholesaler.",
-   "perUnit": 0.03357,
+   "perUnit": 0.03342,
    "unit": "EA",
-   "effective": "2026-11-18",
+   "effective": "2026-12-23",
    "ndcs": 41,
    "history": {
     "2026-01-07": 0.03109,
@@ -517,7 +524,8 @@
     "2026-11-25": 0.03357,
     "2026-12-02": 0.03357,
     "2026-12-09": 0.03357,
-    "2026-12-16": 0.03357
+    "2026-12-16": 0.03357,
+    "2026-12-23": 0.03342
    }
   },
   {
@@ -527,9 +535,9 @@
    "qty": 30,
    "supply": "a ten-day course",
    "note": "Kills bacteria. The pricing model is resistant.",
-   "perUnit": 0.07753,
+   "perUnit": 0.07354,
    "unit": "EA",
-   "effective": "2026-11-18",
+   "effective": "2026-12-23",
    "ndcs": 19,
    "history": {
     "2026-01-07": 0.09053,
@@ -581,7 +589,8 @@
     "2026-11-25": 0.07753,
     "2026-12-02": 0.07753,
     "2026-12-09": 0.07753,
-    "2026-12-16": 0.07753
+    "2026-12-16": 0.07753,
+    "2026-12-23": 0.07354
    }
   },
   {
@@ -591,9 +600,9 @@
    "qty": 20,
    "supply": "a short course",
    "note": "A steroid. The markup, on the other hand, is natural.",
-   "perUnit": 0.05147,
+   "perUnit": 0.05352,
    "unit": "EA",
-   "effective": "2026-11-18",
+   "effective": "2026-12-23",
    "ndcs": 27,
    "history": {
     "2026-01-07": 0.05943,
@@ -645,7 +654,8 @@
     "2026-11-25": 0.05147,
     "2026-12-02": 0.05147,
     "2026-12-09": 0.05147,
-    "2026-12-16": 0.05147
+    "2026-12-16": 0.05147,
+    "2026-12-23": 0.05352
    }
   },
   {
@@ -655,9 +665,9 @@
    "qty": 90,
    "supply": "a month’s supply, three times a day",
    "note": "Three times a day, one price a pill, several prices a claim.",
-   "perUnit": 0.03342,
+   "perUnit": 0.03186,
    "unit": "EA",
-   "effective": "2026-12-02",
+   "effective": "2026-12-23",
    "ndcs": 58,
    "history": {
     "2026-01-07": 0.03399,
@@ -709,7 +719,8 @@
     "2026-11-25": 0.03342,
     "2026-12-02": 0.03342,
     "2026-12-09": 0.03342,
-    "2026-12-16": 0.03342
+    "2026-12-16": 0.03342,
+    "2026-12-23": 0.03186
    }
   },
   {
@@ -719,9 +730,9 @@
    "qty": 90,
    "supply": "a month’s supply, three times a day",
    "note": "Prescription strength. Prescription paperwork.",
-   "perUnit": 0.05074,
+   "perUnit": 0.04999,
    "unit": "EA",
-   "effective": "2026-11-18",
+   "effective": "2026-12-23",
    "ndcs": 39,
    "history": {
     "2026-01-07": 0.05617,
@@ -773,7 +784,8 @@
     "2026-11-25": 0.05074,
     "2026-12-02": 0.05074,
     "2026-12-09": 0.05074,
-    "2026-12-16": 0.05074
+    "2026-12-16": 0.05074,
+    "2026-12-23": 0.04999
    }
   },
   {
@@ -783,9 +795,9 @@
    "qty": 30,
    "supply": "a month’s supply",
    "note": "A diuretic. Money also goes somewhere.",
-   "perUnit": 0.0112,
+   "perUnit": 0.01112,
    "unit": "EA",
-   "effective": "2026-11-18",
+   "effective": "2026-12-23",
    "ndcs": 23,
    "history": {
     "2026-01-07": 0.01237,
@@ -837,7 +849,8 @@
     "2026-11-25": 0.0112,
     "2026-12-02": 0.0112,
     "2026-12-09": 0.0112,
-    "2026-12-16": 0.0112
+    "2026-12-16": 0.0112,
+    "2026-12-23": 0.01112
    }
   },
   {
@@ -847,9 +860,9 @@
    "qty": 30,
    "supply": "a month’s supply",
    "note": "Helps you breathe. The price breathes on its own.",
-   "perUnit": 0.04307,
+   "perUnit": 0.04377,
    "unit": "EA",
-   "effective": "2026-11-18",
+   "effective": "2026-12-23",
    "ndcs": 31,
    "history": {
     "2026-01-07": 0.04735,
@@ -901,7 +914,8 @@
     "2026-11-25": 0.04307,
     "2026-12-02": 0.04307,
     "2026-12-09": 0.04307,
-    "2026-12-16": 0.04307
+    "2026-12-16": 0.04307,
+    "2026-12-23": 0.04377
    }
   },
   {
@@ -911,9 +925,9 @@
    "qty": 30,
    "supply": "a month’s supply",
    "note": "Once a brand-name blockbuster. Now a generic with a blockbuster explanation of benefits.",
-   "perUnit": 0.03377,
+   "perUnit": 0.03199,
    "unit": "EA",
-   "effective": "2026-11-18",
+   "effective": "2026-12-23",
    "ndcs": 47,
    "history": {
     "2026-01-07": 0.03993,
@@ -965,7 +979,8 @@
     "2026-11-25": 0.03377,
     "2026-12-02": 0.03377,
     "2026-12-09": 0.03377,
-    "2026-12-16": 0.03377
+    "2026-12-16": 0.03377,
+    "2026-12-23": 0.03199
    }
   },
   {
@@ -975,9 +990,9 @@
    "qty": 30,
    "supply": "a month’s supply",
    "note": "Slows the heart rate. The claims process needed no help.",
-   "perUnit": 0.05409,
+   "perUnit": 0.05908,
    "unit": "EA",
-   "effective": "2026-11-18",
+   "effective": "2026-12-23",
    "ndcs": 45,
    "history": {
     "2026-01-07": 0.0573,
@@ -1029,7 +1044,8 @@
     "2026-11-25": 0.05409,
     "2026-12-02": 0.05409,
     "2026-12-09": 0.05409,
-    "2026-12-16": 0.05409
+    "2026-12-16": 0.05409,
+    "2026-12-23": 0.05908
    }
   },
   {
@@ -1039,9 +1055,9 @@
    "qty": 30,
    "supply": "a month’s supply",
    "note": "Improves flow. The money flows in one direction.",
-   "perUnit": 0.04757,
+   "perUnit": 0.04755,
    "unit": "EA",
-   "effective": "2026-11-18",
+   "effective": "2026-12-23",
    "ndcs": 26,
    "history": {
     "2026-01-07": 0.05153,
@@ -1093,7 +1109,8 @@
     "2026-11-25": 0.04757,
     "2026-12-02": 0.04757,
     "2026-12-09": 0.04757,
-    "2026-12-16": 0.04757
+    "2026-12-16": 0.04757,
+    "2026-12-23": 0.04755
    }
   },
   {
@@ -1103,9 +1120,9 @@
    "qty": 30,
    "supply": "a month’s supply",
    "note": "Famous since 1987, affordable since the patent expired, confusing ever since.",
-   "perUnit": 0.02921,
+   "perUnit": 0.02882,
    "unit": "EA",
-   "effective": "2026-11-18",
+   "effective": "2026-12-23",
    "ndcs": 28,
    "history": {
     "2026-01-07": 0.03004,
@@ -1157,7 +1174,8 @@
     "2026-11-25": 0.02921,
     "2026-12-02": 0.02921,
     "2026-12-09": 0.02921,
-    "2026-12-16": 0.02921
+    "2026-12-16": 0.02921,
+    "2026-12-23": 0.02882
    }
   },
   {
@@ -1167,9 +1185,9 @@
    "qty": 30,
    "supply": "a month’s supply",
    "note": "Delayed release, like the reimbursement.",
-   "perUnit": 0.0376,
+   "perUnit": 0.03762,
    "unit": "EA",
-   "effective": "2026-11-18",
+   "effective": "2026-12-23",
    "ndcs": 39,
    "history": {
     "2026-01-07": 0.03598,
@@ -1221,7 +1239,8 @@
     "2026-11-25": 0.0376,
     "2026-12-02": 0.0376,
     "2026-12-09": 0.0376,
-    "2026-12-16": 0.0376
+    "2026-12-16": 0.0376,
+    "2026-12-23": 0.03762
    }
   },
   {
@@ -1231,9 +1250,9 @@
    "qty": 28,
    "supply": "a seven-day course",
    "note": "Four times a day for a week. The prior authorization takes longer.",
-   "perUnit": 0.111,
+   "perUnit": 0.10541,
    "unit": "EA",
-   "effective": "2026-11-18",
+   "effective": "2026-12-23",
    "ndcs": 17,
    "history": {
     "2026-01-07": 0.12515,
@@ -1285,7 +1304,8 @@
     "2026-11-25": 0.111,
     "2026-12-02": 0.111,
     "2026-12-09": 0.111,
-    "2026-12-16": 0.111
+    "2026-12-16": 0.111,
+    "2026-12-23": 0.10541
    }
   },
   {
@@ -1295,9 +1315,9 @@
    "qty": 6,
    "supply": "a five-day pack",
    "note": "Six tablets in five days. The explanation of benefits runs longer.",
-   "perUnit": 0.27108,
+   "perUnit": 0.26951,
    "unit": "EA",
-   "effective": "2026-11-18",
+   "effective": "2026-12-23",
    "ndcs": 30,
    "history": {
     "2026-01-07": 0.31612,
@@ -1349,7 +1369,8 @@
     "2026-11-25": 0.27108,
     "2026-12-02": 0.27108,
     "2026-12-09": 0.27108,
-    "2026-12-16": 0.27108
+    "2026-12-16": 0.27108,
+    "2026-12-23": 0.26951
    }
   },
   {
@@ -1359,9 +1380,9 @@
    "qty": 30,
    "supply": "a month’s supply",
    "note": "Removes excess fluid. Excess fees are handled elsewhere.",
-   "perUnit": 0.02932,
+   "perUnit": 0.02918,
    "unit": "EA",
-   "effective": "2026-11-18",
+   "effective": "2026-12-23",
    "ndcs": 16,
    "history": {
     "2026-01-07": 0.03258,
@@ -1413,7 +1434,8 @@
     "2026-11-25": 0.02932,
     "2026-12-02": 0.02932,
     "2026-12-09": 0.02932,
-    "2026-12-16": 0.02932
+    "2026-12-16": 0.02932,
+    "2026-12-23": 0.02918
    }
   }
  ]
