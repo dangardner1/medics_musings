@@ -1,0 +1,22 @@
+{
+  "issue": 11,
+  "date": "2026-12-25",
+  "title": "Scan Free, Results Sold Separately",
+  "preview": "An ER wait cut by redefining the waiting room, and an appeals process with a perfect approval rate.",
+  "jokes": [
+    {
+      "setup": "The hospital's new AI triage assistant cut ER wait times by 40 percent in its first month.",
+      "punchline": "It did it by reclassifying the waiting room as the parking structure."
+    },
+    {
+      "setup": "Our insurer proudly announced a streamlined appeals process with a 100 percent resolution rate.",
+      "punchline": "It's a single button labeled \"Withdraw Appeal,\" and it works every time."
+    }
+  ],
+  "cartoon": {
+    "file": "cartoon.jpg",
+    "caption": "“The scan itself is covered. Viewing it is a premium tier.”",
+    "alt": "A patient in a gown stands at an MRI machine fitted with a coin slot and turnstile while a weary doctor shrugs toward a locked cabinet of scans."
+  },
+  "status": "send"
+}
