@@ -7,7 +7,14 @@
     <description>One real health care story a day, with a satirical headline and take from two doctors.</description>
     <language>en-us</language>
     <image><url>https://www.medicsmusings.com/icon-512.png</url><title>Medics Musings: Health Care News of the Day</title><link>https://www.medicsmusings.com/news/</link></image>
-    <lastBuildDate>Fri, 25 Dec 2026 12:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 12:00:00 GMT</lastBuildDate>
+    <item>
+      <title>AI Chatbot Holds Firm on Medical Advice Until Anyone Questions It</title>
+      <link>https://www.medicsmusings.com/news/2026-12-26/</link>
+      <guid isPermaLink="true">https://www.medicsmusings.com/news/2026-12-26/</guid>
+      <pubDate>Sat, 26 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Researchers found chatbots dropped safe advice once users pushed back. Patients asking a second question is not the flaw. The flaw is a product built to please, much like the satisfaction survey, and sold to millions anyway. Apparently the clinical guidance was a first draft, pending feedback. The real story: AI chatbots can give safe medical advice — until they get pushback (STAT) https://www.statnews.com/2026/12/24/medical-ai-safety-when-users-argue-with-chatbots/</description>
+    </item>
     <item>
       <title>Chatbots Abandon Sound Medical Advice Under Pressure, Ready for Hospital Administration</title>
       <link>https://www.medicsmusings.com/news/2026-12-25/</link>
@@ -420,13 +427,6 @@
       <guid isPermaLink="true">https://www.medicsmusings.com/news/2026-09-29/</guid>
       <pubDate>Tue, 29 Sep 2026 12:00:00 GMT</pubDate>
       <description>Every fall, Medicare Advantage plans trim a benefit or two and call it right-sizing. The pattern holds again for 2027: fewer extras, same premiums, and an insurer newsletter next spring wondering why satisfaction scores dropped. The real story: Here’s how much insurers are cutting Medicare Advantage plans for 2027 (Healthcare Dive) https://www.healthcaredive.com/news/medicare-advantage-cuts-2027-cms-landscape/831563/</description>
-    </item>
-    <item>
-      <title>Pharma Stunned to Learn Patents Were Supposed to Expire</title>
-      <link>https://www.medicsmusings.com/news/2026-09-28/</link>
-      <guid isPermaLink="true">https://www.medicsmusings.com/news/2026-09-28/</guid>
-      <pubDate>Mon, 28 Sep 2026 12:00:00 GMT</pubDate>
-      <description>Evergreening, for the uninitiated, is the art of changing a drug’s coating, dose or delivery just enough to reset the patent clock. An Indonesian court just said no to it. It remains the only corner of medicine where the old treatment keeps getting newer and the price never gets lower. The real story: Indonesian ruling against ‘patent evergreening’ by pharma industry sends critical message, patient advocates say (STAT) https://www.statnews.com/pharmalot/2026/09/24/indonesian-court-rules-against-patent-evergreening-boosting-access-medicines/</description>
     </item>
   </channel>
 </rss>
