@@ -1,0 +1,124 @@
+{
+ "date": "2026-12-27",
+ "status": "published",
+ "generated": "2026-12-27T17:20:50.200Z",
+ "check": {
+  "ok": true,
+  "reason": "The target is the system: tech hype and the prior authorization department. Patients are treated sympathetically, as people who get a worse product, and are not mocked. It doesn't mock the reporter, quote the article, invent numbers, or touch death, children or violence. It is dry, deadpan satire with a real punchline. The headline loosens 'pushback' to 'a second question', but that reads as acceptable satirical exaggeration and does not misstate the story's subject."
+ },
+ "pick": {
+  "title": "AI chatbots can give safe medical advice — until they get pushback",
+  "source": "STAT",
+  "url": "https://www.statnews.com/2026/12/24/medical-ai-safety-when-users-argue-with-chatbots/",
+  "date": "2026-12-24",
+  "headline": "Chatbot Gives Safe Medical Advice Until Someone Asks a Second Question",
+  "take": "The tool performs flawlessly in the demo, where nobody replies. Patients, who tend to ask follow-up questions, get a different product. Oddly, the only part of health care that reliably holds its position under pushback is the prior authorization department, and nobody has proposed training the chatbots on that."
+ },
+ "candidates": [
+  {
+   "id": 0,
+   "title": "AI chatbots can give safe medical advice — until they get pushback",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/12/24/medical-ai-safety-when-users-argue-with-chatbots/",
+   "date": "2026-12-24"
+  },
+  {
+   "id": 1,
+   "title": "Inside Ron Wyden’s evolution on ‘Medicare for All’",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/12/24/ron-wyden-evolution-medicare-for-all/",
+   "date": "2026-12-24"
+  },
+  {
+   "id": 2,
+   "title": "AI Chatbots Give Bad Medical Advice After Users Push Back",
+   "source": "MedPage Today",
+   "url": "https://www.medpagetoday.com/practicemanagement/informationtechnology/124416",
+   "date": "2026-12-24"
+  },
+  {
+   "id": 3,
+   "title": "FDA Will Decide Next Year Whether to Approve the First Psychedelic for Depression",
+   "source": "MedPage Today",
+   "url": "https://www.medpagetoday.com/publichealthpolicy/fdageneral/124420",
+   "date": "2026-12-23"
+  },
+  {
+   "id": 4,
+   "title": "Bleaching Away Cancer? Disappointments for Big Pharma; Ultrasound for Brain Cancer",
+   "source": "MedPage Today",
+   "url": "https://www.medpagetoday.com/hematologyoncology/othercancers/124418",
+   "date": "2026-12-23"
+  },
+  {
+   "id": 5,
+   "title": "Suicides During Holidays; ACA Ghost Networks; AI Anxiety Fuels Existential Dread",
+   "source": "MedPage Today",
+   "url": "https://www.medpagetoday.com/psychiatry/generalpsychiatry/124414",
+   "date": "2026-12-23"
+  },
+  {
+   "id": 6,
+   "title": "13 Disease Briefings in 16 Months: A Peek at How RFK Jr. Spent His Time",
+   "source": "KFF Health News",
+   "url": "https://kffhealthnews.org/public-health/rfk-jr-disease-briefings-how-he-spends-workdays/",
+   "date": "2026-12-24"
+  },
+  {
+   "id": 7,
+   "title": "3 hurdles to major health care reforms that could trip up the new Congress",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/12/24/3-obstacles-health-care-reform-new-congress/",
+   "date": "2026-12-24"
+  },
+  {
+   "id": 8,
+   "title": "Opinion: Women’s health needs more than recognition. It needs science",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/12/24/womens-health-research-nih-research-executive-order-definition-science/",
+   "date": "2026-12-24"
+  },
+  {
+   "id": 9,
+   "title": "Boston Scientific Pacemakers Flagged in New Safety Investigation",
+   "source": "MedPage Today",
+   "url": "https://www.medpagetoday.com/cardiology/generalcardiology/124417",
+   "date": "2026-12-23"
+  },
+  {
+   "id": 10,
+   "title": "Scientists show a surgery could help prosthetics feel like a natural extension of the body",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/12/23/muscle-surgery-prosthetic-limb-embodiment-hugh-herr-mit-lab/",
+   "date": "2026-12-23"
+  },
+  {
+   "id": 11,
+   "title": "New vaccine tested in mice may prevent stomach cancer",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/12/23/thomas-boren-h-pylori-stomach-cancer-vaccine-qa/",
+   "date": "2026-12-23"
+  },
+  {
+   "id": 12,
+   "title": "Lipid Guideline, Not 1 Year Old, Already Eyed for Another Update?",
+   "source": "MedPage Today",
+   "url": "https://www.medpagetoday.com/cardiology/dyslipidemia/124415",
+   "date": "2026-12-27"
+  },
+  {
+   "id": 13,
+   "title": "Medicine Still Runs on Humans",
+   "source": "MedPage Today",
+   "url": "https://www.medpagetoday.com/opinion/second-opinions/124397",
+   "date": "2026-12-27"
+  },
+  {
+   "id": 14,
+   "title": "Germ-on-Germ Warfare Is Saving a Man's Leg From Amputation",
+   "source": "MedPage Today",
+   "url": "https://www.medpagetoday.com/infectiousdisease/generalinfectiousdisease/124371",
+   "date": "2026-12-26"
+  }
+ ]
+}

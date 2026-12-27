@@ -7,7 +7,14 @@
     <description>One real health care story a day, with a satirical headline and take from two doctors.</description>
     <language>en-us</language>
     <image><url>https://www.medicsmusings.com/icon-512.png</url><title>Medics Musings: Health Care News of the Day</title><link>https://www.medicsmusings.com/news/</link></image>
-    <lastBuildDate>Sat, 26 Dec 2026 12:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 12:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Chatbot Gives Safe Medical Advice Until Someone Asks a Second Question</title>
+      <link>https://www.medicsmusings.com/news/2026-12-27/</link>
+      <guid isPermaLink="true">https://www.medicsmusings.com/news/2026-12-27/</guid>
+      <pubDate>Sun, 27 Dec 2026 12:00:00 GMT</pubDate>
+      <description>The tool performs flawlessly in the demo, where nobody replies. Patients, who tend to ask follow-up questions, get a different product. Oddly, the only part of health care that reliably holds its position under pushback is the prior authorization department, and nobody has proposed training the chatbots on that. The real story: AI chatbots can give safe medical advice — until they get pushback (STAT) https://www.statnews.com/2026/12/24/medical-ai-safety-when-users-argue-with-chatbots/</description>
+    </item>
     <item>
       <title>AI Chatbot Holds Firm on Medical Advice Until Anyone Questions It</title>
       <link>https://www.medicsmusings.com/news/2026-12-26/</link>
@@ -420,13 +427,6 @@
       <guid isPermaLink="true">https://www.medicsmusings.com/news/2026-09-30/</guid>
       <pubDate>Wed, 30 Sep 2026 12:00:00 GMT</pubDate>
       <description>Insurers say AI will drive health costs up. The companies selling AI billing tools say it will drive costs down. Both have a financial stake in being right, and neither number comes with a citation. The physician who has to document the visit either way was not asked. The real story: Insurers say AI could add billions in health costs. Billing companies disagree (Healthcare Dive) https://www.healthcaredive.com/news/insurers-say-ai-could-add-billions-in-health-costs-billing-companies-disag/831497/</description>
-    </item>
-    <item>
-      <title>Insurers Discover Generosity Was Never in the Business Plan</title>
-      <link>https://www.medicsmusings.com/news/2026-09-29/</link>
-      <guid isPermaLink="true">https://www.medicsmusings.com/news/2026-09-29/</guid>
-      <pubDate>Tue, 29 Sep 2026 12:00:00 GMT</pubDate>
-      <description>Every fall, Medicare Advantage plans trim a benefit or two and call it right-sizing. The pattern holds again for 2027: fewer extras, same premiums, and an insurer newsletter next spring wondering why satisfaction scores dropped. The real story: Here’s how much insurers are cutting Medicare Advantage plans for 2027 (Healthcare Dive) https://www.healthcaredive.com/news/medicare-advantage-cuts-2027-cms-landscape/831563/</description>
     </item>
   </channel>
 </rss>
