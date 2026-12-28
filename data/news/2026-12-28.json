@@ -1,0 +1,124 @@
+{
+ "date": "2026-12-28",
+ "status": "review",
+ "generated": "2026-12-28T21:27:30.669Z",
+ "check": {
+  "ok": false,
+  "reason": "The target is right (insurers and billing), and nothing mocks patients or the author. But the take states things the headline and summary don't support. It names electrolysis as the treatment, when the source only says 'one of its treatments.' It also says insurers 'have updated nothing' and that coverage 'depends on how much money you have.' Those are presented as fact and go beyond the story. The humor is also thin: apart from the 'no clinical guideline' line, it reads as a plain restatement of the op-ed's point. Remove the electrolysis detail and the sweeping claims, and sharpen the deadpan satire, then resubmit."
+ },
+ "pick": {
+  "title": "Opinion: PCOS is now PMOS. Insurance still calls one of its treatments cosmetic",
+  "source": "STAT",
+  "url": "https://www.statnews.com/2026/12/28/unwanted-hair-growth-hirsutism-pmos-pcos-insurance-coverage-electrolysis/",
+  "date": "2026-12-28",
+  "headline": "Medicine Renames PCOS; Insurers Keep Old Policy, Still Filing Treatment Under Cosmetic",
+  "take": "The condition now has a new name that better reflects its endocrine and metabolic reality. Insurers have updated nothing, because a rename is not a billing code. Coverage for electrolysis still depends on how much money you have, a criterion that appears in no clinical guideline."
+ },
+ "candidates": [
+  {
+   "id": 0,
+   "title": "Opinion: PCOS is now PMOS. Insurance still calls one of its treatments cosmetic",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/12/28/unwanted-hair-growth-hirsutism-pmos-pcos-insurance-coverage-electrolysis/",
+   "date": "2026-12-28"
+  },
+  {
+   "id": 1,
+   "title": "California extending genetic privacy protections to life and disability insurance on Jan. 1",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/12/28/california-safeguarding-genetic-information-act-closes-federal-loophole/",
+   "date": "2026-12-28"
+  },
+  {
+   "id": 2,
+   "title": "3 major trends to watch in telehealth",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/12/28/3-major-telehealth-trends-to-watch-in-2027/",
+   "date": "2026-12-28"
+  },
+  {
+   "id": 3,
+   "title": "Early Versus Late Time-Restricted Eating in Teens With Obesity: Does Timing Matter?",
+   "source": "MedPage Today",
+   "url": "https://www.medpagetoday.com/spotlight/obesity/124429",
+   "date": "2026-12-28"
+  },
+  {
+   "id": 4,
+   "title": "Surging Healthcare Costs Are Forcing Schools to Hike Teachers' Premiums and Cut Jobs",
+   "source": "MedPage Today",
+   "url": "https://www.medpagetoday.com/publichealthpolicy/healthpolicy/124428",
+   "date": "2026-12-28"
+  },
+  {
+   "id": 5,
+   "title": "Opinion: HIV prevention is being held back by American health policy",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/12/28/hiv-prevention-prep-yearly-injection-policy-insurance-coverage/",
+   "date": "2026-12-28"
+  },
+  {
+   "id": 6,
+   "title": "We wish we’d written that: STAT staffers share their favorite stories of 2026",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/12/28/stat-staff-jealousy-list-2026/",
+   "date": "2026-12-28"
+  },
+  {
+   "id": 7,
+   "title": "GLP-1 Drugs Linked to New-Onset Muscle Disease",
+   "source": "MedPage Today",
+   "url": "https://www.medpagetoday.com/neurology/generalneurology/124432",
+   "date": "2026-12-28"
+  },
+  {
+   "id": 8,
+   "title": "Obesity-Related Asthma: Excess Weight Linked to Attack Risk Beyond Biomarkers",
+   "source": "MedPage Today",
+   "url": "https://www.medpagetoday.com/spotlight/obesity/124431",
+   "date": "2026-12-28"
+  },
+  {
+   "id": 9,
+   "title": "Is T-DXd Alone Enough for Early HER2-Positive Breast Cancer?",
+   "source": "MedPage Today",
+   "url": "https://www.medpagetoday.com/meetingcoverage/sabcsexpertroundtable/124430",
+   "date": "2026-12-28"
+  },
+  {
+   "id": 10,
+   "title": "How Is Cure Defined in Multiple Myeloma?",
+   "source": "MedPage Today",
+   "url": "https://www.medpagetoday.com/spotlight/multiple-myeloma/124427",
+   "date": "2026-12-28"
+  },
+  {
+   "id": 11,
+   "title": "Novel Agent Effective Against Sjogren's 'Brain Fog'",
+   "source": "MedPage Today",
+   "url": "https://www.medpagetoday.com/spotlight/acr-sjogrens-syndrome/124426",
+   "date": "2026-12-28"
+  },
+  {
+   "id": 12,
+   "title": "Top AML Takeaways From the ASH Annual Meeting",
+   "source": "MedPage Today",
+   "url": "https://www.medpagetoday.com/conference-insider/ash-aml-cll/124425",
+   "date": "2026-12-28"
+  },
+  {
+   "id": 13,
+   "title": "2027 Is Going to Be a Good Year for Public Health",
+   "source": "MedPage Today",
+   "url": "https://www.medpagetoday.com/opinion/second-opinions/124423",
+   "date": "2026-12-28"
+  },
+  {
+   "id": 14,
+   "title": "Kate Middleton's Remission: 2-Year Mark Is Promising Sign, Oncologists Say",
+   "source": "MedPage Today",
+   "url": "https://www.medpagetoday.com/hematologyoncology/othercancers/124421",
+   "date": "2026-12-28"
+  }
+ ]
+}
