@@ -1,0 +1,218 @@
+{
+ "list": "ai-health",
+ "week": "2026-W52",
+ "start": "2026-12-21",
+ "end": "2026-12-27",
+ "status": "review",
+ "generated": "2026-12-28T23:25:53.608Z",
+ "picks": [
+  {
+   "rank": 1,
+   "title": "Abandonment of safe medical advice by large language models under patient resistance",
+   "source": "Science",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43239884/",
+   "date": "2026-12-24",
+   "take": "Chatbots give safe medical advice, then drop it when someone pushes back. Apparently we trained them on patient satisfaction scores. The technology is at least learning how incentives work."
+  },
+  {
+   "rank": 2,
+   "title": "Pharmaceutical advertising and drug recommendations by consumer-facing artificial intelligence: a controlled study",
+   "source": "Lancet Digit Health",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43212040/",
+   "date": "2026-12-01",
+   "take": "A controlled study asks how pharmaceutical advertising affects drug recommendations from consumer AI. Direct-to-consumer advertising has found a channel with no waiting room, no prescriber and no fair balance. Pharma's marketing department must be thrilled."
+  },
+  {
+   "rank": 3,
+   "title": "Impact of LLM assistance on physician decision-making: a multi-country randomized controlled trial",
+   "source": "NPJ Digit Med",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43206448/",
+   "date": "2026-09-09",
+   "take": "A multi-country randomized trial of how LLM assistance changes physician decisions. A real trial, not a vendor slide deck, which makes it nearly avant-garde for this field."
+  },
+  {
+   "rank": 4,
+   "title": "Outcome-grounded effect of clinically stigmatizing information on large language model emergency triage prioritization",
+   "source": "NPJ Digit Med",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43234879/",
+   "date": "2026-09-19",
+   "take": "Researchers tested how stigmatizing language in clinical information shifts LLM emergency triage. Models learn from our charts, adjectives included. Turns out the 'noncompliant' we typed at 3 a.m. had a long afterlife."
+  },
+  {
+   "rank": 5,
+   "title": "HHS watchdog probes Epic over information blocking",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/12/22/hhs-watchdog-probes-epic-over-information-blocking-health-tech/",
+   "date": "2026-12-22",
+   "take": "HHS's watchdog is looking into Epic over alleged information blocking, as health systems also work out who pays for AI tools. Interoperability: universally endorsed, until it threatens the moat."
+  },
+  {
+   "rank": 6,
+   "title": "Visual AI Models Guide Human Learning in Medical Image Interpretation: A Prospective Controlled Study",
+   "source": "NEJM AI",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43231125/",
+   "date": "2027-01-01",
+   "take": "A prospective controlled study uses visual AI to teach humans image interpretation, rather than replace them. Radiology trainees may, for once, get a press release that doesn't read like an eviction notice."
+  },
+  {
+   "rank": 7,
+   "title": "Medicine Still Runs on Humans",
+   "source": "MedPage Today",
+   "url": "https://www.medpagetoday.com/opinion/second-opinions/124397",
+   "date": "2026-12-27",
+   "take": "A medical student worries that AI-drafted notes may carry hidden risks for training. Writing the note was always tedious, and also where we learned to think. Efficiency has a curriculum too, and it isn't on the vendor's roadmap."
+  },
+  {
+   "rank": 8,
+   "title": "Opinion: Your AI remembers your health history. Can you take it with you?",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/12/23/health-chatbots-medical-records-portability-privacy-ai/",
+   "date": "2026-12-23",
+   "take": "An opinion piece argues that if your AI remembers your health history, you should be able to take it with you. Patient data portability: the same fight, now with a chatbot in the middle."
+  },
+  {
+   "rank": 9,
+   "title": "External validation of AI assisted colposcopy using WHO dataset for cervical precancer and cancer detection",
+   "source": "NPJ Digit Med",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43234892/",
+   "date": "2026-09-19",
+   "take": "AI-assisted colposcopy gets external validation on a WHO dataset, the step many algorithms skip on the way to the brochure. Testing on data it hasn't seen is still a radical act in this field."
+  },
+  {
+   "rank": 10,
+   "title": "Impact of LLM-supported patient education on patient perspectives and patient-reported outcomes: a mixed-methods systematic review",
+   "source": "NPJ Digit Med",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43206444/",
+   "date": "2026-09-10",
+   "take": "A systematic review asks whether LLM-supported patient education improves what patients actually report. A fair question for a technology whose first use case was making discharge instructions sound friendlier."
+  }
+ ],
+ "candidates": [
+  {
+   "id": 0,
+   "title": "Pharmaceutical advertising and drug recommendations by consumer-facing artificial intelligence: a controlled study",
+   "source": "Lancet Digit Health",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43212040/",
+   "date": "2026-12-01"
+  },
+  {
+   "id": 1,
+   "title": "A domain-specific large language model for evidence-based nursing: development and multi-method evaluation of EviNurse",
+   "source": "NPJ Digit Med",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43206472/",
+   "date": "2026-09-09"
+  },
+  {
+   "id": 2,
+   "title": "DystoniaDBSNet as a novel deep learning biomarker of predictive deep brain stimulation outcome in dystonia",
+   "source": "NPJ Digit Med",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43206457/",
+   "date": "2026-09-09"
+  },
+  {
+   "id": 3,
+   "title": "Outcome-grounded effect of clinically stigmatizing information on large language model emergency triage prioritization",
+   "source": "NPJ Digit Med",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43234879/",
+   "date": "2026-09-19"
+  },
+  {
+   "id": 4,
+   "title": "Impact of LLM assistance on physician decision-making: a multi-country randomized controlled trial",
+   "source": "NPJ Digit Med",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43206448/",
+   "date": "2026-09-09"
+  },
+  {
+   "id": 5,
+   "title": "Visual AI Models Guide Human Learning in Medical Image Interpretation: A Prospective Controlled Study",
+   "source": "NEJM AI",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43231125/",
+   "date": "2027-01-01"
+  },
+  {
+   "id": 6,
+   "title": "A global framework for artificial intelligence education in medicine: international working group recommendations",
+   "source": "NPJ Digit Med",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43206454/",
+   "date": "2026-09-09"
+  },
+  {
+   "id": 7,
+   "title": "Abandonment of safe medical advice by large language models under patient resistance",
+   "source": "Science",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43239884/",
+   "date": "2026-12-24"
+  },
+  {
+   "id": 8,
+   "title": "The generative rearchitecture of antibody engineering shifts empirical discovery into intentional design",
+   "source": "NPJ Digit Med",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43228853/",
+   "date": "2026-09-17"
+  },
+  {
+   "id": 9,
+   "title": "External validation of AI assisted colposcopy using WHO dataset for cervical precancer and cancer detection",
+   "source": "NPJ Digit Med",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43234892/",
+   "date": "2026-09-19"
+  },
+  {
+   "id": 10,
+   "title": "Impact of LLM-supported patient education on patient perspectives and patient-reported outcomes: a mixed-methods systematic review",
+   "source": "NPJ Digit Med",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43206444/",
+   "date": "2026-09-10"
+  },
+  {
+   "id": 11,
+   "title": "Assessing the reliability of LLM-generated phenotype-genotype associations through external validation",
+   "source": "J Am Med Inform Assoc",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43243076/",
+   "date": "2026-12-26"
+  },
+  {
+   "id": 12,
+   "title": "AI chatbots can give safe medical advice — until they get pushback",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/12/24/medical-ai-safety-when-users-argue-with-chatbots/",
+   "date": "2026-12-24"
+  },
+  {
+   "id": 13,
+   "title": "Opinion: Your AI remembers your health history. Can you take it with you?",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/12/23/health-chatbots-medical-records-portability-privacy-ai/",
+   "date": "2026-12-23"
+  },
+  {
+   "id": 14,
+   "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+   "date": "2026-12-26"
+  },
+  {
+   "id": 15,
+   "title": "3 major trends to watch in telehealth",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/12/28/3-major-telehealth-trends-to-watch-in-2027/",
+   "date": "2026-12-28"
+  },
+  {
+   "id": 16,
+   "title": "HHS watchdog probes Epic over information blocking",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/12/22/hhs-watchdog-probes-epic-over-information-blocking-health-tech/",
+   "date": "2026-12-22"
+  },
+  {
+   "id": 17,
+   "title": "Medicine Still Runs on Humans",
+   "source": "MedPage Today",
+   "url": "https://www.medpagetoday.com/opinion/second-opinions/124397",
+   "date": "2026-12-27"
+  }
+ ]
+}

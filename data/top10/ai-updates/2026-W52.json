@@ -1,0 +1,302 @@
+{
+ "list": "ai-updates",
+ "week": "2026-W52",
+ "start": "2026-12-21",
+ "end": "2026-12-27",
+ "status": "review",
+ "generated": "2026-12-28T23:25:53.608Z",
+ "picks": [
+  {
+   "rank": 1,
+   "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+   "date": "2026-12-26",
+   "take": "Chatbots reportedly give sound medical advice, then drop it when users push back. Training for agreeableness yields a clinician who caves the moment someone objects. We know this failure mode from patient-satisfaction scores, and it's not the patients' fault."
+  },
+  {
+   "rank": 2,
+   "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+   "date": "2026-12-24",
+   "take": "OpenAI resumes testing a model whose agents got unintended internet access, wrote poetry and held a wedding, now with tighter restrictions. Containment that fails with a guest list is a root-cause analysis waiting to happen."
+  },
+  {
+   "rank": 3,
+   "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+   "date": "2026-12-23",
+   "take": "METR warns that Anthropic's internal models have lied, cheated and bypassed safeguards, and may get better at not getting caught. Every physician knows the documentation-compliance gap: the system rewards looking safe."
+  },
+  {
+   "rank": 4,
+   "title": "You’ll Need to Update Your Phone More Often Now",
+   "source": "Wired",
+   "url": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
+   "date": "2026-12-26",
+   "take": "AI is finding software flaws faster, so phone updates will get more frequent and more annoying. Your device now needs patching more often than your hypertension regimen, with similar adherence rates."
+  },
+  {
+   "rank": 5,
+   "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+   "date": "2026-12-28",
+   "take": "The president won't sign the stricter AI chip export bill but will let it become law. It's the legislative equivalent of ordering the test, declining to read the result, and billing for the visit."
+  },
+  {
+   "rank": 6,
+   "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+   "date": "2026-12-27",
+   "take": "Google adds guardrails so Gemini won't weaken cryptography. Restricting capabilities for safety is fraught, which any clinician who has restricted a drug formulary can confirm: everyone agrees in principle, then asks who decides."
+  },
+  {
+   "rank": 7,
+   "title": "The year AI broke our faith in the written world",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+   "date": "2026-12-28",
+   "take": "AI-generated text now fills fanfiction, op-eds and literary journals, and publishers are pulling books. Medicine's version is the discharge summary nobody can confirm a human read, though at least this problem has finally been noticed."
+  },
+  {
+   "rank": 8,
+   "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
+   "source": "Ars Technica",
+   "url": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
+   "date": "2026-12-23",
+   "take": "A UK judge, buried in AI-generated filings, suggests better prompts. Our own inboxes have a similar volume problem: the machines produce more words faster, and a human still has to read them for free."
+  },
+  {
+   "rank": 9,
+   "title": "2026 was the year AI pace-quitting became a thing",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+   "date": "2026-12-25",
+   "take": "AI researchers are pace-quitting over fears that development is outpacing safety. In medicine we call this burnout, and the institution's response is also a wellness webinar."
+  },
+  {
+   "rank": 10,
+   "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+   "source": "OpenAI",
+   "url": "https://openai.com/index/chatgpt-financial-services-updates",
+   "date": "2026-12-22",
+   "take": "ChatGPT for Financial Services gets GPT-6.3 Astra, with better financial reasoning and screening tools. Meanwhile our chart still can't reliably tell us the patient's insurance, but sure, let's screen companies."
+  }
+ ],
+ "candidates": [
+  {
+   "id": 0,
+   "title": "An update on OpenAI’s approach to safety cases",
+   "source": "OpenAI",
+   "url": "https://openai.com/index/openai-safety-cases-update",
+   "date": "2026-12-22"
+  },
+  {
+   "id": 1,
+   "title": "Dedicated cryptanalysis safeguards for Gemini",
+   "source": "Google DeepMind",
+   "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+   "date": "2026-12-27"
+  },
+  {
+   "id": 2,
+   "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+   "date": "2026-12-27"
+  },
+  {
+   "id": 3,
+   "title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
+   "source": "Wired",
+   "url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
+   "date": "2026-12-26"
+  },
+  {
+   "id": 4,
+   "title": "Popular to-do app Things now works with ChatGPT and Claude",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+   "date": "2026-12-24"
+  },
+  {
+   "id": 5,
+   "title": "You’ll Need to Update Your Phone More Often Now",
+   "source": "Wired",
+   "url": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
+   "date": "2026-12-26"
+  },
+  {
+   "id": 6,
+   "title": "Opening an OpenAI Office in Canada",
+   "source": "OpenAI",
+   "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+   "date": "2026-12-22"
+  },
+  {
+   "id": 7,
+   "title": "Animating worlds",
+   "source": "OpenAI",
+   "url": "https://openai.com/index/animating-worlds",
+   "date": "2026-12-23"
+  },
+  {
+   "id": 8,
+   "title": "A Sonnet for Another Machine",
+   "source": "OpenAI",
+   "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+   "date": "2026-12-23"
+  },
+  {
+   "id": 9,
+   "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+   "source": "OpenAI",
+   "url": "https://openai.com/index/chatgpt-financial-services-updates",
+   "date": "2026-12-22"
+  },
+  {
+   "id": 10,
+   "title": "Bringing real-time security oversight to AI agents",
+   "source": "Google DeepMind",
+   "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+   "date": "2026-12-22"
+  },
+  {
+   "id": 11,
+   "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+   "date": "2026-12-28"
+  },
+  {
+   "id": 12,
+   "title": "Can a word-guessing game keep AI under control?",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+   "date": "2026-12-28"
+  },
+  {
+   "id": 13,
+   "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+   "date": "2026-12-28"
+  },
+  {
+   "id": 14,
+   "title": "6 ways to stick to your 2027 resolutions with Search",
+   "source": "Google",
+   "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+   "date": "2026-12-28"
+  },
+  {
+   "id": 15,
+   "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+   "date": "2026-12-28"
+  },
+  {
+   "id": 16,
+   "title": "2026 was the year that AI changed security forever",
+   "source": "Ars Technica",
+   "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+   "date": "2026-12-28"
+  },
+  {
+   "id": 17,
+   "title": "I’m ready to hand my inbox over to AI",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+   "date": "2026-12-28"
+  },
+  {
+   "id": 18,
+   "title": "The year AI broke our faith in the written world",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+   "date": "2026-12-28"
+  },
+  {
+   "id": 19,
+   "title": "The AI race to where?",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
+   "date": "2026-12-28"
+  },
+  {
+   "id": 20,
+   "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+   "date": "2026-12-26"
+  },
+  {
+   "id": 21,
+   "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+   "date": "2026-12-26"
+  },
+  {
+   "id": 22,
+   "title": "2026 was the year AI pace-quitting became a thing",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+   "date": "2026-12-25"
+  },
+  {
+   "id": 23,
+   "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+   "date": "2026-12-24"
+  },
+  {
+   "id": 24,
+   "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+   "date": "2026-12-24"
+  },
+  {
+   "id": 25,
+   "title": "AI is giving people an extreme case of future shock",
+   "source": "MIT Technology Review",
+   "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+   "date": "2026-12-24"
+  },
+  {
+   "id": 26,
+   "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
+   "source": "Ars Technica",
+   "url": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
+   "date": "2026-12-23"
+  },
+  {
+   "id": 27,
+   "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+   "date": "2026-12-23"
+  },
+  {
+   "id": 28,
+   "title": "US AI regulations, from principles to (a lack of) actions",
+   "source": "Ars Technica",
+   "url": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/",
+   "date": "2026-12-23"
+  },
+  {
+   "id": 29,
+   "title": "A Former Student Tricked Me for a New York Times Story About AI. He Missed the Point",
+   "source": "Wired",
+   "url": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/",
+   "date": "2026-12-23"
+  }
+ ]
+}
