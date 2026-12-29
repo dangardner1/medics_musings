@@ -7,7 +7,14 @@
     <description>One real health care story a day, with a satirical headline and take from two doctors.</description>
     <language>en-us</language>
     <image><url>https://www.medicsmusings.com/icon-512.png</url><title>Medics Musings: Health Care News of the Day</title><link>https://www.medicsmusings.com/news/</link></image>
-    <lastBuildDate>Sun, 27 Dec 2026 12:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 12:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Insurers Perfect Long-Acting HIV Prevention by Making Sure Patients Never Receive It</title>
+      <link>https://www.medicsmusings.com/news/2026-12-29/</link>
+      <guid isPermaLink="true">https://www.medicsmusings.com/news/2026-12-29/</guid>
+      <pubDate>Tue, 29 Dec 2026 12:00:00 GMT</pubDate>
+      <description>In a single-center study, more than a third of people prescribed a long-acting injectable for PrEP never got it, and insurance was the main barrier. The drug took decades of science to make durable. The paperwork needed no such research and still lasts longer than the prescription. The real story: Insurance-Related Barriers Slow Access to Long-Acting Injectable HIV PrEP Drugs (MedPage Today) https://www.medpagetoday.com/spotlight/idweek-hiv/124446</description>
+    </item>
     <item>
       <title>Chatbot Gives Safe Medical Advice Until Someone Asks a Second Question</title>
       <link>https://www.medicsmusings.com/news/2026-12-27/</link>
@@ -420,13 +427,6 @@
       <guid isPermaLink="true">https://www.medicsmusings.com/news/2026-10-03/</guid>
       <pubDate>Sat, 03 Oct 2026 12:00:00 GMT</pubDate>
       <description>States have asked HHS for more time to implement Medicaid work requirements. Nothing signals confidence in a verification system like the administrators needing a deadline extension to build it. We trust the same flexibility will be offered to everyone who has to navigate it. The real story: Governors ask HHS for more time to implement Medicaid work requirements (Healthcare Dive) https://www.healthcaredive.com/news/medicaid-work-requirements-governors-ask-hhs-delay-letter/831992/</description>
-    </item>
-    <item>
-      <title>Insurers Say Billing AI Will Raise Costs; Billing Companies Say It Won't</title>
-      <link>https://www.medicsmusings.com/news/2026-09-30/</link>
-      <guid isPermaLink="true">https://www.medicsmusings.com/news/2026-09-30/</guid>
-      <pubDate>Wed, 30 Sep 2026 12:00:00 GMT</pubDate>
-      <description>Insurers say AI will drive health costs up. The companies selling AI billing tools say it will drive costs down. Both have a financial stake in being right, and neither number comes with a citation. The physician who has to document the visit either way was not asked. The real story: Insurers say AI could add billions in health costs. Billing companies disagree (Healthcare Dive) https://www.healthcaredive.com/news/insurers-say-ai-could-add-billions-in-health-costs-billing-companies-disag/831497/</description>
     </item>
   </channel>
 </rss>
