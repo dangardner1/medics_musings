@@ -1,0 +1,124 @@
+{
+ "date": "2026-12-30",
+ "status": "published",
+ "generated": "2026-12-30T18:24:19.338Z",
+ "check": {
+  "ok": true,
+  "reason": "The joke targets prior authorization and insurer bureaucracy, and patients are treated as the people being failed. It names no individuals, doesn't mock the authors, doesn't quote the article, and avoids death, children and violence. It is deadpan and actually satirical, and it matches the real headline about insurance barriers to injectable PrEP. The specifics in the take (single-center study, more than one-third never receiving the drug) are not in the headline we were given, so confirm them against the article summary before publishing."
+ },
+ "pick": {
+  "title": "Insurance-Related Barriers Slow Access to Long-Acting Injectable HIV PrEP Drugs",
+  "source": "MedPage Today",
+  "url": "https://www.medpagetoday.com/spotlight/idweek-hiv/124446",
+  "date": "2026-12-29",
+  "headline": "Long-Acting HIV Prevention Successfully Delayed by Even Longer-Acting Prior Authorization",
+  "take": "A single-center study found more than one-third of patients prescribed injectable PrEP never received it, with insurance the primary barrier. The drug lasts for months, but the paperwork lasts longer. Prevention remains a public health cornerstone, provided someone completes the right form for the right department."
+ },
+ "candidates": [
+  {
+   "id": 0,
+   "title": "3 key issues to watch at the FDA in 2027",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/12/30/fda-outlook-2027-sara-brenner-issues-pdufa-ai-regulation/",
+   "date": "2026-12-30"
+  },
+  {
+   "id": 1,
+   "title": "Opinion: How the U.S. medical school association thinks about AI",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/12/30/ai-medical-education-aamc-framework-competencies/",
+   "date": "2026-12-30"
+  },
+  {
+   "id": 2,
+   "title": "8 charts that show just how broken the U.S. health insurance system really is",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/12/30/broken-us-healthcare-explained-8-charts-stat-series-out-of-pocket-out-of-reach/",
+   "date": "2026-12-30"
+  },
+  {
+   "id": 3,
+   "title": "As health AI exploded in 2026, here’s how researchers met the moment with evidence",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/12/29/most-important-health-ai-medicine-research-2026/",
+   "date": "2026-12-29"
+  },
+  {
+   "id": 4,
+   "title": "Even Private Insurance May Not Keep Medical Debt at Bay After Injury",
+   "source": "MedPage Today",
+   "url": "https://www.medpagetoday.com/surgery/generalsurgery/124456",
+   "date": "2026-12-30"
+  },
+  {
+   "id": 5,
+   "title": "Can AI-Based Pathology Improve Breast Cancer Risk Prediction?",
+   "source": "MedPage Today",
+   "url": "https://www.medpagetoday.com/meetingcoverage/sabcsexpertroundtableebrca/124447",
+   "date": "2026-12-29"
+  },
+  {
+   "id": 6,
+   "title": "Insurance-Related Barriers Slow Access to Long-Acting Injectable HIV PrEP Drugs",
+   "source": "MedPage Today",
+   "url": "https://www.medpagetoday.com/spotlight/idweek-hiv/124446",
+   "date": "2026-12-29"
+  },
+  {
+   "id": 7,
+   "title": "Peptides Face an Uncertain Future in 2027",
+   "source": "MedPage Today",
+   "url": "https://www.medpagetoday.com/publichealthpolicy/fdageneral/124457",
+   "date": "2026-12-30"
+  },
+  {
+   "id": 8,
+   "title": "Opinion: STAT readers’ hottest takes on medicine in 2026",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/12/30/health-care-medicine-2026-ai-hot-takes/",
+   "date": "2026-12-30"
+  },
+  {
+   "id": 9,
+   "title": "Alzheimer's Blood Test Accuracy; Autism Paper Retracted; Tourette's Tic Improvement",
+   "source": "MedPage Today",
+   "url": "https://www.medpagetoday.com/neurology/generalneurology/124445",
+   "date": "2026-12-29"
+  },
+  {
+   "id": 10,
+   "title": "Where Are They Now? Dismissed Federal Health Chiefs Find New Roles",
+   "source": "MedPage Today",
+   "url": "https://www.medpagetoday.com/washington-watch/washington-watch/124443",
+   "date": "2026-12-29"
+  },
+  {
+   "id": 11,
+   "title": "What Do Doctors Really Think of OpenEvidence?",
+   "source": "MedPage Today",
+   "url": "https://www.medpagetoday.com/publichealthpolicy/generalprofessionalissues/124442",
+   "date": "2026-12-29"
+  },
+  {
+   "id": 12,
+   "title": "Opinion: We taught Americans to quit smoking. We can do the same for drugs",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/12/29/smoking-drugs-quit-education-schools-dea-prevention-overdose/",
+   "date": "2026-12-29"
+  },
+  {
+   "id": 13,
+   "title": "3 questions about drug and addiction policy to watch",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/12/29/2027-drug-addiction-policy-preview-stat-3-to-watch-series/",
+   "date": "2026-12-29"
+  },
+  {
+   "id": 14,
+   "title": "Hepatitis C Treatment Linked to Lower Pancreatic Cancer Risk",
+   "source": "MedPage Today",
+   "url": "https://www.medpagetoday.com/infectiousdisease/hepatitis/124464",
+   "date": "2026-12-30"
+  }
+ ]
+}

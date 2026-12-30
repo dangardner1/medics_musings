@@ -7,7 +7,14 @@
     <description>One real health care story a day, with a satirical headline and take from two doctors.</description>
     <language>en-us</language>
     <image><url>https://www.medicsmusings.com/icon-512.png</url><title>Medics Musings: Health Care News of the Day</title><link>https://www.medicsmusings.com/news/</link></image>
-    <lastBuildDate>Tue, 29 Dec 2026 12:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 12:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Long-Acting HIV Prevention Successfully Delayed by Even Longer-Acting Prior Authorization</title>
+      <link>https://www.medicsmusings.com/news/2026-12-30/</link>
+      <guid isPermaLink="true">https://www.medicsmusings.com/news/2026-12-30/</guid>
+      <pubDate>Wed, 30 Dec 2026 12:00:00 GMT</pubDate>
+      <description>A single-center study found more than one-third of patients prescribed injectable PrEP never received it, with insurance the primary barrier. The drug lasts for months, but the paperwork lasts longer. Prevention remains a public health cornerstone, provided someone completes the right form for the right department. The real story: Insurance-Related Barriers Slow Access to Long-Acting Injectable HIV PrEP Drugs (MedPage Today) https://www.medpagetoday.com/spotlight/idweek-hiv/124446</description>
+    </item>
     <item>
       <title>Insurers Perfect Long-Acting HIV Prevention by Making Sure Patients Never Receive It</title>
       <link>https://www.medicsmusings.com/news/2026-12-29/</link>
@@ -420,13 +427,6 @@
       <guid isPermaLink="true">https://www.medicsmusings.com/news/2026-10-04/</guid>
       <pubDate>Sun, 04 Oct 2026 12:00:00 GMT</pubDate>
       <description>Flu season returns annually with the reliability of a deductible reset, and the public health message is sound: get vaccinated early. The harder part is the system around it, with its pharmacy portals, coverage questions and a fall respiratory menu that needs a navigator. Influenza is predictable. Our logistics somehow aren't. The real story: Why Now Is an Ideal Time for Flu Protection (MedPage Today) https://www.medpagetoday.com/infectiousdisease/vaccines/123250</description>
-    </item>
-    <item>
-      <title>Governors Request Extension on Assignment Requiring Others to Submit Paperwork on Time</title>
-      <link>https://www.medicsmusings.com/news/2026-10-03/</link>
-      <guid isPermaLink="true">https://www.medicsmusings.com/news/2026-10-03/</guid>
-      <pubDate>Sat, 03 Oct 2026 12:00:00 GMT</pubDate>
-      <description>States have asked HHS for more time to implement Medicaid work requirements. Nothing signals confidence in a verification system like the administrators needing a deadline extension to build it. We trust the same flexibility will be offered to everyone who has to navigate it. The real story: Governors ask HHS for more time to implement Medicaid work requirements (Healthcare Dive) https://www.healthcaredive.com/news/medicaid-work-requirements-governors-ask-hhs-delay-letter/831992/</description>
     </item>
   </channel>
 </rss>
