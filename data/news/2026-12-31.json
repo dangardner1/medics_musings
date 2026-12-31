@@ -1,0 +1,124 @@
+{
+ "date": "2026-12-31",
+ "status": "published",
+ "generated": "2026-12-31T18:38:58.529Z",
+ "check": {
+  "ok": true,
+  "reason": "The target is the system: manufacturers, the supply chain and the FDA, for not anticipating demand after the label change. Patients are framed sympathetically, as the ones left waiting. The headline matches the real story (a boom in prescriptions and then shortages after the FDA warning overhaul). It invents no numbers or quotes, and it doesn't mock the reporter, a private individual, or anyone's health. It avoids death, children and violence. The tone is dry and deadpan, and the feigned surprise of 'Stunned' keeps it satirical. 'Apparently nobody... modeled' is hedged commentary rather than a stated fact."
+ },
+ "pick": {
+  "title": "Menopause Hormone Therapy Boomed, and Ran Short, After FDA Warning Overhaul",
+  "source": "MedPage Today",
+  "url": "https://www.medpagetoday.com/obgyn/hrt/124471",
+  "date": "2026-12-30",
+  "headline": "Supply Chain Stunned That Removing Warnings Increased Demand for Hormone Therapy",
+  "take": "The FDA overhauled the labels, prescriptions boomed, and supplies ran short. Apparently nobody in the pipeline modeled what happens when a long-standing barrier comes down. Patients get to wait while manufacturers and regulators rediscover that demand is a forecastable variable."
+ },
+ "candidates": [
+  {
+   "id": 0,
+   "title": "3 key issues to watch at the FDA in 2027",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/12/30/fda-outlook-2027-sara-brenner-issues-pdufa-ai-regulation/",
+   "date": "2026-12-30"
+  },
+  {
+   "id": 1,
+   "title": "Opinion: How the U.S. medical school association thinks about AI",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/12/30/ai-medical-education-aamc-framework-competencies/",
+   "date": "2026-12-30"
+  },
+  {
+   "id": 2,
+   "title": "8 charts that show just how broken the U.S. health insurance system really is",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/12/30/broken-us-healthcare-explained-8-charts-stat-series-out-of-pocket-out-of-reach/",
+   "date": "2026-12-30"
+  },
+  {
+   "id": 3,
+   "title": "Menopause Hormone Therapy Boomed, and Ran Short, After FDA Warning Overhaul",
+   "source": "MedPage Today",
+   "url": "https://www.medpagetoday.com/obgyn/hrt/124471",
+   "date": "2026-12-30"
+  },
+  {
+   "id": 4,
+   "title": "Even Private Insurance May Not Keep Medical Debt at Bay After Injury",
+   "source": "MedPage Today",
+   "url": "https://www.medpagetoday.com/surgery/generalsurgery/124456",
+   "date": "2026-12-30"
+  },
+  {
+   "id": 5,
+   "title": "Meet the 'Real-Life Dr. Robby'",
+   "source": "MedPage Today",
+   "url": "https://www.medpagetoday.com/popmedicine/the-pitt/124477",
+   "date": "2026-12-31"
+  },
+  {
+   "id": 6,
+   "title": "Inside one doctor’s efforts to preserve the lost art of breech births",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/12/31/how-to-deliver-breech-babies-vaginally-one-doctors-story/",
+   "date": "2026-12-31"
+  },
+  {
+   "id": 7,
+   "title": "Opinion: The most-read First Opinions of 2026",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/12/31/first-opinion-stat-most-read-2026/",
+   "date": "2026-12-31"
+  },
+  {
+   "id": 8,
+   "title": "The top medical advances of 2026",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/12/31/top-medical-advances-of-2026/",
+   "date": "2026-12-31"
+  },
+  {
+   "id": 9,
+   "title": "3 trends to watch in trust in science",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/12/31/trust-in-science-nick-florko-examines-2027-issues/",
+   "date": "2026-12-31"
+  },
+  {
+   "id": 10,
+   "title": "Peptides Face an Uncertain Future in 2027",
+   "source": "MedPage Today",
+   "url": "https://www.medpagetoday.com/publichealthpolicy/fdageneral/124457",
+   "date": "2026-12-30"
+  },
+  {
+   "id": 11,
+   "title": "Opinion: STAT readers’ hottest takes on medicine in 2026",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/12/30/health-care-medicine-2026-ai-hot-takes/",
+   "date": "2026-12-30"
+  },
+  {
+   "id": 12,
+   "title": "Will Measles Ever Become a Memory?",
+   "source": "MedPage Today",
+   "url": "https://www.medpagetoday.com/opinion/parasites-and-plagues/124481",
+   "date": "2026-12-31"
+  },
+  {
+   "id": 13,
+   "title": "How Well Do You Know the Top Health Stories of 2026?",
+   "source": "MedPage Today",
+   "url": "https://www.medpagetoday.com/quizzes/news-quiz/124479",
+   "date": "2026-12-31"
+  },
+  {
+   "id": 14,
+   "title": "Live Webinar Jan. 7: Q&A With the 'Real-Life Dr. Robby'",
+   "source": "MedPage Today",
+   "url": "https://www.medpagetoday.com/popmedicine/the-pitt/124478",
+   "date": "2026-12-31"
+  }
+ ]
+}
