@@ -1,0 +1,22 @@
+{
+  "issue": 12,
+  "date": "2027-01-01",
+  "title": "New Year, Same Deductible",
+  "preview": "Your deductible has been reset, and so has your progress. Happy New Year.",
+  "jokes": [
+    {
+      "setup": "Every January 1st, insurers reset everyone's deductible to zero.",
+      "punchline": "It's the one system upgrade in health care that rolls out on schedule, with no downtime and no training required."
+    },
+    {
+      "setup": "Our new EHR update promises to give every physician back an hour a day.",
+      "punchline": "The hour has already been allocated to a mandatory module on where the hour went."
+    }
+  ],
+  "cartoon": {
+    "file": "cartoon.jpg",
+    "caption": "“Happy New Year! Your progress toward the deductible has been lovingly reset.”",
+    "alt": "A cheerful clerk in a party hat holds a sparkler at a counter while a weary patient in a gown holds a huge stack of receipts."
+  },
+  "status": "send"
+}
