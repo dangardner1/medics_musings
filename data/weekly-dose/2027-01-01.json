@@ -18,5 +18,7 @@
     "caption": "“Happy New Year! Your progress toward the deductible has been lovingly reset.”",
     "alt": "A cheerful clerk in a party hat holds a sparkler at a counter while a weary patient in a gown holds a huge stack of receipts."
   },
-  "status": "send"
+  "status": "sent",
+  "sent_at": "2027-01-01T14:04:05.370Z",
+  "campaign_id": "cf43fa014e"
 }
