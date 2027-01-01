@@ -1,0 +1,103 @@
+{
+ "date": "2027-01-01",
+ "status": "published",
+ "generated": "2027-01-01T18:49:46.354Z",
+ "check": {
+  "ok": true,
+  "reason": "The target is the policy and the system, with no patients, authors, or private individuals mocked. The TV-renewal and franchise-reboot conceit is dry satire on a policy that keeps coming back. The wait-time comparison is aimed at the system, not at patients. The take describes it as a proposal, so 'renewed' reads as a joke rather than a claim that the rule was finalized. It invents no numbers or quotes, quotes nothing from the article, and avoids the excluded topics. Minor note: 'little-noticed' and the 'Labor Department' attribution go slightly beyond the headline. The Labor Department is the plausible regulator for association health plans, but the hosts should confirm it against the linked story."
+ },
+ "pick": {
+  "title": "Proposed Rule to Revive Association Health Plans Draws Mixed Reviews",
+  "source": "MedPage Today",
+  "url": "https://www.medpagetoday.com/publichealthpolicy/healthpolicy/124472",
+  "date": "2026-12-31",
+  "headline": "Association Health Plans Renewed for Another Season Despite Mixed Reviews",
+  "take": "A little-noticed Labor Department proposal revives association health plans, an idea with a long history of coming back. Experts are divided. Meanwhile, the policy keeps returning on a tighter schedule than most patients get a specialist appointment. Coverage is apparently a franchise now, and we're all waiting on the reboot."
+ },
+ "candidates": [
+  {
+   "id": 0,
+   "title": "The Multi-Cancer Detection Blood Test's Long Path to Approval",
+   "source": "MedPage Today",
+   "url": "https://www.medpagetoday.com/hematologyoncology/othercancers/124486",
+   "date": "2026-12-31"
+  },
+  {
+   "id": 1,
+   "title": "Meet the 'Real-Life Dr. Robby'",
+   "source": "MedPage Today",
+   "url": "https://www.medpagetoday.com/popmedicine/the-pitt/124477",
+   "date": "2026-12-31"
+  },
+  {
+   "id": 2,
+   "title": "Inside one doctor’s efforts to preserve the lost art of breech births",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/12/31/how-to-deliver-breech-babies-vaginally-one-doctors-story/",
+   "date": "2026-12-31"
+  },
+  {
+   "id": 3,
+   "title": "Opinion: The most-read First Opinions of 2026",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/12/31/first-opinion-stat-most-read-2026/",
+   "date": "2026-12-31"
+  },
+  {
+   "id": 4,
+   "title": "The top medical advances of 2026",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/12/31/top-medical-advances-of-2026/",
+   "date": "2026-12-31"
+  },
+  {
+   "id": 5,
+   "title": "3 trends to watch in trust in science",
+   "source": "STAT",
+   "url": "https://www.statnews.com/2026/12/31/trust-in-science-nick-florko-examines-2027-issues/",
+   "date": "2026-12-31"
+  },
+  {
+   "id": 6,
+   "title": "Brain Tumor May Mimic Menopause; A Year For Cancer Vaccines; What to Watch in 2027",
+   "source": "MedPage Today",
+   "url": "https://www.medpagetoday.com/hematologyoncology/othercancers/124487",
+   "date": "2026-12-31"
+  },
+  {
+   "id": 7,
+   "title": "No Getting Around Biopsy to Assess Proliferative Lupus Nephritis",
+   "source": "MedPage Today",
+   "url": "https://www.medpagetoday.com/rheumatology/lupus/124485",
+   "date": "2026-12-31"
+  },
+  {
+   "id": 8,
+   "title": "Will Measles Ever Become a Memory?",
+   "source": "MedPage Today",
+   "url": "https://www.medpagetoday.com/opinion/parasites-and-plagues/124481",
+   "date": "2026-12-31"
+  },
+  {
+   "id": 9,
+   "title": "How Well Do You Know the Top Health Stories of 2026?",
+   "source": "MedPage Today",
+   "url": "https://www.medpagetoday.com/quizzes/news-quiz/124479",
+   "date": "2026-12-31"
+  },
+  {
+   "id": 10,
+   "title": "Live Webinar Jan. 7: Q&A With the 'Real-Life Dr. Robby'",
+   "source": "MedPage Today",
+   "url": "https://www.medpagetoday.com/popmedicine/the-pitt/124478",
+   "date": "2026-12-31"
+  },
+  {
+   "id": 11,
+   "title": "Proposed Rule to Revive Association Health Plans Draws Mixed Reviews",
+   "source": "MedPage Today",
+   "url": "https://www.medpagetoday.com/publichealthpolicy/healthpolicy/124472",
+   "date": "2026-12-31"
+  }
+ ]
+}

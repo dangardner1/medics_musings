@@ -7,7 +7,14 @@
     <description>One real health care story a day, with a satirical headline and take from two doctors.</description>
     <language>en-us</language>
     <image><url>https://www.medicsmusings.com/icon-512.png</url><title>Medics Musings: Health Care News of the Day</title><link>https://www.medicsmusings.com/news/</link></image>
-    <lastBuildDate>Thu, 31 Dec 2026 12:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 12:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Association Health Plans Renewed for Another Season Despite Mixed Reviews</title>
+      <link>https://www.medicsmusings.com/news/2027-01-01/</link>
+      <guid isPermaLink="true">https://www.medicsmusings.com/news/2027-01-01/</guid>
+      <pubDate>Fri, 01 Jan 2027 12:00:00 GMT</pubDate>
+      <description>A little-noticed Labor Department proposal revives association health plans, an idea with a long history of coming back. Experts are divided. Meanwhile, the policy keeps returning on a tighter schedule than most patients get a specialist appointment. Coverage is apparently a franchise now, and we're all waiting on the reboot. The real story: Proposed Rule to Revive Association Health Plans Draws Mixed Reviews (MedPage Today) https://www.medpagetoday.com/publichealthpolicy/healthpolicy/124472</description>
+    </item>
     <item>
       <title>Supply Chain Stunned That Removing Warnings Increased Demand for Hormone Therapy</title>
       <link>https://www.medicsmusings.com/news/2026-12-31/</link>
@@ -420,13 +427,6 @@
       <guid isPermaLink="true">https://www.medicsmusings.com/news/2026-10-07/</guid>
       <pubDate>Wed, 07 Oct 2026 12:00:00 GMT</pubDate>
       <description>The industry's main trade group is suing over a pilot that ties Medicare prices to what peer countries pay. Those countries have been paying these prices for years and, remarkably, still have medicines. Apparently the American price is a delicate ecosystem that cannot survive comparison. The real story: PhRMA sues over Trump policy mandating lower drug prices in Medicare (STAT) https://www.statnews.com/2026/10/07/phrma-sues-over-drug-pricing-model-globe/</description>
-    </item>
-    <item>
-      <title>Utah Streamlines Prescribing by Removing Step Where Anyone Reviews Anything First</title>
-      <link>https://www.medicsmusings.com/news/2026-10-06/</link>
-      <guid isPermaLink="true">https://www.medicsmusings.com/news/2026-10-06/</guid>
-      <pubDate>Tue, 06 Oct 2026 12:00:00 GMT</pubDate>
-      <description>Prior authorization will presumably still require a human, ideally one on hold. Still, it's inspiring to watch regulators innovate on the single step of care involving a licensed clinician, rather than the dozens involving a fax machine. The sandbox is real. The accountability remains in a pilot phase. The real story: Utah plows ahead with more health AI pilots for prescriptions, women’s health (STAT) https://www.statnews.com/2026/10/05/utah-expands-health-ai-sandbox-picks-third-party-auditors/</description>
     </item>
   </channel>
 </rss>
